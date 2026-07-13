@@ -1,0 +1,10 @@
+index,R1_Eintein_5_domain_modif
+RA -> MA,137
+MA -> MA,161
+MA -> RA,186
+RA -> RA,214
+MA -> CA,50
+RA -> CA,20
+CA -> MA,14
+CA -> RA,37
+CA -> CA,2

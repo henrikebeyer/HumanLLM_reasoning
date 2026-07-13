@@ -1,0 +1,781 @@
+{"AIF": {
+
+"nodes": [
+
+{
+
+"nodeID": "2_178186017252363239",
+
+"text": "This is a premise. ",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "3_178186017252363239",
+
+"text": "This is another premise. ",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "4_178186017252363239",
+
+"text": "Therefore I make this conclusion.",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "5_178186017252363239",
+
+"text": "Default Inference",
+
+"type": "RA"
+
+},
+
+{
+
+"nodeID": "7_178186017252363239",
+
+"text": "This leads to another conclusion. ",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "8_178186017252363239",
+
+"text": "Default Inference",
+
+"type": "RA"
+
+},
+
+{
+
+"nodeID": "9_178186017252363239",
+
+"text": "I also need this premise",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "13_178186017252363239",
+
+"text": "to make this next conclusion.",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "14_178186017252363239",
+
+"text": "Default Inference",
+
+"type": "RA"
+
+},
+
+{
+
+"nodeID": "16_178186017252363239",
+
+"text": "All my former conclusions",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "17_178186017252363239",
+
+"text": "Default Rephrase",
+
+"type": "MA"
+
+},
+
+{
+
+"nodeID": "18_178186017252363239",
+
+"text": "Default Rephrase",
+
+"type": "MA"
+
+},
+
+{
+
+"nodeID": "19_178186017252363239",
+
+"text": "Default Rephrase",
+
+"type": "MA"
+
+},
+
+{
+
+"nodeID": "20_178186017252363239",
+
+"text": "lead to this final answer.",
+
+"type": "I"
+
+},
+
+{
+
+"nodeID": "21_178186017252363239",
+
+"text": "Default Inference",
+
+"type": "RA"
+
+}
+
+],
+
+"edges": [
+
+{
+
+"edgeID": 1,
+
+"fromID": "2_178186017252363239",
+
+"toID": "5_178186017252363239"
+
+},
+
+{
+
+"edgeID": 2,
+
+"fromID": "5_178186017252363239",
+
+"toID": "4_178186017252363239"
+
+},
+
+{
+
+"edgeID": 3,
+
+"fromID": "3_178186017252363239",
+
+"toID": "5_178186017252363239"
+
+},
+
+{
+
+"edgeID": 4,
+
+"fromID": "4_178186017252363239",
+
+"toID": "8_178186017252363239"
+
+},
+
+{
+
+"edgeID": 5,
+
+"fromID": "8_178186017252363239",
+
+"toID": "7_178186017252363239"
+
+},
+
+{
+
+"edgeID": 6,
+
+"fromID": "7_178186017252363239",
+
+"toID": "14_178186017252363239"
+
+},
+
+{
+
+"edgeID": 7,
+
+"fromID": "14_178186017252363239",
+
+"toID": "13_178186017252363239"
+
+},
+
+{
+
+"edgeID": 8,
+
+"fromID": "9_178186017252363239",
+
+"toID": "14_178186017252363239"
+
+},
+
+{
+
+"edgeID": 9,
+
+"fromID": "4_178186017252363239",
+
+"toID": "17_178186017252363239"
+
+},
+
+{
+
+"edgeID": 10,
+
+"fromID": "17_178186017252363239",
+
+"toID": "16_178186017252363239"
+
+},
+
+{
+
+"edgeID": 11,
+
+"fromID": "7_178186017252363239",
+
+"toID": "18_178186017252363239"
+
+},
+
+{
+
+"edgeID": 12,
+
+"fromID": "18_178186017252363239",
+
+"toID": "16_178186017252363239"
+
+},
+
+{
+
+"edgeID": 13,
+
+"fromID": "13_178186017252363239",
+
+"toID": "19_178186017252363239"
+
+},
+
+{
+
+"edgeID": 14,
+
+"fromID": "19_178186017252363239",
+
+"toID": "16_178186017252363239"
+
+},
+
+{
+
+"edgeID": 15,
+
+"fromID": "16_178186017252363239",
+
+"toID": "21_178186017252363239"
+
+},
+
+{
+
+"edgeID": 16,
+
+"fromID": "21_178186017252363239",
+
+"toID": "20_178186017252363239"
+
+}
+
+],
+
+"schemefulfillments": [
+
+{
+
+"nodeID": "5_178186017252363239",
+
+"schemeID": "72"
+
+},
+
+{
+
+"nodeID": "8_178186017252363239",
+
+"schemeID": "72"
+
+},
+
+{
+
+"nodeID": "14_178186017252363239",
+
+"schemeID": "72"
+
+},
+
+{
+
+"nodeID": "17_178186017252363239",
+
+"schemeID": "144"
+
+},
+
+{
+
+"nodeID": "18_178186017252363239",
+
+"schemeID": "144"
+
+},
+
+{
+
+"nodeID": "19_178186017252363239",
+
+"schemeID": "144"
+
+},
+
+{
+
+"nodeID": "21_178186017252363239",
+
+"schemeID": "72"
+
+}
+
+],
+
+"participants": [],
+
+"locutions": [],
+
+"descriptorfulfillments": [],
+
+"cqdescriptorfulfillments": []
+
+},
+
+"text": "<span id=\"node2_178186017252363239\" class=\"highlighted\">This is a premise. </span><span id=\"node3_178186017252363239\" class=\"highlighted\">This is another premise. </span><span id=\"node4_178186017252363239\" class=\"highlighted\">Therefore I make this conclusion.</span> <span id=\"node7_178186017252363239\" class=\"highlighted\">This leads to another conclusion. </span><span id=\"node9_178186017252363239\" class=\"highlighted\">I also need this premise</span> <span id=\"node13_178186017252363239\" class=\"highlighted\">to make this next conclusion.</span> <span id=\"node16_178186017252363239\" class=\"highlighted\">All my former conclusions</span> <span id=\"node20_178186017252363239\" class=\"highlighted hlcurrent\">lead to this final answer.</span>",
+
+"OVA": {
+
+"firstname": "Anon",
+
+"surname": "User",
+
+"url": "",
+
+"nodes": [
+
+{
+
+"nodeID": "2_178186017252363239",
+
+"visible": true,
+
+"x": 98,
+
+"y": 35,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "3_178186017252363239",
+
+"visible": true,
+
+"x": 245,
+
+"y": 34,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "4_178186017252363239",
+
+"visible": true,
+
+"x": 156,
+
+"y": 138,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "5_178186017252363239",
+
+"visible": true,
+
+"x": 157,
+
+"y": 81,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "7_178186017252363239",
+
+"visible": true,
+
+"x": 154,
+
+"y": 240,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "8_178186017252363239",
+
+"visible": true,
+
+"x": 154,
+
+"y": 189,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "9_178186017252363239",
+
+"visible": true,
+
+"x": 373,
+
+"y": 243,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "13_178186017252363239",
+
+"visible": true,
+
+"x": 265,
+
+"y": 342,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "14_178186017252363239",
+
+"visible": true,
+
+"x": 268,
+
+"y": 290,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "16_178186017252363239",
+
+"visible": true,
+
+"x": 232,
+
+"y": 509,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "17_178186017252363239",
+
+"visible": true,
+
+"x": 77,
+
+"y": 427,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "18_178186017252363239",
+
+"visible": true,
+
+"x": 159,
+
+"y": 396,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "19_178186017252363239",
+
+"visible": true,
+
+"x": 248,
+
+"y": 436,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "20_178186017252363239",
+
+"visible": true,
+
+"x": 234,
+
+"y": 638,
+
+"timestamp": ""
+
+},
+
+{
+
+"nodeID": "21_178186017252363239",
+
+"visible": true,
+
+"x": 237,
+
+"y": 584,
+
+"timestamp": ""
+
+}
+
+],
+
+"edges": [
+
+{
+
+"fromID": "2_178186017252363239",
+
+"toID": "5_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "5_178186017252363239",
+
+"toID": "4_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "3_178186017252363239",
+
+"toID": "5_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "4_178186017252363239",
+
+"toID": "8_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "8_178186017252363239",
+
+"toID": "7_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "7_178186017252363239",
+
+"toID": "14_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "14_178186017252363239",
+
+"toID": "13_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "9_178186017252363239",
+
+"toID": "14_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "4_178186017252363239",
+
+"toID": "17_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "17_178186017252363239",
+
+"toID": "16_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "7_178186017252363239",
+
+"toID": "18_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "18_178186017252363239",
+
+"toID": "16_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "13_178186017252363239",
+
+"toID": "19_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "19_178186017252363239",
+
+"toID": "16_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "16_178186017252363239",
+
+"toID": "21_178186017252363239",
+
+"visible": true
+
+},
+
+{
+
+"fromID": "21_178186017252363239",
+
+"toID": "20_178186017252363239",
+
+"visible": true
+
+}
+
+]
+
+}
+
+}

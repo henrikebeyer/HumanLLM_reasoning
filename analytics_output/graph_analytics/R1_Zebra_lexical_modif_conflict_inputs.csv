@@ -1,0 +1,34 @@
+index,R1_Zebra_lexical_modif
+"Wait, but color possibilities are orange, black, aquamarine, chestnut, coral.",2.7027027027027026
+So position 1 can't be black.,2.7027027027027026
+But nationality is German.,2.7027027027027026
+But then nationality is German.,2.7027027027027026
+But position 2's color is coral.,2.7027027027027026
+"But position 2's color is coral, so let's see.",2.7027027027027026
+But position 3's beverage is lemonade.,2.7027027027027026
+But position2's color is coral.,2.7027027027027026
+But position2's color is coral (from clue14).,2.7027027027027026
+But position1's cigar is Havana.,2.7027027027027026
+So no. So position2's cigar can't be Baccarat.,2.7027027027027026
+"But position1 is chestnut, position2 is coral.",2.7027027027027026
+So position3 can't be black.,2.7027027027027026
+But position3's pet is lizard.,8.108108108108109
+and position3's color is aquamarine.,2.7027027027027026
+"Therefore, position1 can't drink iced-tea.",2.7027027027027026
+But position1's cigar is Havana (from earlier assumption).,2.7027027027027026
+But we previously thought position5's pet is goldfish (Italian).,2.7027027027027026
+"But if position5's cigar is Fonseca (the only remaining), then their pet should be bird (clue6).",2.7027027027027026
+But position1's cigar is Havana,2.7027027027027026
+But position4's pet is goldfish (clue2).,2.7027027027027026
+But position2 is coral.,2.7027027027027026
+But position5's cigar is Havana.,2.7027027027027026
+But position4's pet is mouse.,5.405405405405405
+but position2's cigar is Pall-Mall.,5.405405405405405
+"But position5's nationality is Italian (clue2), whose pet is goldfish.",2.7027027027027026
+So position2's Pall-Mall is not adjacent to lizard.,2.7027027027027026
+"But position3's cigar=Havana, position5's=Tiparillo.",2.7027027027027026
+"But wait, position3's cigar is Tiparillo (clue13).",2.7027027027027026
+but chestnut requires Havana (clue7).,2.7027027027027026
+But position4's color is supposed to be black.,2.7027027027027026
+But position4's pet=mouse.,2.7027027027027026
+"But position4's cigar=Havana (from color chestnut), which is impossible.",2.7027027027027026

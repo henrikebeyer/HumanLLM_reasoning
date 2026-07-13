@@ -1,0 +1,332 @@
+G1_ID,G2_ID,Score,Text_G1,Text_G2
+2_178213475617864942,2_178100107045728983,1.0,"Hello, this is P06, puzzle number two. Just like f","Hello, this is P06, puzzle number two. Just like f"
+3_178213475617864942,4_178100107045728983,1.0,"So, number one, the Nigerian is the person who lik","So, number one, the Nigerian is the person who lik"
+4_178213475617864942,5_178100107045728983,0.99,"So again, I'm gonna write down Nigerian and turquo","So again, I'm gonna write down Nigerian and turquo"
+5_178213475617864942,7_178100107045728983,0.97, Then a second one is Chinese hamster,Then a second one is Chinese hamster.
+6_178213475617864942,8_178100107045728983,0.96, Third one Japanese soy-milk,Third one Japanese soy-milk.
+7_178213475617864942,9_178100107045728983,1.0,A person who likes brown is to left of lavender,A person who likes brown is to left of lavender
+11_178213475617864942,11_178100107045728983,0.98,"Davidoff smoker, oh, it's a goat","Davidoff smoker, oh, it's a goat."
+12_178213475617864942,12_178100107045728983,0.96,Interesting,Interesting.
+13_178213475617864942,13_178100107045728983,0.98,Seven: Emerald Old-Henry,Seven: Emerald Old-Henry.
+14_178213475617864942,14_178100107045728983,0.98,Almond-milk in the middle,Almond-milk in the middle.
+15_178213475617864942,15_178100107045728983,1.0,"So that makes the middle, the middle is three, rig","So that makes the middle, the middle is three, rig"
+16_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+18_178213475617864942,6_178100107045728983,1.0,Relation Deduction,Relation Deduction
+20_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+21_178213475617864942,19_178100107045728983,1.0,I hope I'm not making a mistake because if I make ,I hope I'm not making a mistake because if I make 
+22_178213475617864942,20_178100107045728983,1.0,And person from Indonesia is far left,And person from Indonesia is far left
+23_178213475617864942,21_178100107045728983,0.97," so, well, hopefully not politically","so, well, hopefully not politically."
+24_178213475617864942,22_178100107045728983,0.99,"House on the far left, which is one","House on the far left, which is one,"
+25_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+26_178213475617864942,126_178100107045728983,0.89,so I'm crossing out everything else for one,so we cross out everything else for one.
+27_178213475617864942,6_178100107045728983,1.0,Relation Deduction,Relation Deduction
+29_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+30_178213475617864942,28_178100107045728983,0.99, And... Cain smoker is on the left or right of the,And... Cain smoker is on the left or right of the 
+31_178213475617864942,29_178100107045728983,1.0,Cain next to ferret.,Cain next to ferret.
+32_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+33_178213475617864942,31_178100107045728983,1.0,Owner of the rats is next to Old-Henry,Owner of the rats is next to Old-Henry
+34_178213475617864942,32_178100107045728983,0.98,Rat next to Old-Henry,Rat next to Old-Henry.
+35_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+37_178213475617864942,465_178100107045728983,0.93,Havana Mirinda,"Havana, Mirinda."
+38_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+41_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+42_178213475617864942,36_178100107045728983,1.0,Indonesian is on the left or right of the person w,Indonesian is on the left or right of the person w
+43_178213475617864942,37_178100107045728983,0.98,"and we know that Indonesian is the first person, ",and we know that Indonesian is the first person
+44_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+45_178213475617864942,39_178100107045728983,1.0,so Pink has to be the second person,so Pink has to be the second person
+46_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+48_178213475617864942,40_178100107045728983,0.99,because there is nothing on the left of Indonesian,because there is nothing on the left of Indonesian
+50_178213475617864942,42_178100107045728983,1.0,so it has to be to the right.,so it has to be to the right.
+51_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+55_178213475617864942,46_178100107045728983,1.0,And that means Pink cannot be anywhere else. I'm c,And that means Pink cannot be anywhere else. I'm c
+56_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+57_178213475617864942,49_178100107045728983,0.98,And the last one says cain smoker is next to hot-c,And the last one says cain smoker is next to hot-c
+58_178213475617864942,50_178100107045728983,0.99,And we already have a clue saying a cain next to f, And we already have a clue saying a cain next to 
+59_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+60_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+64_178213475617864942,54_178100107045728983,1.0,So we know that Nigerian likes turquoise.,So we know that Nigerian likes turquoise.
+65_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+67_178213475617864942,56_178100107045728983,0.97,We have pink in two,"We have pink in two,"
+68_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+69_178213475617864942,58_178100107045728983,1.0,so that two can't be Nigerian.,so that two can't be Nigerian.
+70_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+72_178213475617864942,61_178100107045728983,0.98, A Chinese person has a hamster that I think is no,A Chinese person has a hamster that I think is not
+73_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+74_178213475617864942,63_178100107045728983,0.98,A Japanese with soy-milk,A Japanese with soy-milk.
+75_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+76_178213475617864942,65_178100107045728983,0.98,We have almond milk in three,"We have almond milk in three,"
+77_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+78_178213475617864942,67_178100107045728983,1.0,so three cannot be Japanese.,so three cannot be Japanese.
+81_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+83_178213475617864942,70_178100107045728983,0.99,Brown is to the left of the person who likes laven,Brown is to the left of the person who likes laven
+84_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+86_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+89_178213475617864942,77_178100107045728983,1.0,Brown and lemonade,Brown and lemonade
+90_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+91_178213475617864942,79_178100107045728983,1.0,Davidoff and Goat,Davidoff and Goat
+92_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+93_178213475617864942,81_178100107045728983,0.98,Emerald and Old Henry, Emerald and Old Henry
+94_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+95_178213475617864942,83_178100107045728983,0.99,Cain and hot-chocolate and a ferret,Cain and hot-chocolate and a ferret.
+97_178213475617864942,84_178100107045728983,0.99,"So, the Indian person likes the Aristoff","So, the Indian person likes the Aristoff,"
+99_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+100_178213475617864942,85_178100107045728983,0.99, so we know that person 1 is Indonesian,so we know that person 1 is Indonesian
+102_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+103_178213475617864942,88_178100107045728983,0.98,so they can't smoke Aristoff,so they can't smoke Aristoff.
+104_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+109_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+110_178213475617864942,93_178100107045728983,0.98, so almond-milk cannot be Havana,so almond-milk cannot be Havana
+111_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+112_178213475617864942,96_178100107045728983,1.0,um we have pink in two,um we have pink in two
+113_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+114_178213475617864942,98_178100107045728983,1.0,and uh where's the color brown is associated with ,and uh where's the color brown is associated with 
+115_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+116_178213475617864942,100_178100107045728983,1.0,so it can't be lemonade in two,so it can't be lemonade in two
+117_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+120_178213475617864942,153_178100107045728983,0.97,Brown is to the left of lavender.,"Brown is to the left of lavender,"
+121_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+122_178213475617864942,105_178100107045728983,0.99,So lavender can't be in one either.,So lavender can't be in one either
+123_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+124_178213475617864942,108_178100107045728983,1.0,That gives us turquoise and... Emerald in one,That gives us turquoise and... Emerald in one
+125_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+127_178213475617864942,111_178100107045728983,0.86, but it can't be turquoise because it's Nigerian w,but it can't be turquoise because it's Nigerian wh
+128_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+130_178213475617864942,120_178100107045728983,0.98, so it has to be emerald.,so it has to be emerald.
+131_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+132_178213475617864942,123_178100107045728983,0.98,Emerald also smokes Old Henry,"Emerald also smokes Old Henry,"
+133_178213475617864942,126_178100107045728983,1.0,so we cross out everything else for one.,so we cross out everything else for one.
+134_178213475617864942,6_178100107045728983,1.0,Relation Deduction,Relation Deduction
+135_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+137_178213475617864942,128_178100107045728983,0.99,So we have Indonesian emerald Old Henry,"So we have Indonesian emerald Old Henry,"
+144_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+145_178213475617864942,133_178100107045728983,0.87,Rat is next to Old Henry,"Okay. Rat is next to Old Henry,"
+146_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+147_178213475617864942,134_178100107045728983,0.97, and we have Old Henry in one,"and we have Old Henry in one,"
+148_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+152_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+153_178213475617864942,136_178100107045728983,0.9,so it has to be rat in two.,so it has to be rat in two. used.
+154_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+157_178213475617864942,139_178100107045728983,1.0,So a Chinese person has a hamster,So a Chinese person has a hamster
+158_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+160_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+162_178213475617864942,146_178100107045728983,1.0,So that leaves us with Japanese and Indian only.,So that leaves us with Japanese and Indian only.
+163_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+168_178213475617864942,151_178100107045728983,1.0,"Oh, and we had emerald in number one, so emerald g","Oh, and we had emerald in number one, so emerald g"
+169_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+170_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+171_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+172_178213475617864942,153_178100107045728983,1.0,"Brown is to the left of lavender,","Brown is to the left of lavender,"
+173_178213475617864942,156_178100107045728983,1.0,so it can't be in position five.,so it can't be in position five.
+174_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+175_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+176_178213475617864942,158_178100107045728983,1.0,So brown can only be in position three and four.,So brown can only be in position three and four.
+177_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+179_178213475617864942,164_178100107045728983,1.0,and in 3 we have almond-milk,and in 3 we have almond-milk
+180_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+183_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+184_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+187_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+190_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+193_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+196_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+197_178213475617864942,153_178100107045728983,0.89, and brown is to the left of lavender,"Brown is to the left of lavender,"
+198_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+199_178213475617864942,174_178100107045728983,0.99," so lavender has to be to the right of it, so it's","so lavender has to be to the right of it, so it's "
+200_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+203_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+205_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+206_178213475617864942,179_178100107045728983,0.96, so turquoise is in three.,so turquoise is in three. 
+207_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+208_178213475617864942,181_178100107045728983,0.99," This clue, the brown left to lavender is used.","This clue, the brown left to lavender is used."
+209_178213475617864942,183_178100107045728983,1.0,"Now We have turquoise in three,","Now We have turquoise in three,"
+210_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+211_178213475617864942,185_178100107045728983,1.0,"that means three is Nigerian,","that means three is Nigerian,"
+212_178213475617864942,187_178100107045728983,0.99, because that was clue number one.,because that was clue number one.
+213_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+215_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+216_178213475617864942,190_178100107045728983,0.99, So we're removing Nigerian from everywhere else.,So we're removing Nigerian from everywhere else.
+217_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+218_178213475617864942,192_178100107045728983,0.98,So we have in one Indonesian,"So we have in one Indonesian,"
+219_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+220_178213475617864942,194_178100107045728983,0.99,in two it's either Indian or Japanese,"in two it's either Indian or Japanese,"
+221_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+222_178213475617864942,196_178100107045728983,0.96, in three it's Nigerian,"in three it's Nigerian,"
+223_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+226_178213475617864942,203_178100107045728983,1.0,Chinese person has a hamster,Chinese person has a hamster
+227_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+229_178213475617864942,217_178100107045728983,0.88,because that's Indonesian person,because that's Indonesian
+230_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+232_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+235_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+236_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+239_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+244_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+246_178213475617864942,214_178100107045728983,0.98,Japanese person likes soy-milk,Japanese person likes soy-milk.
+247_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+248_178213475617864942,216_178100107045728983,1.0,So soy-milk cannot be in one,So soy-milk cannot be in one
+249_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+251_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+253_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+255_178213475617864942,223_178100107045728983,0.89,We have lemonade and four,Cool. We have lemonade and four
+256_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+257_178213475617864942,225_178100107045728983,1.0,meaning Japanese person cannot be number four.,meaning Japanese person cannot be number four.
+258_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+261_178213475617864942,228_178100107045728983,1.0,So it can only be two or five.,So it can only be two or five.
+262_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+263_178213475617864942,113_178100107045728983,1.0,Contradiction,Contradiction
+264_178213475617864942,232_178100107045728983,1.0,"Yes. So number two Japanese Indian,","Yes. So number two Japanese Indian,"
+265_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+267_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+268_178213475617864942,235_178100107045728983,1.0,"number four Indian Chinese,","number four Indian Chinese,"
+269_178213475617864942,238_178100107045728983,1.0,number five Japanese Indian Chinese.,number five Japanese Indian Chinese.
+270_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+271_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+275_178213475617864942,243_178100107045728983,1.0,so the Indian person is smoking the Aristoff,so the Indian person is smoking the Aristoff
+276_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+277_178213475617864942,244_178100107045728983,1.0,and Indian person can be two four or five,and Indian person can be two four or five
+278_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+281_178213475617864942,248_178100107045728983,1.0,Havana smoker is a Mirinda drinker,Havana smoker is a Mirinda drinker
+282_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+284_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+285_178213475617864942,257_178100107045728983,1.0,"That leaves us with only one drink for one, which ","That leaves us with only one drink for one, which "
+286_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+287_178213475617864942,261_178100107045728983,1.0,And we know that cain smoker is next to hot-chocol,And we know that cain smoker is next to hot-chocol
+288_178213475617864942,266_178100107045728983,1.0,There's only one space next to hot-chocolate becau,There's only one space next to hot-chocolate becau
+289_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+290_178213475617864942,268_178100107045728983,1.0,So cain has to be in two,So cain has to be in two
+291_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+294_178213475617864942,6_178100107045728983,1.0,Relation Deduction,Relation Deduction
+296_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+298_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+299_178213475617864942,273_178100107045728983,1.0,"Cain is also next to Ferret,","Cain is also next to Ferret,"
+300_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+301_178213475617864942,275_178100107045728983,1.0,so we can have Ferret in either one or three.,so we can have Ferret in either one or three.
+302_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+304_178213475617864942,278_178100107045728983,0.95,"Okay, for number three we have only two cigar bran","Okay, for number three we have only two cigar bran"
+305_178213475617864942,282_178100107045728983,0.99,And we know that it's the Indian person who likes ,And we know that it's the Indian person who likes 
+306_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+308_178213475617864942,284_178100107045728983,0.99,and we know that three is Nigerian,"and we know that three is Nigerian,"
+309_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+310_178213475617864942,286_178100107045728983,0.98,so Aristoff cannot be the one,"so Aristoff cannot be the one,"
+311_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+314_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+318_178213475617864942,290_178100107045728983,0.87,"Davidoff, sorry, or whatever. I just wrote David, ","so that's Davidoff. Davidoff, sorry, or whatever. "
+319_178213475617864942,293_178100107045728983,1.0,"So Nigerian, turquoise, almond-milk, Davidoff.","So Nigerian, turquoise, almond-milk, Davidoff."
+320_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+321_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+322_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+323_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+324_178213475617864942,299_178100107045728983,0.99,And we know that Davidoff is associated with goat,"And we know that Davidoff is associated with goat,"
+325_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+326_178213475617864942,300_178100107045728983,0.98, so also three has to be goat.,so also three has to be goat.
+327_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+329_178213475617864942,303_178100107045728983,1.0,So ferret cannot be in three.,So ferret cannot be in three.
+330_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+331_178213475617864942,306_178100107045728983,0.97,I'm removing goat from everywhere else. ,I'm removing goat from everywhere else
+332_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+333_178213475617864942,308_178100107045728983,1.0,"And we knew that ferret is next to Cain,","And we knew that ferret is next to Cain,"
+334_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+335_178213475617864942,310_178100107045728983,1.0,so it has to be in one.,so it has to be in one.
+336_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+339_178213475617864942,313_178100107045728983,1.0,"That gives us a full choices for one, so it's Indo","That gives us a full choices for one, so it's Indo"
+340_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+341_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+342_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+343_178213475617864942,319_178100107045728983,1.0,"And then three is also full, so Nigerian turquoise","And then three is also full, so Nigerian turquoise"
+344_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+345_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+346_178213475617864942,322_178100107045728983,1.0,And what does it leave us with?,And what does it leave us with?
+347_178213475617864942,323_178100107045728983,1.0,"And yeah, remove ferret from four or five.","And yeah, remove ferret from four or five."
+348_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+349_178213475617864942,324_178100107045728983,1.0,so we have in two we can have Japanese and Indian,so we have in two we can have Japanese and Indian
+350_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+351_178213475617864942,326_178100107045728983,1.0,and there is pink,and there is pink
+352_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+353_178213475617864942,329_178100107045728983,0.98,and they can drink Mirinda,and they can drink Mirinda 
+354_178213475617864942,330_178100107045728983,1.0,no we can't they can't drink Mirinda,no we can't they can't drink Mirinda
+355_178213475617864942,113_178100107045728983,1.0,Contradiction,Contradiction
+356_178213475617864942,331_178100107045728983,0.99,because they smoke Cain rather than Havana, because they smoke Cain rather than Havana
+357_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+358_178213475617864942,335_178100107045728983,1.0,and so they can and they can't have hot-chocolate,and so they can and they can't have hot-chocolate
+359_178213475617864942,336_178100107045728983,1.0,because hot-chocolate is Indonesian in one,because hot-chocolate is Indonesian in one
+360_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+361_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+362_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+363_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+364_178213475617864942,339_178100107045728983,1.0,So it's soy-milk,So it's soy-milk
+365_178213475617864942,342_178100107045728983,1.0,so it has to be Japanese.,so it has to be Japanese.
+366_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+368_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+369_178213475617864942,346_178100107045728983,1.0,"So again, we have Japanese, pink, soy, rat, Cain.","So again, we have Japanese, pink, soy, rat, Cain."
+372_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+373_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+374_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+375_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+376_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+377_178213475617864942,352_178100107045728983,0.98, So Japanese gets removed from number five as well,So Japanese gets removed from number five as well.
+378_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+379_178213475617864942,353_178100107045728983,1.0,So we have Indian and Chinese as the options for n,So we have Indian and Chinese as the options for n
+380_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+381_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+382_178213475617864942,358_178100107045728983,1.0,Soy-milk is no longer an option.,Soy-milk is no longer an option.
+384_178213475617864942,360_178100107045728983,0.99, The only option for 5 in terms of drink is Mirind,The only option for 5 in terms of drink is Mirinda
+386_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+387_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+389_178213475617864942,363_178100107045728983,0.99,And we know that Mirinda is associated with Havana,And we know that Mirinda is associated with Havana
+390_178213475617864942,365_178100107045728983,1.0,That's what they smoke.,That's what they smoke.
+391_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+392_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+394_178213475617864942,368_178100107045728983,1.0,And we know that the Indian person likes smoking A,And we know that the Indian person likes smoking A
+395_178213475617864942,370_178100107045728983,0.99,and we know that Havana is already taken,"and we know that Havana is already taken,"
+396_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+397_178213475617864942,372_178100107045728983,0.87, so Aristoff has to be 4.,so Aristoff has to be 4. So...
+398_178213475617864942,374_178100107045728983,0.93,"So... Aristoff has to be associated with Indian,","Aristoff has to be associated with Indian,"
+399_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+400_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+401_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+402_178213475617864942,376_178100107045728983,0.97, so four is Indian.,so four is Indian.
+403_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+405_178213475617864942,379_178100107045728983,1.0,"Indian can't be five as well,","Indian can't be five as well,"
+406_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+407_178213475617864942,381_178100107045728983,1.0,so it's Chinese for five.,so it's Chinese for five.
+408_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+411_178213475617864942,384_178100107045728983,0.99,"And we know that Chinese person has a hamster,","And we know that Chinese person has a hamster, "
+412_178213475617864942,386_178100107045728983,1.0,so hamster is taken,so hamster is taken
+413_178213475617864942,59_178100107045728983,1.0,Preliminary Position Deduction,Preliminary Position Deduction
+415_178213475617864942,389_178100107045728983,0.95,lizard has to be associated with Indian,so lizard has to be associated with Indian.
+416_178213475617864942,16_178100107045728983,1.0,Final Position Deduction,Final Position Deduction
+418_178213475617864942,52_178100107045728983,1.0,Restated Rule,Restated Rule
+419_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+420_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+421_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+422_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+423_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+424_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+426_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+427_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+428_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+429_178213475617864942,409_178100107045728983,0.9,"Nigerian has turquoise, yes.","Nigerian has turquoise,"
+430_178213475617864942,414_178100107045728983,0.89,"Chinese has hamster, yes.","Chinese has hamster,"
+431_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+432_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+433_178213475617864942,419_178100107045728983,0.9,"Japanese has soy-milk, yes.","Japanese has soy-milk,"
+434_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+435_178213475617864942,153_178100107045728983,0.93,"Brown is to the left of lavender, yes.","Brown is to the left of lavender,"
+436_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+437_178213475617864942,430_178100107045728983,0.93,Brown is associated with lemonade. Yes.,Brown is associated with lemonade.
+438_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+439_178213475617864942,435_178100107045728983,0.86,Davidoff has a goat. Yes.,Davidoff has a goat
+440_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+441_178213475617864942,440_178100107045728983,0.89,Emerald is Old Henry. Yes.,Emerald is Old Henry.
+442_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+443_178213475617864942,445_178100107045728983,0.87,Cain is next to ferret. True. ,Cain is next to ferret.
+444_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+446_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+447_178213475617864942,456_178100107045728983,0.99,"And hot-chocolate and ferret are, in fact, the sam","And hot-chocolate and ferret are, in fact, the sam"
+448_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+450_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+451_178213475617864942,465_178100107045728983,0.86,"Havana, Mirinda. Yes.","Havana, Mirinda."
+452_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+453_178213475617864942,470_178100107045728983,0.89,"And Indian, Aristoff. Yes.","And Indian, Aristoff."
+454_178213475617864942,38_178100107045728983,1.0,Restated Deduction,Restated Deduction
+455_178213475617864942,475_178100107045728983,1.0,Cool. I think I've done it. And this time it's 20 ,Cool. I think I've done it. And this time it's 20 

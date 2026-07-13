@@ -1,0 +1,2 @@
+num_nodes,num_edges,num_weak_components,largest_component_size,largest_component_pct,longest_path_nodes,longest_path_edges,density,first_false_relation_depth,false_relation_proportion,ungrounded_relation_proportion,trace
+1012,1372,6,1005,99.31,136,135,0.001341,2,0.293478,0.014822,R1_Zebra_lexical_modif

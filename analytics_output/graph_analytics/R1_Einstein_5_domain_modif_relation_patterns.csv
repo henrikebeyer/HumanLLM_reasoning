@@ -1,0 +1,53 @@
+index,R1_Einstein_5_domain_modif
+Final Position Deduction -> Restated Deduction,65
+Restated Deduction -> Restated Deduction,70
+Restated Deduction -> Preliminary Position Deduction,16
+Preliminary Position Deduction -> Restated Deduction,15
+Restated Deduction -> Relation Deduction,2
+Restated Deduction -> Final Position Deduction,57
+Preliminary Position Deduction -> Preliminary Position Deduction,12
+Relation Deduction -> Restated Deduction,1
+Relation Deduction -> Preliminary Position Deduction,5
+Restated Rule -> Preliminary Position Deduction,5
+Restated Rule -> Restated Rule,71
+Restated Rule -> Final Position Deduction,51
+Final Position Deduction -> Final Position Deduction,67
+Restated Deduction -> Restated Rule,6
+Restated Rule -> Contradiction,6
+Restated Rule -> Restated Deduction,8
+Restated Deduction -> Contradiction,44
+Preliminary Position Deduction -> Hypothesis,18
+Hypothesis -> Preliminary Position Deduction,10
+Hypothesis -> Restated Hypothesis,6
+Hypothesis -> Restated Deduction,4
+Restated Deduction -> Hypothesis,7
+Preliminary Position Deduction -> Restated Hypothesis,2
+Restated Hypothesis -> Relation Deduction,2
+Final Position Deduction -> Contradiction,19
+Restated Hypothesis -> Preliminary Position Deduction,2
+Restated Hypothesis -> Restated Hypothesis,5
+Restated Hypothesis -> Final Position Deduction,9
+Restated Rule -> Relation Deduction,26
+Relation Deduction -> Final Position Deduction,6
+Final Position Deduction -> Preliminary Position Deduction,11
+Preliminary Position Deduction -> Relation Deduction,3
+Relation Deduction -> Restated Hypothesis,1
+Contradiction -> Restated Deduction,12
+Contradiction -> Preliminary Position Deduction,4
+Contradiction -> Final Position Deduction,30
+Hypothesis -> Final Position Deduction,26
+Preliminary Position Deduction -> Final Position Deduction,12
+Relation Deduction -> Restated Rule,1
+Final Position Deduction -> Hypothesis,4
+Restated Deduction -> Restated Hypothesis,1
+Contradiction -> Hypothesis,2
+Hypothesis -> Hypothesis,1
+Final Position Deduction -> Relation Deduction,2
+Relation Deduction -> Hypothesis,1
+Restated Hypothesis -> Hypothesis,1
+Final Position Deduction -> Restated Hypothesis,1
+Contradiction -> Restated Hypothesis,1
+Contradiction -> Contradiction,2
+Contradiction -> Restated Rule,1
+Restated Rule -> Hypothesis,1
+Contradiction -> Relation Deduction,1

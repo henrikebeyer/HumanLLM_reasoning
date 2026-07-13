@@ -1,0 +1,6 @@
+"0","clues <- read_excel(""D:/OneDrive - University of Dundee/PhD/HumanLLM_reasoning/analytics_output/Quantitative Analysis Reasoning Traces.xlsx"", "
+"0","sheet = ""Clues combined reformatted"")"
+"0",""
+"0","items <- read_excel(""D:/OneDrive - University of Dundee/PhD/HumanLLM_reasoning/analytics_output/Quantitative Analysis Reasoning Traces.xlsx"", "
+"0","sheet = ""Items combined"")"
+"0",""

@@ -1,0 +1,10 @@
+error_type,count
+error propagation,32
+lexical spilling,7
+wrong backtracking,6
+right for wrong reason,2
+not useful,2
+error not recognised,1
+invalid conclusion,1
+self-conflict,1
+wrong clue application,1

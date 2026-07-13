@@ -1,0 +1,24 @@
+error_type,Q1,Q2,Q3,Q4
+assignment ignored,0,0,3,0
+bad justification,1,0,0,0
+clue misread,7,0,0,7
+error propagation,10,57,38,48
+error propagtation,0,3,0,0
+guessing,0,0,0,23
+hallucination,0,1,0,0
+impossible position,1,0,0,0
+invalid counterargument,0,2,0,0
+invalid inference,0,1,0,0
+invalid option,0,5,0,0
+invalid position,1,0,0,0
+not licensed,1,0,0,0
+not logical,0,0,1,0
+self-confusion,7,1,0,0
+sudden assumption,0,0,0,1
+unconcious assumption copied,0,0,0,1
+using outruled options,1,0,0,0
+wrong assumption,2,0,0,0
+wrong backtracing,0,1,0,0
+wrong backtracking,0,3,0,1
+wrong backtracking (again),0,1,0,0
+wrong option,13,8,8,6

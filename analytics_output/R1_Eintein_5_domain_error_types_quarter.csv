@@ -1,0 +1,10 @@
+error_type,Q1,Q2,Q3,Q4
+error not recognised,0,1,0,0
+error propagation,4,10,15,7
+invalid conclusion,0,0,1,0
+lexical spillover,3,2,0,4
+not useful,0,2,0,0
+right for wrong reason,0,1,0,1
+self-conflict,0,1,0,0
+wrong backtracking,0,8,0,0
+wrong clue application,0,1,0,0

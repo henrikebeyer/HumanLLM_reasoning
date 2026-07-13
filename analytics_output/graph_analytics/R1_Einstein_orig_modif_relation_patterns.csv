@@ -1,0 +1,44 @@
+index,R1_Einstein_orig_modif
+Relation Deduction -> Final Position Deduction,3
+Final Position Deduction -> Restated Deduction,33
+Restated Deduction -> Restated Deduction,208
+Restated Deduction -> Preliminary Position Deduction,13
+Restated Deduction -> Contradiction,8
+Relation Deduction -> Preliminary Position Deduction,6
+Preliminary Position Deduction -> Preliminary Position Deduction,3
+Contradiction -> Preliminary Position Deduction,2
+Contradiction -> Final Position Deduction,8
+Final Position Deduction -> Preliminary Position Deduction,9
+Preliminary Position Deduction -> Restated Deduction,11
+Restated Deduction -> Hypothesis,13
+Contradiction -> Restated Deduction,2
+Restated Rule -> Restated Rule,24
+Restated Rule -> Final Position Deduction,22
+Final Position Deduction -> Final Position Deduction,4
+Hypothesis -> Restated Hypothesis,4
+Hypothesis -> Final Position Deduction,11
+Restated Deduction -> Final Position Deduction,15
+Restated Deduction -> Restated Rule,3
+Preliminary Position Deduction -> Hypothesis,10
+Restated Hypothesis -> Final Position Deduction,6
+Restated Rule -> Restated Deduction,1
+Final Position Deduction -> Hypothesis,1
+Restated Deduction -> Relation Deduction,13
+Preliminary Position Deduction -> Final Position Deduction,6
+Hypothesis -> Preliminary Position Deduction,3
+Restated Rule -> Relation Deduction,5
+Contradiction -> Relation Deduction,2
+Relation Deduction -> Contradiction,3
+Relation Deduction -> Restated Deduction,3
+Contradiction -> Contradiction,1
+Contradiction -> Hypothesis,1
+Relation Deduction -> Relation Deduction,1
+Hypothesis -> Restated Deduction,2
+Restated Hypothesis -> Restated Deduction,4
+Restated Deduction -> Restated Hypothesis,1
+Restated Rule -> Preliminary Position Deduction,1
+Relation Deduction -> Hypothesis,2
+Preliminary Position Deduction -> Restated Hypothesis,1
+Final Position Deduction -> Contradiction,1
+Restated Hypothesis -> Restated Hypothesis,3
+Final Position Deduction -> Restated Hypothesis,1

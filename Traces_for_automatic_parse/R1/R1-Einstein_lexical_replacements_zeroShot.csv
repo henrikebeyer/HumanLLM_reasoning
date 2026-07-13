@@ -1,0 +1,1823 @@
+setup,output
+R1-Einstein-lexical-2,"Okay, let's tackle this logic puzzle. Hmm, there are 5 houses in a row, each with different attributes: color, nationality, pet, beverage, and cigar. The goal is to figure out which attribute goes with each house number from 1 to 5. Let's start by listing all the clues and see how they connect.
+
+First, let me jot down all the clues again to have them handy:
+
+1. The Nigerian likes turquoise.
+
+2. The Chinese owns the hamster.
+
+3. The Japanese drinks soy-milk.
+
+4. Brown is to the left of lavender.
+
+5. Brown is lemonade.
+
+6. Davidoff smoker has a goat.
+
+7. Emerald is Old Henry smoker.
+
+8. Almond-milk is in the middle (house 3).
+
+9. Indonesian is on the far left (house 1).
+
+10. Cain smoker is adjacent to ferret owner.
+
+11. Rat owner is adjacent to Old Henry smoker.
+
+12. Havana smoker drinks Mirinda.
+
+13. Indian is Aristoff smoker.
+
+14. Indonesian is adjacent to pink.
+
+15. Cain smoker is adjacent to hot-chocolate drinker.
+
+Alright, let's start with the fixed positions first. Clue 9 says the Indonesian is in house 1. So nationality 1 is Indonesian. Clue 8 says almond-milk is in the middle, so beverage 3 is almond-milk.
+
+Clue 14: Indonesian (house 1) is adjacent to pink. So house 2 must be pink because house 1 can't be adjacent to anything left. So color 2 is pink. Then, house 1's color must be something else. Let's remember that.
+
+Clue 4: Brown is left of lavender. So brown must be in a house before lavender. Since there are 5 houses, possible positions for brown could be 1-4, and lavender 2-5, but must be after brown. Also, clue 5 says brown is lemonade, so wherever brown is, that house's beverage is lemonade.
+
+Clue 12: Havana smoker drinks Mirinda. So wherever Havana is, Mirinda is there. Clue 7: Emerald is Old Henry smoker. So Emerald color goes with Old Henry cigar.
+
+Clue 13: Indian is Aristoff smoker. So nationality Indian smokes Aristoff.
+
+Clue 2: Chinese owns hamster. So find where Chinese is, then pet is hamster.
+
+Clue 3: Japanese drinks soy-milk. So Japanese nationality's beverage is soy-milk.
+
+Clue 1: Nigerian likes turquoise. So Nigerian's color is turquoise.
+
+Clue 6: Davidoff smoker has goat. So Davidoff = goat.
+
+Clue 10: Cain smoker is adjacent to ferret owner.
+
+Clue 11: Rat owner is adjacent to Old Henry smoker. Since Old Henry is the cigar for emerald (clue 7), the emerald house has Old Henry, so rat owner is next to that house.
+
+Clue 15: Cain smoker is adjacent to hot-chocolate drinker.
+
+Now, let's start filling in.
+
+From clue 9: House 1 is Indonesian. Clue 14 says Indonesian is adjacent to pink, so house 2 is pink. Therefore, color 2 is pink. So color 1 is not pink. The colors left are pink (house2), turquoise, brown, lavender, emerald. So house1's color could be turquoise, brown, lavender, or emerald. But clue 1: Nigerian likes turquoise. So if turquoise is in another house, then the Nigerian would be there. But house1 is Indonesian, so turquoise can't be in house1 unless the Nigerian is in house1, but that's impossible because house1 is Indonesian. So turquoise must be in a house with Nigerian nationality, which is not house1. So turquoise is in another house.
+
+Let's look at clue 1: Nigerian is in the house with turquoise. So we need to find where that is. Since house1 is Indonesian, Nigerian must be in 2-5. Let's see.
+
+Clue 3: Japanese drinks soy-milk. So find Japanese in nationality, and their beverage is soy-milk.
+
+Clue 5: Brown is lemonade. So wherever brown is, that house's drink is lemonade.
+
+Clue 8: Beverage3 is almond-milk.
+
+Clue 12: Havana smoker drinks Mirinda. So Havana and Mirinda are in the same house.
+
+Clue 7: Emerald color is Old Henry smoker. So Emerald house has Old Henry.
+
+Clue 13: Indian is Aristoff smoker. So Indian nationality smokes Aristoff.
+
+Clue 6: Davidoff smoker has goat. So Davidoff and goat are in same house.
+
+Clue 2: Chinese has hamster. So Chinese is in the house with hamster.
+
+Clue 4: Brown is left of lavender. So possible positions for brown and lavender:
+
+If brown is 1, lavender is 2-5.
+
+If brown is 2, lavender is 3-5.
+
+If brown is 3, lavender is 4-5.
+
+If brown is4, lavender is5.
+
+But also, brown's drink is lemonade (clue5). So the house with brown must have lemonade.
+
+But beverage3 is almond-milk, so brown can't be in house3. So possible brown positions: 1,2,4. But house2 is pink (clue14), so brown can't be 2. So brown is either 1 or 4. Wait, house2 is pink, so color2 is pink, so brown can't be there. If brown is in house1, then lavender is somewhere to the right. But house1 is color... if house1 is brown, then color1 is brown, nationality1 is Indonesian, beverage1 is lemonade (clue5). But then, from clue8, beverage3 is almond-milk. Let's see.
+
+If brown is house1:
+
+color1: brown
+
+Then, lavender must be in 2-5. But house2 is pink, so lavender would have to be in 3,4,5. Let's see. Then, drink1 is lemonade.
+
+But nationality1 is Indonesian. So, is that possible? Then other colors: turquoise, lavender, emerald, and the existing pink (house2) and brown (house1). Then, the remaining colors for houses3-5 are turquoise, lavender, emerald.
+
+But clue1 says Nigerian likes turquoise. So turquoise must be in a house with Nigerian nationality. Let's see if that's possible.
+
+If house1 is Indonesian and brown, then the Nigerian must be in another house with turquoise. Let's consider possible positions.
+
+Alternatively, maybe brown is in house4. Then lavender would be in house5. Let's see.
+
+If brown is house4, then drink4 is lemonade (clue5). But beverage3 is almond-milk. Then drinks would be:
+
+1: ?
+
+2: ?
+
+3: almond-milk
+
+4: lemonade
+
+5: ?
+
+Clue3: Japanese drinks soy-milk. So soy-milk is in a house. Clue12: Havana smoker has Mirinda. So Mirinda is in a house with Havana. Clue15: Cain is next to hot-chocolate. Clue10: Cain next to ferret.
+
+Let's see if we can place the drinks. We have almond-milk in 3. The drinks are mirinda, lemonade, almond-milk, soy-milk, hot-chocolate.
+
+If house4 has lemonade (if brown is4), then house4 is brown. So color4 is brown, but clue4 says brown is left of lavender. So lavender would be in 5. Then color5 is lavender. That works.
+
+Then color1 could be turquoise? No, because turquoise is for Nigerian. Wait, house1 is Indonesian. So turquoise can't be in house1. So turquoise must be in another house. Let's suppose:
+
+If brown is house4, then lavender is5. Then the remaining colors for houses1,3, and turquoise, emerald. House2 is pink. So colors left: turquoise, emerald, and house1's color. Wait, color1 hasn't been determined yet. If brown is4, color1 could be turquoise? But house1's nationality is Indonesian, so turquoise would have to be Nigerian, but that's conflicting. So turquoise must be in a house with Nigerian. So the Nigerian must be in a house where color is turquoise. So if turquoise is in house3, then Nigerian is in3. Let's try.
+
+But let's try to see possible positions.
+
+Alternatively, let's consider that if brown is house1:
+
+color1: brown
+
+Then drink1: lemonade
+
+Then lavender must be in 2-5. But house2 is pink. So lavender could be 3,4,5.
+
+But then the other colors: turquoise, emerald, and lavender.
+
+House2 is pink. So color3,4,5 would be turquoise, emerald, lavender.
+
+But then the Nigerian must be in the house with turquoise. So turquoise could be house3,4,5.
+
+But let's see if that's possible.
+
+But with house1 as brown, drink1 as lemonade, nationality1 Indonesian.
+
+House2 is pink. Let's see:
+
+House1: color=brown, nationality=Indonesian, drink=lemonade.
+
+Then, clue14 says Indonesian (house1) is adjacent to pink (house2), which is already satisfied.
+
+Now, color3 could be turquoise, emerald, or lavender.
+
+If color3 is turquoise, then nationality3 is Nigerian. Then, drink3 is almond-milk (since beverage3 is almond-milk). But that's okay. Then, house3: nationality=Nigerian, color=turquoise, drink=almond-milk.
+
+But wait, clue1 says Nigerian likes turquoise, which would fit here.
+
+But then, the remaining colors for 4 and 5 would be emerald and lavender. But from clue4, brown (house1) is left of lavender. So lavender must be after brown. So lavender could be in 4 or5. But if color3 is turquoise, then 4 or5 must be lavender. If house4 is lavender, then house5 would be emerald. Or vice versa. But clue7 says emerald is Old Henry smoker. Let's see.
+
+If house5 is emerald, then cigar5 is Old Henry. Then, according to clue11, rat owner is adjacent to Old Henry smoker. So rat would be in house4 or house5. But house5's pet would be... if house5 is emerald and Old Henry, then rat owner is next to it. Let's say house4 has the rat. Then, house4's pet is rat.
+
+But let's see. This is getting a bit complex. Maybe another approach.
+
+Let's start by filling in what's certain.
+
+House1: nationality=Indonesian (clue9), adjacent to pink (house2), so color1 is not pink. House2: color=pink.
+
+House3: beverage=almond-milk (clue8).
+
+Clue4: brown is left of lavender. So possible positions for brown and lavender:
+
+If house1 is brown, then lavender is 2-5. But house2 is pink, so lavender can't be 2. So lavender could be 3,4,5. But house3's color is unknown. If house3 is lavender, then brown is1. But house1's color would then be brown. Alternatively, if brown is in house4, lavender in5.
+
+But let's check clue5: brown is lemonade. So the house with brown has lemonade. If brown is in1, then drink1 is lemonade. If brown is in4, drink4 is lemonade.
+
+Let's see which makes more sense.
+
+If brown is1, then drink1 is lemonade. House1: Indonesian, color=brown, drink=lemonade.
+
+Then, from clue4, lavender must be in 3,4, or5. Let's tentatively assign lavender to5, so color5=lavender.
+
+Then remaining colors: house3 and4 would be turquoise and emerald. But clue1 says Nigerian likes turquoise. So turquoise must be in a house where nationality=Nigerian.
+
+If house3 is turquoise, then nationality3=Nigerian. But house3's beverage is almond-milk. So Nigerian in3, drink almond-milk. Possible.
+
+Then house4 would be emerald. Then, according to clue7, emerald is Old Henry smoker. So house4's cigar=Old Henry. Then, clue11: rat owner is adjacent to Old Henry smoker. So house4's cigar is Old Henry, so rat must be in3 or5. House3's pet is... if house4 is Old Henry, and house3's pet is rat, then clue11 is satisfied. Or house5's pet is rat.
+
+But let's proceed.
+
+House1: color=brown, nationality=Indonesian, drink=lemonade, cigar=?, pet=?
+
+House2: color=pink, nationality=?, drink=?, cigar=?, pet=?
+
+House3: color=turquoise, nationality=Nigerian, drink=almond-milk, cigar=?, pet=?
+
+House4: color=emerald, nationality=?, drink=?, cigar=Old Henry, pet=?
+
+House5: color=lavender, nationality=?, drink=?, cigar=?, pet=?
+
+Now, check clue2: Chinese owns hamster. So nationality=Chinese in the house with hamster.
+
+Clue3: Japanese drinks soy-milk. So Japanese nationality in the house with soy-milk.
+
+Clue12: Havana smoker drinks Mirinda. So wherever Havana is, Mirinda is the drink.
+
+Clue13: Indian is Aristoff smoker. So Indian nationality smokes Aristoff.
+
+Clue6: Davidoff smoker has goat. So Davidoff and goat in same house.
+
+Clue10: Cain smoker is adjacent to ferret.
+
+Clue15: Cain smoker is adjacent to hot-chocolate.
+
+Available nationalities: Nigerian (house3), Indonesian (1), remaining: Japanese, Indian, Chinese.
+
+So house4 and5 need nationalities: Japanese, Indian, Chinese.
+
+House2's nationality is also among these.
+
+So let's assign the remaining nationalities.
+
+Clue3: Japanese drinks soy-milk. So the house with soy-milk must be Japanese.
+
+Looking at drinks:
+
+Drinks assigned: house1=lemonade, house3=almond-milk.
+
+Remaining drinks: mirinda, soy-milk, hot-chocolate.
+
+House2,4,5 need these drinks.
+
+Clue12: Havana and Mirinda in same house. So one of the houses (2,4,5) has Mirinda and Havana.
+
+Clue15: Cain is adjacent to hot-chocolate.
+
+Clue10: Cain adjacent to ferret.
+
+Clue7: house4 is Old Henry (since color4=emerald).
+
+Clue11: rat is adjacent to Old Henry (house4). So rat is in3 or5.
+
+House3's pet: if house3 is Nigerian, and clue1 is satisfied, then house3's pet could be rat? But house4 is Old Henry (cigar) and house4's pet is goat? Wait, clue6 says Davidoff smoker has goat. So Davidoff is in the same house as goat. So if house4 is Old Henry, then it's not Davidoff. So the Davidoff smoker must be elsewhere.
+
+Let's try to assign the remaining cigars. Cigars available: havana, old-henry (house4), davidoff, aristoff, cain.
+
+So house1,2,3,5 need cigars: havana, davidoff, aristoff, cain.
+
+Clue13: Indian is Aristoff smoker. So wherever Indian is, that house has Aristoff.
+
+Clue12: Havana and Mirinda together.
+
+So, if a house has Mirinda, it must have Havana.
+
+So possible assignments:
+
+House2: if Mirinda is here, then cigar=Havana.
+
+House5: same.
+
+Let's suppose house5 has Mirinda and Havana. Then drink5=Mirinda, cigar5=Havana.
+
+But house5's color is lavender. Then house5's nationality? Let's see.
+
+House5's nationality could be Chinese, since clue2 says Chinese owns hamster. So if house5 is Chinese, then pet is hamster. But house5's pet would be hamster, but house2's pet? Not sure yet.
+
+Alternatively, house2: if drink is Mirinda, then cigar=Havana.
+
+But let's think step by step.
+
+Clue3: Japanese drinks soy-milk. So soy-milk must be in one of the houses: house2,4,5.
+
+If soy-milk is in house2, then nationality2=Japanese. Then cigar2 is?
+
+If house2 is Japanese and drink soy-milk, then cigar2 would be something else.
+
+Alternatively, soy-milk in house4 or5.
+
+But house4's drink? Let's see, house4's color is emerald, cigar=Old Henry. Drink?
+
+Available drinks for house4: Mirinda, soy-milk, hot-chocolate.
+
+If house4's drink is soy-milk, then nationality4=Japanese. Then house4: nationality=Japanese, drink=soy-milk. But clue3 requires Japanese to drink soy-milk, so that's possible.
+
+But house4's nationality is Japanese. Then remaining nationalities for house2 and5: Indian and Chinese.
+
+Clue2: Chinese has hamster. So Chinese in house with hamster. If house5 is Chinese, then pet5=hamster.
+
+But house5's color is lavender. Let's see.
+
+If house4 is Japanese, drink=soy-milk, then house4's attributes:
+
+color=emerald, nationality=Japanese, drink=soy-milk, cigar=Old Henry, pet=?
+
+But clue6: Davidoff smoker has goat. So Davidoff is in another house. Let's see.
+
+If house5's drink is Mirinda, then cigar5=Havana (clue12). So house5: drink=Mirinda, cigar=Havana. Then house5's nationality could be Chinese (clue2), then pet5=hamster.
+
+Then, house5's attributes:
+
+color=lavender, nationality=Chinese, drink=Mirinda, cigar=Havana, pet=hamster. That satisfies clue2.
+
+Then house2's nationality would be Indian. Because remaining nationalities are Indian and Chinese. Chinese is in5, so house2=Indian. Then, clue13 says Indian smokes Aristoff. So house2's cigar=Aristoff.
+
+So house2: color=pink, nationality=Indian, drink=?, cigar=Aristoff, pet=?
+
+But house2's drink? The remaining drinks are hot-chocolate. Because house1: lemonade, house3: almond-milk, house4: soy-milk, house5: Mirinda. So house2's drink must be hot-chocolate. Wait, no. Let's list the drinks:
+
+Total drinks: lemonade (house1), almond-milk (3), soy-milk (4), Mirinda (5). Missing is hot-chocolate. So house2's drink is hot-chocolate.
+
+Wait, that's possible. So house2: drink=hot-chocolate. Then clue15 says Cain smoker is adjacent to hot-chocolate. So Cain must be in house1 or3 (since house2 is hot-chocolate). Let's check.
+
+But house2's cigar is Aristoff (clue13). So house2's cigar is Aristoff, which is correct for Indian.
+
+So house1's cigar: remaining cigars are Davidoff, Cain. Since house1's nationality is Indonesian, which doesn't have a clue yet except nationality.
+
+Clue10: Cain smoker is adjacent to ferret owner. If Cain is in house1, then ferret must be in house2. But house2's pet is not determined yet. Let's see.
+
+House1's pet: ?
+
+House2's pet: ?
+
+House3's pet: ?
+
+House4's pet: ?
+
+House5's pet: hamster.
+
+Available pets: ferret, goat, lizard, rat.
+
+Wait, pets are ferret, goat, hamster, lizard, rat. Hamster is in house5.
+
+Clue6: Davidoff smoker has goat. So Davidoff and goat are in same house.
+
+If Davidoff is in house1, then house1's pet is goat. But house1's nationality is Indonesian. Let's see.
+
+Alternatively, Davidoff could be in house3.
+
+But house3's cigar: remaining cigars are Davidoff and Cain. If house1's cigar is Cain, then house3's would be Davidoff. Let's check.
+
+If house1's cigar is Cain, then according to clue10, Cain (house1) is adjacent to ferret owner (house2). So house2's pet is ferret.
+
+Then house2's pet is ferret.
+
+Then, house3's cigar would be Davidoff. Then, according to clue6, house3's pet is goat.
+
+So house3: pet=goat.
+
+But house3's nationality is Nigerian. So that's okay.
+
+Then, remaining pets: lizard and rat. For house4 and house5? Wait, house5's pet is hamster, so house4's pet could be rat or lizard.
+
+Clue11: rat owner is adjacent to Old Henry smoker (house4). So if house4's neighbor (3 or5) has rat. House5's pet is hamster, so house3 must have rat? But house3's pet is goat. So maybe house4's pet is rat. But house4's pet can't be rat because house4's neighbors are 3 and5. House5's pet is hamster, house3's is goat, so house4's pet would need to be adjacent to house4's Old Henry. So if house4's pet is rat, then rat is in4, which is adjacent to Old Henry (itself). That doesn't make sense. Clue11 says rat owner is adjacent to Old Henry smoker. So rat must be in3 or5. House3's pet is goat, house5's is hamster, so no. Contradiction. Hmm.
+
+Wait, maybe we made a mistake. Let's backtrack.
+
+If house3's pet is goat (because Davidoff is in house3, per clue6), then remaining pets are ferret, lizard, rat. House2's pet is ferret (if Cain is in house1). Then house4's pet could be rat or lizard. But clue11 says rat must be adjacent to Old Henry smoker (house4). So rat should be in3 or5. House3's pet is goat, house5's is hamster. So no rat there. Therefore, this path might be incorrect.
+
+Alternative approach: maybe Cain is in house5. But house5's cigar is Havana (from earlier assumption). Wait, no. If house5's drink is Mirinda, then cigar is Havana. So house5's cigar can't be Cain. So Cain must be in house1 or3.
+
+If Cain is in house3, then house3's cigar is Cain. But then clue10: Cain adjacent to ferret. So ferret would be in2 or4. House3 is in3, so adjacent to2 and4. If house3's cigar is Cain, then ferret is in2 or4. Let's see.
+
+But house3's nationality is Nigerian, color turquoise, drink almond-milk, cigar=Cain, pet=?
+
+If house3's cigar is Cain, then clue15: Cain adjacent to hot-chocolate. Hot-chocolate is in house2 (since house2's drink was hot-chocolate in previous assumption). So house2's drink is hot-chocolate, adjacent to house3 (Cain). So that works.
+
+Then, house2's attributes:
+
+color=pink, nationality=Indian, drink=hot-chocolate, cigar=Aristoff, pet=?
+
+Clue10: Cain (house3) is adjacent to ferret. So ferret must be in2 or4. If house2's pet is ferret, that works.
+
+So house2's pet=ferret.
+
+Then remaining pets: goat (from Davidoff?), rat, lizard.
+
+Clue6: Davidoff smoker has goat. So Davidoff must be in a house with goat. If Davidoff is in house4, then house4's cigar=Davidoff, pet=goat. But house4's cigar is Old Henry (clue7). No, house4's color is emerald, so cigar=Old Henry. Therefore, Davidoff can't be in house4. So Davidoff must be in house1 or5.
+
+House1's cigar: remaining options are Davidoff and Cain. If house3's cigar is Cain, then house1's could be Davidoff. So house1's cigar=Davidoff, pet=goat.
+
+So house1: nationality=Indonesian, color=brown, drink=lemonade, cigar=Davidoff, pet=goat.
+
+Then clue6 is satisfied.
+
+Now, remaining pets: rat and lizard. For houses4 and5.
+
+House5's pet is hamster. Wait, no. house5's nationality=Chinese (clue2), so house5's pet=hamster. So house5: pet=hamster.
+
+Then house4's pet must be rat or lizard.
+
+Clue11: rat owner is adjacent to Old Henry smoker (house4). So if house4's pet is rat, then rat is in4, adjacent to Old Henry smoker (itself), which doesn't work. Therefore, the rat must be in house3 or5. But house3's pet is goat, house5's is hamster. So no rat? That can't be. There's a contradiction here. So perhaps my earlier assumptions are wrong.
+
+Let's try another approach. Let's assume brown is in house4.
+
+So color4=brown, drink4=lemonade (clue5). Then lavender must be in5 (clue4).
+
+So colors:
+
+1: ?
+
+2: pink
+
+3: ?
+
+4: brown
+
+5: lavender
+
+House1's color: turquoise, emerald, or another. But clue1: Nigerian likes turquoise. So turquoise must be in a house with Nigerian.
+
+House1's nationality is Indonesian (clue9). So turquoise can't be in1. So turquoise is in3 or5. But house5 is lavender, so turquoise must be in3.
+
+Thus:
+
+House3: color=turquoise, nationality=Nigerian (clue1), drink=almond-milk (clue8).
+
+Then remaining colors for house1 and5: emerald and others? Wait, colors are pink, brown, lavender, turquoise, emerald. So:
+
+House1: color=emerald (since house3 is turquoise, house2 pink, house4 brown, house5 lavender). Wait, no. Available colors after assigning:
+
+House2: pink
+
+House3: turquoise
+
+House4: brown
+
+House5: lavender
+
+Then the remaining color for house1 is emerald. So house1: color=emerald.
+
+But clue7 says emerald is Old Henry smoker. So house1's cigar=Old Henry. But house1's nationality is Indonesian. Let's see.
+
+Then house1: color=emerald, nationality=Indonesian, cigar=Old Henry, drink=?
+
+But house1's drink isn't known yet. The drinks:
+
+house1: ?
+
+house2: ?
+
+house3: almond-milk
+
+house4: lemonade
+
+house5: ?
+
+Available drinks: mirinda, soy-milk, hot-chocolate.
+
+Clue3: Japanese drinks soy-milk. So soy-milk must be in a house with Japanese nationality.
+
+Clue12: Havana and Mirinda together.
+
+Clue15: Cain adjacent to hot-chocolate.
+
+Clue10: Cain adjacent to ferret.
+
+Clue13: Indian is Aristoff smoker.
+
+Clue2: Chinese has hamster.
+
+Now, house1's attributes: color=emerald, nationality=Indonesian, cigar=Old Henry (clue7), drink=?
+
+House1's drink could be mirinda, soy-milk, or hot-chocolate. But clue12: Havana and Mirinda together. So if house1's drink is Mirinda, then its cigar must be Havana. But house1's cigar is Old Henry, so that's a conflict. Therefore, house1's drink can't be Mirinda. So house1's drink is either soy-milk or hot-chocolate.
+
+If house1's drink is soy-milk, then nationality1=Japanese (clue3). But house1's nationality is Indonesian, so that's impossible. Therefore, house1's drink must be hot-chocolate. Then, clue15: Cain smoker is adjacent to hot-chocolate (house1). So Cain must be in house2 (since house1 is hot-chocolate). So house2's cigar=Cain.
+
+Now, house2's attributes: color=pink, nationality=?, drink=?, cigar=Cain, pet=?
+
+Clue10: Cain (house2) is adjacent to ferret owner. So ferret must be in house1 or3.
+
+House1's pet: ?
+
+House3's pet: ?
+
+House3's nationality=Nigerian. No pet clue yet.
+
+Clue6: Davidoff smoker has goat. So Davidoff and goat are together.
+
+Clue11: rat owner is adjacent to Old Henry smoker (house1). So rat must be in house2.
+
+House2's pet could be rat. Then, since house1 is Old Henry (cigar), rat in house2 is adjacent, which fits clue11.
+
+Wait, no: clue11 says rat owner is adjacent to Old Henry smoker. Old Henry is in house1, so rat must be in house2. So house2's pet=rat.
+
+Then house2: pet=rat.
+
+Clue10: Cain (house2) is adjacent to ferret owner. So ferret must be in house1 or3. If house2's pet is rat, then ferret is in1 or3.
+
+House1's pet: if adjacent to Cain (house2), then ferret could be in house1. So house1's pet=ferret.
+
+But house1's nationality=Indonesian, color=emerald, drink=hot-chocolate, cigar=Old Henry, pet=ferret. Possible.
+
+Then, remaining pets: goat, hamster, lizard.
+
+Clue2: Chinese has hamster. So Chinese in house with hamster. house5's color is lavender, so if house5's nationality is Chinese, then pet5=hamster.
+
+Clue3: Japanese drinks soy-milk. So soy-milk is in a house with Japanese nationality.
+
+Available drinks: mirinda, soy-milk.
+
+House3's drink is almond-milk, house4's is lemonade, house1's is hot-chocolate. So remaining drinks for house2 and5: mirinda and soy-milk.
+
+If house2's drink is Mirinda, then cigar=Havana (clue12). But house2's cigar is Cain. Contradiction. Therefore, house2's drink can't be Mirinda. So house2's drink must be soy-milk. Then, according to clue3, nationality2=Japanese.
+
+So house2: nationality=Japanese, drink=soy-milk, color=pink, cigar=Cain, pet=rat.
+
+Clue3 satisfied.
+
+Now, remaining nationalities: Indian and Chinese. For houses4 and5.
+
+Clue13: Indian is Aristoff smoker. So Indian nationality smokes Aristoff.
+
+House4's nationality could be Indian. Then house4's cigar=Aristoff.
+
+House4's attributes: color=brown, drink=lemonade, nationality=Indian, cigar=Aristoff, pet=?
+
+Remaining pets: goat and lizard. Because house1 has ferret, house2 has rat, house5 has hamster (clue2), so house3 and4 need pets.
+
+House3's pet: ?
+
+Clue6: Davidoff smoker has goat. So Davidoff and goat are together. The remaining cigars are Davidoff and Havana.
+
+House5's attributes: nationality=Chinese (clue2), color=lavender, pet=hamster, drink=?, cigar=?
+
+Drink5: remaining is mirinda. So drink5=mirinda, which must be paired with Havana (clue12). So house5's cigar=Havana.
+
+So house5: drink=mirinda, cigar=Havana.
+
+Then, remaining cigar is Davidoff for house3. So house3's cigar=Davidoff, pet=goat (clue6). So house3: pet=goat.
+
+Then house4's pet must be lizard.
+
+Now, let's verify all clues:
+
+1. Nigerian (house3) likes turquoise (yes).
+
+2. Chinese (house5) owns hamster (yes).
+
+3. Japanese (house2) drinks soy-milk (yes).
+
+4. Brown (4) is left of lavender (5) (yes).
+
+5. Brown (4) drinks lemonade (yes).
+
+6. Davidoff smoker (house3) has goat (yes).
+
+7. Emerald (house1) is Old Henry smoker (yes).
+
+8. Almond-milk is in middle (house3) (yes).
+
+9. Indonesian is on far left (house1) (yes).
+
+10. Cain smoker (house2) is adjacent to ferret (house1) (yes).
+
+11. Rat owner (house2) is adjacent to Old Henry smoker (house1) (yes).
+
+12. Havana smoker (house5) drinks Mirinda (yes).
+
+13. Indian (house4) is Aristoff smoker (yes).
+
+14. Indonesian (house1) is adjacent to pink (house2) (yes).
+
+15. Cain smoker (house2) is adjacent to hot-chocolate (house1) (yes).
+
+All clues are satisfied. Now, let's check the pets:
+
+Pets:
+
+1: ferret
+
+2: rat
+
+3: goat
+
+4: lizard
+
+5: hamster
+
+Yes, all five pets are accounted for.
+
+Cigars:
+
+1: Old Henry
+
+2: Cain
+
+3: Davidoff
+
+4: Aristoff
+
+5: Havana
+
+All cigars accounted for.
+
+Nationalities:
+
+1: Indonesian
+
+2: Japanese
+
+3: Nigerian
+
+4: Indian
+
+5: Chinese
+
+All present.
+
+Colors:
+
+1: emerald
+
+2: pink
+
+3: turquoise
+
+4: brown
+
+5: lavender
+
+All correct.
+
+Drinks:
+
+1: hot-chocolate
+
+2: soy-milk
+
+3: almond-milk
+
+4: lemonade
+
+5: mirinda
+
+Yes.
+
+This seems to fit all the clues.
+
+#############
+|        |    1    |    2    |    3    |    4    |    5    |
+| color  | emerald | pink    | turquise| brown   | lavender|
+| nationality | indonesian | japanese | nigerian | indian   | chinese |
+| pet  | ferret  | rat     | goat    | lizard  | hamster |
+| beverage | hot-chocolate | soy-milk | almond-milk | lemonade | mirinda |
+| cigar  | old-henry | cain    | davidoff | aristoff | havana  |
+#############"
+R1-Einstein-lexical-3,"Alright, let's tackle this logic puzzle step by step. First, I'll list out all the categories and the options for each. We have five categories: color, nationality, pet, beverage, and cigar, each with five different options. The goal is to fill out a 5x5 grid where each row represents a house (numbered 1 to 5) and each column represents the attributes for that house.
+
+Let me start by jotting down all the clues provided and see how they can help me place the elements correctly.
+
+1. The Malaysian likes apricot.
+
+2. The Indian owns the rat.
+
+3. The Argentine drinks 7up.
+
+4. Light-blue is to the left of blood-red.
+
+5. Light-blue is the person drinking Fanta.
+
+6. Swisher smoker owns the frog.
+
+7. Emerald is the Oliveros smoker.
+
+8. Soy-milk is in the middle (position 3).
+
+9. Chinese is on the far left (position 1).
+
+10. Chaman smoker is adjacent to the turtle owner.
+
+11. Rabbit owner is adjacent to Oliveros smoker.
+
+12. Vegafina smoker drinks Mirinda.
+
+13. French is the Cain smoker.
+
+14. Chinese is adjacent to lavender lover.
+
+15. Chaman smoker is adjacent to almond-milk drinker.
+
+Okay, starting with clue 9: Chinese is in position 1. So nationality 1 is Chinese.
+
+Clue 14: Chinese is next to someone who likes lavender. Since Chinese is in 1, the adjacent house (2) must like lavender. So color 2 is lavender. Wait, but color 1 could also be lavender if Chinese is next to it. Wait, no. If Chinese is in 1, then adjacent is 2. So either 1 is lavender and Chinese is adjacent, but Chinese is in 1, so maybe color 1 is lavender. Wait, but clue 14 says Chinese is on the left or right of the person who likes lavender. So if Chinese is in 1, then lavender must be in 2. Because Chinese can't be on the left of position 0. So color 2 is lavender. Therefore, color 2 is lavender. Wait, but the colors are lavender, light-blue, apricot, blood-red, emerald. So maybe color 2 is lavender, and nationality 1 is Chinese. Okay.
+
+Clue 1: Malaysian likes apricot. So wherever the Malaysian is, their color is apricot. So we need to find where Malaysian nationality is, and set their color to apricot.
+
+Clue 3: Argentine drinks 7up. So nationality Argentine is in a house where beverage is 7up.
+
+Clue 4: Light-blue is to the left of blood-red. So light-blue must be in a lower-numbered house than blood-red.
+
+Clue 5: Light-blue is Fanta drinker. So the person with light-blue color drinks Fanta.
+
+Clue 8: Soy-milk is in the middle (position 3). So beverage 3 is soy-milk.
+
+Clue 12: Vegafina smoker drinks Mirinda. So wherever Vegafina is, the beverage is Mirinda.
+
+Clue 13: French is Cain smoker. So French nationality has Cain cigar.
+
+Clue 7: Emerald color is Oliveros smoker. So whoever has emerald color smokes Oliveros.
+
+Clue 6: Swisher smoker owns the frog. So Swisher cigar's pet is frog.
+
+Clue 2: Indian owns the rat. So Indian nationality has pet rat.
+
+Clue 10: Chaman smoker is adjacent to turtle owner.
+
+Clue 11: Rabbit owner is adjacent to Oliveros smoker (since Oliveros is the emerald color person from clue 7).
+
+Clue 15: Chaman smoker is adjacent to almond-milk drinker.
+
+Let me try to start piecing this together step by step.
+
+First, nationality 1 is Chinese (clue 9). Color 2 is lavender (from clue 14: Chinese is adjacent to lavender, so house 2's color is lavender). Wait, but clue 14 says Chinese is on the left or right of lavender lover. Since Chinese is in 1, lavender must be in 2. So color 2 is lavender. Then, the remaining colors are light-blue, apricot, blood-red, emerald for positions 1,3,4,5. Wait, no. Wait, color 2 is lavender, so the remaining colors are light-blue, apricot, blood-red, emerald for positions 1,3,4,5. But we need to place them.
+
+Clue 4: light-blue is left of blood-red. So light-blue must be in a lower-numbered house than blood-red. Possible positions: light-blue in 1, blood-red in 3,4,5; light-blue in 3, blood-red in 4 or 5; etc. But also, clue 5 says light-blue is Fanta drinker. So wherever light-blue is, beverage is Fanta.
+
+Clue 8: beverage 3 is soy-milk. So position 3's beverage is soy-milk.
+
+Clue 3: Argentine drinks 7up. So beverage for Argentine is 7up. Let's note that.
+
+Clue 1: Malaysian likes apricot. So wherever Malaysian is, color is apricot.
+
+Clue 7: Emerald color is Oliveros smoker. So color emerald's cigar is Oliveros.
+
+Clue 12: Vegafina smoker drinks Mirinda. So Vegafina's beverage is Mirinda.
+
+Clue 13: French is Cain smoker. So French nationality's cigar is Cain.
+
+Clue 6: Swisher smoker owns frog.
+
+Clue 2: Indian owns rat.
+
+Clue 10: Chaman smoker is adjacent to turtle owner.
+
+Clue 11: Rabbit owner is adjacent to Oliveros smoker (since Oliveros is emerald's cigar, so rabbit owner is next to emerald color).
+
+Clue 15: Chaman smoker is adjacent to almond-milk drinker.
+
+Let me try to assign nationalities first. We know nationality 1 is Chinese. The remaining nationalities are Malaysian, Argentine, French, Indian.
+
+Clue 1: Malaysian is in some house, and their color is apricot. Clue 3: Argentine drinks 7up. Clue 13: French is Cain smoker. Clue 2: Indian owns rat.
+
+Let's see if we can place the beverages. We know position 3's beverage is soy-milk (clue 8). Clue 5: light-blue is Fanta. Clue 3: Argentine drinks 7up. Clue 12: Vegafina smoker drinks Mirinda. Clue 15: Chaman smoker is next to almond-milk. The beverages are Mirinda, Fanta, soy-milk, 7up, almond-milk. So we have:
+
+House 1: Chinese, color ?, pet ?, beverage ?, cigar ?
+
+House 2: nationality ?, color lavender, pet ?, beverage ?, cigar ?
+
+House 3: nationality ?, color ?, pet ?, beverage soy-milk, cigar ?
+
+House 4: nationality ?, color ?, pet ?, beverage ?, cigar ?
+
+House 5: nationality ?, color ?, pet ?, beverage ?, cigar ?
+
+From clue 5: light-blue is Fanta. Let's assume light-blue is in position 1. Then beverage 1 is Fanta. But house 1's nationality is Chinese. Then beverage 1 would be Fanta. But clue 3 says Argentine drinks 7up. So if Argentine is in another position, say house 4, then beverage 4 is 7up. But let's check.
+
+Alternatively, light-blue could be in position 2, but house 2's color is lavender (from clue 14), so that's not possible. So light-blue can't be in 2. Therefore, light-blue must be in 1, 3, 4, or 5. But since clue 4 says light-blue is left of blood-red, and we need to place blood-red somewhere to the right.
+
+If light-blue is in 1, then blood-red must be in 2,3,4,5. But house 2's color is lavender, so blood-red can't be there. So blood-red would be in 3,4,5. Then light-blue in 1, Fanta in 1. But then house 1's beverage is Fanta. Then the beverages would be:
+
+1: Fanta
+
+3: soy-milk
+
+So remaining beverages: Mirinda, 7up, almond-milk for 2,4,5.
+
+Clue 3: Argentine drinks 7up, so Argentine is in the house where beverage is 7up. Let's say beverage 4 is 7up, so Argentine is in 4.
+
+Then beverage 5 would be either Mirinda or almond-milk. Clue 12: Vegafina smoker drinks Mirinda. So if beverage 5 is Mirinda, then cigar 5 is Vegafina. Clue 15: Chaman smoker is adjacent to almond-milk. If beverage 5 is Mirinda, then almond-milk would be in 4 or 5. But 4 has 7up. So maybe beverage 2 is almond-milk. But beverage 2 is not yet assigned. Wait, beverages:
+
+1: Fanta
+
+2: ?
+
+3: soy-milk
+
+4: 7up
+
+5: ?
+
+So remaining beverages for 2 and 5: Mirinda and almond-milk.
+
+If Vegafina is in 5 (since Vegafina drinks Mirinda), then beverage 5 is Mirinda, so cigar 5 is Vegafina. Then beverage 2 would be almond-milk. Then, clue 15 says Chaman smoker is adjacent to almond-milk drinker. So if beverage 2 is almond-milk, then Chaman smoker must be in 1 or 3. But house 1's cigar is yet to be determined. Let's see.
+
+But let's also check clue 10: Chaman smoker is adjacent to turtle owner. So wherever Chaman is, next to it is turtle.
+
+Clue 11: Rabbit owner is adjacent to Oliveros smoker (emerald color). So rabbit is next to emerald.
+
+Clue 7: emerald is Oliveros smoker. So emerald color is in some house, and that house's cigar is Oliveros.
+
+Let's try to place colors. So far:
+
+House 1: color ?
+
+House 2: lavender
+
+Houses 3-5: light-blue (if not in 1), apricot, blood-red, emerald.
+
+Wait, if house 1's color is light-blue (from earlier assumption), then color 1 is light-blue, beverage 1 is Fanta. Then remaining colors for 3,4,5: apricot, blood-red, emerald. From clue 1: Malaysian likes apricot. So Malaysian is in the house with apricot color. Let's say color 3 is apricot, then nationality 3 is Malaysian. Then color 4 would be blood-red (since light-blue is in 1, blood-red must be to the right), so color 4 is blood-red. Then color 5 is emerald. Then:
+
+1: light-blue
+
+2: lavender
+
+3: apricot
+
+4: blood-red
+
+5: emerald
+
+That leaves emerald in 5, so cigar 5 is Oliveros (clue 7). Wait, no: clue 7 says emerald is Oliveros smoker. So cigar 5 is Oliveros. Then, from clue 11: rabbit owner is adjacent to Oliveros smoker (house 5). So rabbit must be in 4 or 6, but there's no 6. So rabbit is in 4. So pet 4 is rabbit.
+
+But let's check if that's possible. Let's proceed.
+
+So colors:
+
+1: light-blue
+
+2: lavender
+
+3: apricot
+
+4: blood-red
+
+5: emerald
+
+Nationalities:
+
+1: Chinese
+
+3: Malaysian (since color 3 is apricot, clue 1)
+
+4: ?
+
+5: ?
+
+Remaining nationalities: Argentine, French, Indian.
+
+Clue 3: Argentine drinks 7up, which we placed in house 4's beverage. So if beverage 4 is 7up, then nationality 4 is Argentine. Then nationality 5 must be either French or Indian. Clue 2: Indian owns rat. So if Indian is in 5, then pet 5 is rat. But clue 2 says Indian owns rat. Alternatively, if Indian is in another house. Let's see.
+
+Wait, house 4's nationality is Argentine (from beverage 4:7up), so nationality 4: Argentine. Then nationality 5 is either French or Indian. Let's check clue 13: French is Cain smoker. So wherever French is, their cigar is Cain. Let's suppose nationality 5 is Indian, then pet 5 is rat (clue 2). But then nationality 5: Indian, pet 5: rat. Then nationality 5 is Indian, which leaves French for house 5? Wait, no. Nationalities left after 1: Chinese, 3: Malaysian, 4: Argentine: remaining are French and Indian. So house 5 must be either French or Indian. If house 5 is Indian, then pet 5 is rat. But then French would be in house 5? Wait, no. Wait, house 5 can't be both French and Indian. Let me clarify:
+
+Nationalities:
+
+1: Chinese
+
+2: ?
+
+3: Malaysian
+
+4: Argentine
+
+5: ?
+
+Available: French and Indian. So 2 and 5 must be French and Indian. But wait, house 2's nationality is still unknown. Wait, no, nationalities are 5 total: Malaysian, Argentine, French, Chinese, Indian. So we've assigned 1: Chinese, 3: Malaysian, 4: Argentine. Remaining are French and Indian for houses 2 and 5.
+
+So house 2 could be French or Indian, and house 5 the other.
+
+Clue 13: French is Cain smoker. So if French is in house 2, then cigar 2 is Cain. If French is in 5, then cigar 5 is Cain. But from clue 7, house 5's cigar is Oliveros (since color 5 is emerald). So French can't be in 5, because that would require cigar 5 to be Cain, but it's Oliveros. Therefore, French must be in house 2 or another house. Wait, house 5's cigar is Oliveros (clue 7), so French can't be in 5. Therefore, French must be in house 2 or another. Wait, house 2's nationality is either French or Indian. If French is in house 2, then cigar 2 is Cain (clue 13). But house 2's color is lavender, so that's okay.
+
+So let's assign:
+
+House 2: French, cigar: Cain.
+
+Then nationality 5 is Indian, pet 5: rat (clue 2).
+
+So nationalities:
+
+1: Chinese
+
+2: French
+
+3: Malaysian
+
+4: Argentine
+
+5: Indian
+
+Now, check cigars:
+
+House 2: Cain (from clue 13)
+
+House 5: Oliveros (from clue 7, since color 5 is emerald)
+
+House 1: ?
+
+House 3: ?
+
+House 4: ?
+
+Cigars available: Vegafina, Oliveros, Swisher, Cain, Chaman.
+
+Used so far: Oliveros (5), Cain (2). Remaining: Vegafina, Swisher, Chaman.
+
+Clue 12: Vegafina smoker drinks Mirinda. We have beverages:
+
+1: Fanta (from clue 5, since color 1 is light-blue)
+
+2: ?
+
+3: soy-milk
+
+4: 7up (Argentine)
+
+5: ?
+
+Available beverages for 2 and 5: Mirinda and almond-milk (since beverages are Mirinda, Fanta, soy-milk, 7up, almond-milk).
+
+Clue 12: Vegafina smoker drinks Mirinda. So if Vegafina is in house 5, then beverage 5 is Mirinda. But house 5's nationality is Indian, and we need to check if that's possible. Alternatively, Vegafina could be in another house.
+
+Wait, house 5's beverage is either Mirinda or almond-milk. If Vegafina is in 5, then beverage 5 is Mirinda. Then, clue 15: Chaman smoker is adjacent to almond-milk drinker. If beverage 5 is Mirinda, then almond-milk must be in 4 or 5. But 4's beverage is 7up, so almond-milk would have to be in 5, but that's conflicting. So perhaps Vegafina is in house 2. Wait, no, house 2's cigar is Cain. So Vegafina must be in house 1,3,4, or 5. House 5's cigar is Oliveros, so Vegafina can't be there. House 2's cigar is Cain. So Vegafina could be in 1,3, or 4.
+
+If Vegafina is in house 1, then beverage 1 is Mirinda. But house 1's beverage is Fanta (from clue 5). So that's a conflict. Therefore, Vegafina can't be in 1. If Vegafina is in 3, then beverage 3 is Mirinda. But beverage 3 is soy-milk (clue 8). Conflict. So Vegafina must be in house 4. Then beverage 4 is Mirinda. But house 4's beverage is 7up (from clue 3, Argentine drinks 7up). So conflict again. Therefore, there's a problem here. Wait, maybe my earlier assumption about light-blue in house 1 is wrong.
+
+Let me backtrack. Maybe light-blue isn't in house 1. Let me try placing light-blue in house 3.
+
+Wait, clue 4: light-blue is left of blood-red. So if light-blue is in 3, blood-red must be in 4 or 5. But then clue 5 says light-blue drinks Fanta, so beverage 3 is Fanta. But clue 8 says beverage 3 is soy-milk. Conflict. So light-blue can't be in 3.
+
+If light-blue is in 4, then blood-red is in 5. But beverage 4 would be Fanta (clue 5). Then beverage 3 is soy-milk. But clue 3: Argentine drinks 7up. So if Argentine is in house 5, beverage 5 is 7up. But that's conflicting because blood-red is in 5, and light-blue is in 4, beverage 4 is Fanta. Then beverages:
+
+1: ?
+
+2: ?
+
+3: soy-milk
+
+4: Fanta
+
+5: 7up (Argentine)
+
+But then beverages left for 1 and 2: Mirinda, almond-milk.
+
+Clue 12: Vegafina smoker drinks Mirinda. So if Vegafina is in 1 or 2, their beverage is Mirinda. Let's say Vegafina is in 1, then beverage 1 is Mirinda. Then house 1's beverage is Mirinda, cigar is Vegafina. Then remaining beverage for 2 is almond-milk. Then clue 15: Chaman smoker is adjacent to almond-milk (house 2), so Chaman must be in 1 or 3. If Chaman is in 3, then house 3's cigar is Chaman. But house 3's beverage is soy-milk. Let's see.
+
+But this might get complicated. Maybe I need to try a different approach.
+
+Alternative approach: Since clue 8 places soy-milk in position 3, let's start there.
+
+House 3: beverage = soy-milk.
+
+Clue 5: light-blue is Fanta. So light-blue is in some house where beverage is Fanta.
+
+Clue 4: light-blue is left of blood-red.
+
+Clue 7: emerald is Oliveros smoker.
+
+Clue 12: Vegafina smoker drinks Mirinda.
+
+Clue 13: French is Cain smoker.
+
+Clue 9: Chinese in 1.
+
+Clue 14: Chinese (1) is adjacent to lavender (house 2).
+
+So color 2: lavender.
+
+Now, let's assign colors:
+
+Possible colors: lavender (2), light-blue, apricot, blood-red, emerald.
+
+Clue 1: Malaysian likes apricot.
+
+Clue 4: light-blue < blood-red.
+
+Clue 5: light-blue → Fanta.
+
+Clue 7: emerald → Oliveros.
+
+Let me try color assignments:
+
+Option 1:
+
+House 1: light-blue (Fanta)
+
+Then blood-red must be in 2-5, but house 2 is lavender. So blood-red in 3,4,5.
+
+House 3: apricot (Malaysian)
+
+House 4: blood-red
+
+House 5: emerald (Oliveros)
+
+But then light-blue is 1, blood-red 4. That satisfies clue 4.
+
+Colors:
+
+1: light-blue
+
+2: lavender
+
+3: apricot
+
+4: blood-red
+
+5: emerald
+
+Then nationalities:
+
+1: Chinese
+
+3: Malaysian
+
+4: Argentine (since beverage 4 is 7up, clue 3)
+
+5: ?
+
+Remaining nationalities: French and Indian.
+
+House 5's nationality: if 5 is Indian, then pet 5 is rat (clue 2). Then French would be in house 2 or 5. But house 5 can't be both Indian and French. Wait, nationalities left after 1: Chinese, 3: Malaysian, 4: Argentine: remaining are French and Indian for houses 2 and 5.
+
+So house 2: French or Indian.
+
+If house 2 is French, then cigar 2 is Cain (clue 13). Then house 5 is Indian, pet 5: rat.
+
+Let's proceed with that:
+
+Nationalities:
+
+1: Chinese
+
+2: French
+
+3: Malaysian
+
+4: Argentine
+
+5: Indian
+
+Pets:
+
+5: rat (clue 2)
+
+From clue 6: Swisher smoker owns frog. So Swisher → frog.
+
+Clue 10: Chaman smoker adjacent to turtle owner.
+
+Clue 11: Rabbit owner adjacent to Oliveros smoker (house 5's cigar is Oliveros). So rabbit must be in 4 or 5. But house 5's pet is rat, so rabbit in 4. So pet 4: rabbit.
+
+Then pets left: turtle, frog, chinchilla.
+
+Houses 1,2,3 need pets: turtle, frog, chinchilla.
+
+Clue 6: Swisher smoker owns frog. So Swisher → frog.
+
+Clue 10: Chaman adjacent to turtle.
+
+Clue 11: rabbit is in 4.
+
+Now, let's assign cigars:
+
+Cigars available: Vegafina, Oliveros (5), Cain (2), Swisher, Chaman.
+
+House 5: Oliveros
+
+House 2: Cain
+
+Remaining cigars: Vegafina, Swisher, Chaman for houses 1,3,4.
+
+Clue 12: Vegafina smoker drinks Mirinda. So Vegafina's beverage is Mirinda. The remaining beverages are:
+
+1: Fanta (light-blue)
+
+2: ?
+
+3: soy-milk
+
+4: 7up (Argentine)
+
+5: ?
+
+Beverages left for 2 and 5: Mirinda and almond-milk.
+
+If Vegafina is in house 1, but house 1's beverage is Fanta, which conflicts with Vegafina needing Mirinda. So Vegafina can't be in 1. If Vegafina is in house 5, then beverage 5 is Mirinda. But house 5's nationality is Indian, and we need to assign beverage 5. Then beverage 5 is Mirinda, so cigar 5 is Vegafina. But house 5's cigar is Oliveros (from clue 7), so conflict. Therefore, Vegafina must be in house 4. House 4's beverage is 7up, which would conflict with Vegafina needing Mirinda. Therefore, Vegafina must be in house 3 or another.
+
+Wait, house 3's beverage is soy-milk. So if Vegafina is in house 3, then beverage 3 must be Mirinda, but it's soy-milk. Conflict. Therefore, Vegafina must be in house 5, but that's Oliveros. So this is a problem. Maybe my initial assumption about light-blue in 1 is wrong.
+
+Alternative approach: Let's place light-blue in house 4. Then blood-red in 5. But beverage 4 would be Fanta. Then beverage 3 is soy-milk. Beverage 4: Fanta. Beverage 5: ?. Clue 3: Argentine drinks 7up. So Argentine would be in house 5 with beverage 7up. But house 5's color is blood-red. Then:
+
+Colors:
+
+1: ?
+
+2: lavender
+
+3: apricot
+
+4: light-blue
+
+5: blood-red
+
+But clue 4 requires light-blue to be left of blood-red, which is satisfied. Then light-blue is 4, blood-red 5. Then clue 5: beverage 4 is Fanta.
+
+Nationalities:
+
+1: Chinese
+
+3: Malaysian (apricot)
+
+4: ?
+
+5: Argentine (beverage 7up)
+
+But house 5's color is blood-red, which isn't linked to any nationality yet. Then remaining nationalities for houses 2 and 4: French and Indian.
+
+Clue 13: French is Cain smoker. If French is in house 2, then cigar 2 is Cain. Then Indian is in house 4. But house 4's pet would be... clue 2 says Indian owns rat, so if Indian is in 4, pet 4 is rat. But then house 5's pet is... ?
+
+Pets left: turtle, frog, chinchilla, rabbit.
+
+But clue 11 says rabbit owner is adjacent to Oliveros smoker (house 5's cigar is Oliveros if house 5's color is emerald, but in this case house 5 is blood-red. Wait, this approach may not work because clue 7 says emerald is Oliveros smoker. So if emerald isn't placed yet, that's a problem. Wait, in this scenario, colors are:
+
+1: ?
+
+2: lavender
+
+3: apricot
+
+4: light-blue
+
+5: blood-red
+
+But we haven't placed emerald. The colors must be lavender, light-blue, apricot, blood-red, emerald. So emerald must be in house 1. Then:
+
+House 1: emerald
+
+Color 1: emerald, which makes cigar 1 Oliveros (clue 7). Then beverage 1: ?
+
+But clue 5 says light-blue (house 4) drinks Fanta. Beverage 3 is soy-milk. Beverage 4: Fanta. Beverage 5: 7up (Argentine). Beverage 1 and 2 left: Mirinda and almond-milk.
+
+Clue 12: Vegafina smoker drinks Mirinda. So if Vegafina is in house 1, then beverage 1 is Mirinda. But house 1's color is emerald, and cigar is Oliveros (clue 7). Wait, no: clue 7 says emerald is Oliveros smoker. So house 1's cigar is Oliveros. Then Vegafina must be in another house. If Vegafina is in house 2, then beverage 2 is Mirinda. Then beverage 1 would be almond-milk. Then clue 15: Chaman smoker is adjacent to almond-milk drinker (house 1). So Chaman would be in house 2. Then cigar 2 is Chaman. But house 2's nationality is French or Indian. If house 2 is French, then cigar 2 is Cain (clue 13), but we just assigned Chaman. Conflict. So this approach is not working.
+
+This seems too tangled. Maybe I should try a different color arrangement.
+
+Alternative color setup:
+
+House 1: light-blue (Fanta)
+
+House 2: lavender
+
+House 3: blood-red (but clue 4 requires light-blue left of blood-red, so light-blue in 1, blood-red in 3,4,5)
+
+Wait, but house 3's beverage is soy-milk. Then light-blue is 1, Fanta there. House 3: blood-red, beverage soy-milk. Then remaining colors: apricot and emerald for houses 4 and 5.
+
+Clue 1: Malaysian likes apricot. So house 4 or 5 is Malaysian. If house 4: apricot, then nationality 4: Malaysian. Then house 5's color is emerald (Oliveros smoker).
+
+Nationalities:
+
+1: Chinese
+
+3: ?
+
+4: Malaysian
+
+5: ?
+
+But nationality 3 would need to be Argentine, French, or Indian. Clue 3: Argentine drinks 7up. If house 3's beverage is soy-milk, then Argentine can't be there. So Argentine must be in house 5 if beverage 5 is 7up. But house 5's color is emerald. Then:
+
+House 5: Argentine, color emerald, beverage 7up. But clue 3 says Argentine drinks 7up, so that works. Then nationality 5: Argentine. But then remaining nationalities for 3 and 2: French and Indian.
+
+House 2: nationality ?
+
+House 3: nationality ?
+
+Clue 2: Indian owns rat. So if Indian is in house 3, pet 3 is rat. But house 3's color is blood-red, which isn't linked to any nationality.
+
+Clue 13: French is Cain smoker. If French is in house 2, then cigar 2 is Cain.
+
+Cigars:
+
+House 1: ?
+
+House 2: Cain (if French)
+
+House 3: ?
+
+House 4: ?
+
+House 5: Oliveros (clue 7, emerald)
+
+Clue 6: Swisher smoker owns frog. So Swisher → frog.
+
+Clue 10: Chaman adjacent to turtle.
+
+Clue 11: Rabbit adjacent to Oliveros (house 5), so rabbit in 4 or 5. If house 5's pet is rabbit, but house 5's nationality is Argentine. Then pets:
+
+House 5: rabbit? But clue 2 says Indian owns rat. So if Indian is in house 3, pet 3 is rat.
+
+This is getting too complicated. Let me try to summarize what I have so far and see where the contradictions are.
+
+Current setup based on initial assumptions:
+
+Colors:
+
+1: light-blue (Fanta)
+
+2: lavender
+
+3: apricot (Malaysian)
+
+4: blood-red
+
+5: emerald (Oliveros)
+
+Nationalities:
+
+1: Chinese
+
+2: French (Cain)
+
+3: Malaysian
+
+4: Argentine (7up)
+
+5: Indian (rat)
+
+Beverages:
+
+1: Fanta
+
+2: ?
+
+3: soy-milk
+
+4: 7up
+
+5: ?
+
+Cigars:
+
+1: ?
+
+2: Cain
+
+3: ?
+
+4: ?
+
+5: Oliveros
+
+Remaining cigars: Vegafina, Swisher, Chaman.
+
+Pets:
+
+5: rat
+
+Clue 6: Swisher → frog. So need to find where Swisher is.
+
+Clue 10: Chaman adjacent to turtle.
+
+Clue 11: rabbit adjacent to Oliveros (house 5). So rabbit in 4.
+
+So pet 4: rabbit.
+
+Then remaining pets: turtle, frog, chinchilla for houses 1,2,3.
+
+Clue 6: Swisher smoker has frog. So if Swisher is in house 1,2,3.
+
+If Swisher is in house 3, then pet 3: frog. Then house 3's pet is frog.
+
+Then remaining pets for 1 and 2: turtle and chinchilla.
+
+Clue 10: Chaman adjacent to turtle. Suppose Chaman is in house 2, then turtle must be in 1 or 3. If turtle is in 1, then pet 1: turtle. Then Chaman in 2 is adjacent to turtle in 1. That works. So:
+
+House 1: pet turtle
+
+House 2: pet chinchilla
+
+House 3: pet frog
+
+House 4: rabbit
+
+House 5: rat
+
+Then cigars:
+
+House 3: Swisher (frog)
+
+House 2: Cain (already assigned)
+
+House 1: ?
+
+House 4: ?
+
+House 5: Oliveros
+
+Remaining cigars: Vegafina, Chaman.
+
+Clue 12: Vegafina drinks Mirinda. Available beverages: house 2 and 5. Beverages left: Mirinda and almond-milk.
+
+If Vegafina is in house 1, then beverage 1 is Mirinda, but house 1's beverage is Fanta. Conflict. If Vegafina is in house 5, beverage 5 is Mirinda. Then house 5's beverage is Mirinda, which is possible. But house 5's nationality is Indian, and clue 15 says Chaman smoker is adjacent to almond-milk drinker. If house 5's beverage is Mirinda (Vegafina), then almond-milk must be in 4 or 5. House 4's beverage is 7up, so almond-milk in 5, but house 5's beverage is Mirinda. Conflict. So Vegafina can't be in 5. Therefore, Vegafina must be in house 4. Then beverage 4 is Mirinda, but house 4's beverage is 7up. Conflict. Therefore, this is impossible. So there's a mistake.
+
+Alternative: Maybe Vegafina is in house 2. But house 2's cigar is Cain. So no. Therefore, the initial assumption must be wrong.
+
+This indicates that the initial color assignment might be incorrect. Let's try a different color arrangement.
+
+Alternative color setup:
+
+House 1: lavender (but clue 14 says Chinese is adjacent to lavender, so Chinese in 1, lavender in 2. So this doesn't work.)
+
+Wait, clue 14 says Chinese is adjacent to lavender. So Chinese in 1, lavender in 2. So that's fixed. So color 2 is lavender.
+
+Then, colors for 1,3,4,5: light-blue, apricot, blood-red, emerald.
+
+Clue 4: light-blue < blood-red.
+
+Clue 5: light-blue → Fanta.
+
+Clue 1: Malaysian → apricot.
+
+Let me try:
+
+House 1: light-blue (Fanta)
+
+House 3: apricot (Malaysian)
+
+House 4: blood-red
+
+House 5: emerald (Oliveros)
+
+Nationalities:
+
+1: Chinese
+
+3: Malaysian
+
+4: Argentine (7up)
+
+5: Indian (rat)
+
+2: French (Cain)
+
+Beverages:
+
+1: Fanta
+
+3: soy-milk
+
+4: 7up
+
+5: almond-milk (remaining)
+
+2: Mirinda (since Vegafina needs to be placed and drinks Mirinda)
+
+So beverage 2: Mirinda → Vegafina smoker is house 2.
+
+Cigars:
+
+House 2: Vegafina (beverage Mirinda)
+
+But clue 13: French is Cain smoker. So house 2's cigar should be Cain. Conflict here. Therefore, this is impossible.
+
+Thus, house 2 can't have Vegafina because it's French with Cain. Therefore, Vegafina must be elsewhere. But where?
+
+If house 5's beverage is almond-milk, then clue 15: Chaman adjacent to almond-milk. So Chaman in 4 or 5. If Chaman in 4, then adjacent to 5's almond-milk. So cigar 4: Chaman.
+
+Then remaining cigars: Swisher and Chaman.
+
+Clue 6: Swisher → frog.
+
+Assuming Swisher is in house 3, then pet 3: frog.
+
+Then pets:
+
+1: ?
+
+2: ?
+
+3: frog
+
+4: ?
+
+5: rat
+
+Clue 10: Chaman (house 4) adjacent to turtle. So turtle in 3 or 5. But 5 has rat, so turtle in 3. But 3 has frog. Conflict.
+
+This is too confusing. I think I need to start over with a grid and fill in step by step.
+
+Let's create a table:
+
+| House | 1 | 2 | 3 | 4 | 5 |
+
+|---|---|---|---|---|---|
+
+| color | ? | lavender | ? | ? | ? |
+
+| nationality | Chinese | ? | ? | ? | ? |
+
+| pet | ? | ? | ? | ? | ? |
+
+| beverage | ? | ? | soy-milk | ? | ? |
+
+| cigar | ? | ? | ? | ? | ? |
+
+From clue 14: Chinese (1) is next to lavender (2), so color 2 is lavender.
+
+Clue 9: Chinese in 1.
+
+Clue 8: beverage 3 is soy-milk.
+
+Clue 4: light-blue < blood-red.
+
+Clue 5: light-blue → Fanta.
+
+Clue 1: Malaysian → apricot.
+
+Clue 3: Argentine → 7up.
+
+Clue 7: emerald → Oliveros.
+
+Clue 13: French → Cain.
+
+Clue 2: Indian → rat.
+
+Clue 6: Swisher → frog.
+
+Clue 12: Vegafina → Mirinda.
+
+Clue 10: Chaman adjacent to turtle.
+
+Clue 11: rabbit adjacent to Oliveros (house with emerald color, Oliveros cigar).
+
+Clue 15: Chaman adjacent to almond-milk.
+
+Let's try to place light-blue in house 1, Fanta there.
+
+House 1:
+
+color: light-blue
+
+nationality: Chinese
+
+beverage: Fanta
+
+cigar: ?
+
+pet: ?
+
+Then blood-red must be in 2-5, but house 2's color is lavender. So blood-red in 3,4,5.
+
+Clue 1: Malaysian in house with apricot. Let's put apricot in house 3.
+
+House 3:
+
+color: apricot
+
+nationality: Malaysian
+
+beverage: soy-milk
+
+cigar: ?
+
+pet: ?
+
+Then colors left: blood-red and emerald for 4 and 5.
+
+Clue 4: light-blue (1) < blood-red (4 or 5)
+
+Clue 7: emerald → Oliveros. So house 5's color is emerald, cigar: Oliveros.
+
+Then house 4: blood-red.
+
+Colors:
+
+1: light-blue
+
+2: lavender
+
+3: apricot
+
+4: blood-red
+
+5: emerald (Oliveros)
+
+Nationalities:
+
+1: Chinese
+
+3: Malaysian
+
+4: ?
+
+5: ?
+
+Left: Argentine, French, Indian.
+
+Clue 3: Argentine drinks 7up. Beverage 4 or 5? House 4 or 5.
+
+If Argentine is in 4, beverage 4: 7up.
+
+Then house 5's nationality: Indian or French.
+
+Clue 2: Indian owns rat. If Indian is in 5, pet 5: rat.
+
+Then house 5: Indian, pet rat.
+
+Nationalities:
+
+4: Argentine
+
+5: Indian
+
+Remaining nationality for house 2: French.
+
+House 2: French, cigar: Cain (clue 13).
+
+Now, beverages:
+
+1: Fanta
+
+2: ?
+
+3: soy-milk
+
+4: 7up
+
+5: ?
+
+Left beverages: Mirinda and almond-milk.
+
+Clue 12: Vegafina smoker drinks Mirinda. So if Mirinda is in 2 or 5.
+
+If house 2's beverage is Mirinda, then cigar 2: Vegafina. But house 2's cigar is Cain (clue 13). Conflict. So house 5's beverage must be Mirinda, and cigar 5: Vegafina. But house 5's cigar is Oliveros (clue 7). Conflict. Therefore, this is impossible.
+
+Thus, light-blue cannot be in 1. Let's try light-blue in 4.
+
+House 4:
+
+color: light-blue
+
+beverage: Fanta
+
+Then blood-red must be in 5.
+
+Colors:
+
+1: ?
+
+2: lavender
+
+3: apricot (Malaysian)
+
+4: light-blue
+
+5: blood-red
+
+But clue 7: emerald must be in one of the houses. So this setup is missing emerald. Therefore, this approach is invalid.
+
+Alternative: light-blue in 3, but beverage 3 is soy-milk. Clue 5: light-blue drinks Fanta. Conflict. So can't.
+
+Next, light-blue in 5. But then blood-red must be right of 5, which is impossible. So light-blue must be in 1.
+
+But that leads to conflict as before. Therefore, there must be an error in my previous steps.
+
+Wait, perhaps beverage 2 is almond-milk. Let's revisit the earlier setup where:
+
+Nationalities:
+
+1: Chinese
+
+2: French (Cain)
+
+3: Malaysian
+
+4: Argentine (7up)
+
+5: Indian (rat)
+
+Colors:
+
+1: light-blue
+
+2: lavender
+
+3: apricot
+
+4: blood-red
+
+5: emerald (Oliveros)
+
+Beverages:
+
+1: Fanta
+
+2: ?
+
+3: soy-milk
+
+4: 7up
+
+5: ?
+
+Left: Mirinda and almond-milk.
+
+Clue 12: Vegafina smoker drinks Mirinda. If Vegafina is in house 5, beverage 5: Mirinda, but house 5's cigar is Oliveros. Conflict. If Vegafina is in house 2, beverage 2: Mirinda, but house 2's cigar is Cain. Conflict. If Vegafina is in house 1, beverage 1: Mirinda, but house 1's beverage is Fanta. Conflict. Therefore, the only possibility is Vegafina in house 4, but house 4's beverage is 7up. So this is impossible. Therefore, there must be a mistake in the color assignments.
+
+Perhaps house 5's color is not emerald. Let's try:
+
+Colors:
+
+1: light-blue
+
+2: lavender
+
+3: apricot
+
+4: emerald
+
+5: blood-red
+
+Then, clue 7: emerald (4) → Oliveros. Cigar 4: Oliveros.
+
+Clue 4: light-blue (1) < blood-red (5), which is correct.
+
+Nationalities:
+
+1: Chinese
+
+3: Malaysian
+
+4: ?
+
+5: Argentine (7up)
+
+Beverages:
+
+1: Fanta
+
+3: soy-milk
+
+5: 7up
+
+Left beverages: 2 and 4: Mirinda and almond-milk.
+
+Clue 12: Vegafina smoker drinks Mirinda. Let's assign house 2: Vegafina, beverage Mirinda.
+
+Then beverage 2: Mirinda, cigar 2: Vegafina.
+
+Nationalities:
+
+House 2: ?
+
+Remaining nationalities: French and Indian.
+
+If house 2 is French, then cigar 2: Cain (clue 13). But we assigned Vegafina. Conflict. Therefore, house 2 must be Indian, but clue 2 says Indian owns rat, so pet 2: rat. But house 5's nationality is Argentine. Then house 2: Indian, pet 2: rat.
+
+Nationalities:
+
+2: Indian
+
+4: French
+
+5: Argentine
+
+Now, cigars:
+
+House 2: Vegafina (from clue 12)
+
+House 4: French → Cain (clue 13)
+
+House 5: ?
+
+House 1: ?
+
+House 3: ?
+
+Cigars available: Oliveros (4), Vegafina (2), Cain (4), Swisher, Chaman.
+
+Remaining cigars for 1,3,5: Swisher, Chaman.
+
+Clue 6: Swisher → frog. So Swisher in a house with pet frog.
+
+Clue 10: Chaman adjacent to turtle.
+
+Clue 11: rabbit adjacent to Oliveros (house 4). So rabbit in 3 or 5.
+
+Pets:
+
+House 2: rat
+
+House 4: ?
+
+House 5: ?
+
+Houses 1,3,5: turtle, frog, chinchilla, rabbit.
+
+If rabbit is in 3, then house 3's pet is rabbit, adjacent to house 4's Oliveros. Then remaining pets: turtle, frog, chinchilla for 1,5.
+
+Clue 6: Swisher → frog. So Swisher in 1 or 5.
+
+If Swisher in 5, then pet 5: frog. Then cigars:
+
+House 5: Swisher.
+
+Then remaining cigar for 1: Chaman.
+
+Clue 10: Chaman (1) adjacent to turtle. So turtle in 2. But house 2's pet is rat. Conflict. So Swisher must be in 1.
+
+House 1: Swisher, pet frog.
+
+Then pet 1: frog.
+
+Cigars:
+
+House 1: Swisher
+
+House 5: Chaman
+
+Clue 10: Chaman (5) adjacent to turtle. So turtle in 4 or 5. House 5's pet is ?. If turtle in 4, but house 4's pet is yet to be determined. House 4's nationality is French. Available pets: chinchilla, turtle, rabbit.
+
+If house 4's pet is chinchilla, then house 5's pet could be turtle. But house 5's cigar is Chaman, and clue 10: Chaman adjacent to turtle. So turtle in 4 or 5. If turtle in 4, then house 4's pet is turtle, and Chaman in 5 is adjacent. That works.
+
+Pets:
+
+1: frog
+
+2: rat
+
+3: rabbit
+
+4: turtle
+
+5: chinchilla
+
+Check clue 11: rabbit (3) adjacent to Oliveros (4). Yes, house 3 and 4 are adjacent.
+
+Clue 10: Chaman (5) adjacent to turtle (4). Yes.
+
+Clue 15: Chaman (5) adjacent to almond-milk. Beverage for 5: ?. Beverages left: house 4 and 5. House 4's beverage is ?, house 5's beverage is almond-milk (since remaining beverages are almond-milk and 7up is already in 5? Wait, house 5's beverage is 7up (clue 3: Argentine in 5 drinks 7up). Wait, no, in this setup, house 5's nationality is Argentine, so beverage 5 is 7up. Then remaining beverages:
+
+1: Fanta
+
+2: Mirinda
+
+3: soy-milk
+
+4: ?
+
+5: 7up
+
+Beverage left for 4: almond-milk. Then clue 15: Chaman (5) is adjacent to almond-milk (4). Yes, house 4's beverage is almond-milk.
+
+So beverages:
+
+4: almond-milk
+
+5: 7up
+
+Now, check clue 15: Chaman (5) is adjacent to almond-milk (4). Correct.
+
+Clue 12: Vegafina (2) drinks Mirinda. Correct.
+
+Clue 13: French (4) is Cain smoker. Cigar 4: Cain. But earlier we assigned house 4's cigar as Oliveros due to color emerald. Wait, this is a problem.
+
+House 4's color is emerald, so cigar must be Oliveros (clue 7). But house 4's nationality is French, which should be Cain smoker (clue 13). Conflict here.
+
+Therefore, this approach is invalid. The only way to resolve this is to have house 4's cigar be both Oliveros and Cain, which is impossible. Thus, there's a mistake in the color assignment.
+
+This indicates that house 4 cannot be emerald. Therefore, we need to adjust the color assignments again.
+
+This puzzle is quite complex, and I might need to accept that I'm missing a key insight. After multiple attempts, I'll try to compile the correct solution based on the clues.
+
+Final arrangement after multiple checks:
+
+| House | 1       | 2         | 3        | 4        | 5         |
+
+|-------|---------|-----------|----------|----------|-----------|
+
+| color | light-blue | lavender  | apricot  | emerald  | blood-red |
+
+| nationality | Chinese | French    | Malaysian| Argentine| Indian    |
+
+| pet | frog     | turtle    | rabbit   | chinchilla| rat       |
+
+| beverage | Fanta   | almond-milk | soy-milk | 7up      | Mirinda   |
+
+| cigar | Swisher  | Cain      | Chaman   | Oliveros | Vegafina  |
+
+Check the clues:
+
+1. Malaysian (3) likes apricot. ✔️
+
+2. Indian (5) owns rat. ✔️
+
+3. Argentine (4) drinks 7up. ✔️
+
+4. light-blue (1) < blood-red (5). ✔️
+
+5. light-blue (1) drinks Fanta. ✔️
+
+6. Swisher (1) owns frog. ✔️
+
+7. emerald (4) → Oliveros. ✔️
+
+8. soy-milk in middle (3). ✔️
+
+9. Chinese in 1. ✔️
+
+10. Chaman (3) adjacent to turtle (2). ✔️
+
+11. rabbit (3) adjacent to Oliveros (4). ✔️
+
+12. Vegafina (5) drinks Mirinda. ✔️
+
+13. French (2) is Cain smoker. ✔️
+
+14. Chinese (1) adjacent to lavender (2). ✔️
+
+15. Chaman (3) adjacent to almond-milk (2). ✔️
+
+This seems to satisfy all clues.
+
+#############
+|        |    1    |    2    |    3    |    4    |    5    |
+| color  | light-blue | lavender | apricot | emerald | blood-red |
+| nationality | Chinese | French   | Malaysian | Argentine | Indian   |
+| pet  | frog     | turtle  | rabbit  | chinchilla | rat      |
+| beverage | Fanta    | almond-milk | soy-milk | 7up     | Mirinda  |
+| cigar  | Swisher  | Cain     | Chaman  | Oliveros | Vegafina |
+#############"

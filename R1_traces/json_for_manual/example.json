@@ -1,0 +1,165 @@
+{
+    "edges" : [
+        {
+      "fromId": "node50",
+      "toId": "node51",
+      "id": "edge15"
+    },
+    {
+      "fromId": "node52",
+      "toId": "node53",
+      "id": "edge16"
+    },
+    {
+      "fromId": "node53",
+      "toId": "node54",
+      "id": "edge17"
+    }
+    ],
+    "nodes" : {
+    "node50": {
+      "text": "Clue 14: Norwegian (position 1) is adjacent to Liverpool traveler",
+      "type": "Claim",
+      "id": "node62",
+      "session_id": "LLM_00",
+      "solver_type": "LLM",
+      "puzzle_id": "R1-Einstein_3domain_replacements_zeroShot",
+      "correctness": "Correct",
+      "grounding": true,
+      "rule_type": "Restating",
+      "logical_fallacy": false,
+      "misread": false,
+      "omission": false,
+      "overgeneralisation": false,
+      "hallucination": false,
+      "search_strategy_failure": false,
+      "discourse_markers": [],
+      "items_mentioned": [
+        "Norwegian",
+        "Liverpool"
+      ],
+      "clues_used": [14]
+    },
+    "node51": {
+      "text": "So Liverpool is either position 2 or maybe position 1?",
+      "type": "Derived Options",
+      "id": "node63",
+      "session_id": "LLM_00",
+      "solver_type": "LLM",
+      "puzzle_id": "R1-Einstein_3domain_replacements_zeroShot",
+      "correctness": "Partially Correct",
+      "grounding": true,
+      "rule_type": "Deduction",
+      "logical_fallacy": false,
+      "misread": false,
+      "omission": false,
+      "overgeneralisation": false,
+      "hallucination": false,
+      "search_strategy_failure": false,
+      "discourse_markers": [
+        "must be",
+        "so"
+      ],
+      "items_mentioned": [
+        "Liverpool"
+      ],
+      "clues_used": [14]
+    },
+    "node52": {
+      "text": "Wait, Norwegian is in position1,",
+      "type": "Claim",
+      "id": "node63",
+      "session_id": "LLM_00",
+      "solver_type": "LLM",
+      "puzzle_id": "R1-Einstein_3domain_replacements_zeroShot",
+      "correctness": "Correct",
+      "grounding": true,
+      "rule_type": "Restating",
+      "logical_fallacy": false,
+      "misread": false,
+      "omission": false,
+      "overgeneralisation": false,
+      "hallucination": false,
+      "search_strategy_failure": false,
+      "discourse_markers": [
+        "wait"
+      ],
+      "items_mentioned": [
+        "Norwegian"
+      ],
+      "clues_used": [9]
+    },
+    "node53": {
+      "text": "so adjacent (position2) must be Liverpool",
+      "type": "Derived Position",
+      "id": "node63",
+      "session_id": "LLM_00",
+      "solver_type": "LLM",
+      "puzzle_id": "R1-Einstein_3domain_replacements_zeroShot",
+      "correctness": "Correct",
+      "grounding": true,
+      "rule_type": "Deduction",
+      "logical_fallacy": false,
+      "misread": false,
+      "omission": false,
+      "overgeneralisation": false,
+      "hallucination": false,
+      "search_strategy_failure": false,
+      "discourse_markers": [
+        "must be",
+        "so"
+      ],
+      "items_mentioned": [
+        "Liverpool"
+      ],
+      "clues_used": [9,14]
+    },
+    "node54": {
+      "text": "So city position 2 is Liverpool? Because Norwegian can't be adjacent to position 0. So position2 is Liverpool",
+      "type": "Derived Position",
+      "id": "node64",
+      "session_id": "LLM_00",
+      "solver_type": "LLM",
+      "puzzle_id": "R1-Einstein_3domain_replacements_zeroShot",
+      "correctness": "Correct",
+      "grounding": true,
+      "rule_type": "Deduction",
+      "logical_fallacy": false,
+      "misread": false,
+      "omission": false,
+      "overgeneralisation": false,
+      "hallucination": false,
+      "search_strategy_failure": false,
+      "discourse_markers": [
+        "so"
+      ],
+      "items_mentioned": [
+        "Liverpool"
+      ],
+      "clues_used": [9,14]
+    },
+    "node55": {
+      "text": "Clue 15: Zombie movie is adjacent to hobby reading",
+      "type": "Claim",
+      "id": "node66",
+      "session_id": "LLM_00",
+      "solver_type": "LLM",
+      "puzzle_id": "R1-Einstein_3domain_replacements_zeroShot",
+      "correctness": "Correct",
+      "grounding": true,
+      "rule_type": "Restating",
+      "logical_fallacy": false,
+      "misread": false,
+      "omission": false,
+      "overgeneralisation": false,
+      "hallucination": false,
+      "search_strategy_failure": false,
+      "discourse_markers": [],
+      "items_mentioned": [
+        "reading",
+        "zombie"
+      ],
+      "clues_used": [15]
+    }
+}
+}

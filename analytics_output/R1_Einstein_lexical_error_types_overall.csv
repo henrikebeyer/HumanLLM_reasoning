@@ -1,0 +1,24 @@
+error_type,count
+error propagation,153
+wrong option,35
+guessing,23
+clue misread,14
+self-confusion,8
+invalid option,5
+wrong backtracking,4
+assignment ignored,3
+error propagtation,3
+invalid counterargument,2
+wrong assumption,2
+hallucination,1
+bad justification,1
+invalid inference,1
+impossible position,1
+not logical,1
+not licensed,1
+invalid position,1
+sudden assumption,1
+using outruled options,1
+unconcious assumption copied,1
+wrong backtracing,1
+wrong backtracking (again),1

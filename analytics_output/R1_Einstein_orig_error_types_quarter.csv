@@ -1,0 +1,8 @@
+error_type,Q1,Q2,Q3
+alternative not persued,0,1,0
+clue misread,2,0,0
+not all options included,0,2,0
+not useful,1,0,0
+too many options listed,0,0,1
+unmentioned alternative,1,0,0
+wrong alternative,5,1,2

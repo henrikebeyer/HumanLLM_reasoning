@@ -1,0 +1,150 @@
+setup,output
+R1-Zebra-orig-2,"Okay, let's tackle this logic puzzle. I remember it's similar to the classic Einstein puzzle. Let me start by listing all the clues and then try to place each item step by step.
+
+First, let's outline the categories: Color, Nationality, Pet, Beverage, and Cigar. Each of these has five unique values, and each house (numbered 1 to 5) will have one of each. The clues will help us cross-reference these.
+
+Starting with the given facts:
+
+1. There are five houses. (That's just confirming the setup.)
+
+2. Englishman in the red house.
+
+3. Spaniard owns the dog.
+
+4. Coffee in the green house.
+
+5. Ukrainian drinks tea.
+
+6. Green is immediately to the right of ivory. So, ivory must be next to green, and green is one position higher. Since the houses are numbered 1 to 5, if ivory is in n, green is in n+1. So possible pairs could be (ivory=4, green=5) or (ivory=3, green=4), etc., but we need to check other constraints.
+
+7. Old Gold smoker has snails.
+
+8. Kools in the yellow house.
+
+9. Milk in the middle (house 3).
+
+10. Norwegian in house 1.
+
+11. Chesterfields next to fox.
+
+12. Kools next to horse.
+
+13. Lucky Strike drinks orange juice.
+
+14. Japanese smokes Parliaments.
+
+15. Norwegian (house 1) next to blue house. So house 2 must be blue.
+
+Let's start placing the knowns. From clue 10: Norwegian in house 1. Clue 15 says Norwegian is next to blue, so house 2 is blue.
+
+So Nationality row, house 1: Norwegian. Color row, house 2: blue.
+
+Clue 6: Green is immediately right of ivory. So possible positions for ivory and green. Since house 2 is blue, the colors left are red, green, ivory, yellow. Let's see. Also, clue 2: Englishman in red. So red must be one of the colors assigned to a house, and that house's nationality is English.
+
+Clue 8: Kools in yellow. So color yellow is in a house where cigar is Kools. Let's see, from clue 8 and 12: Kools are next to horse. So the house with Kools (yellow) must be adjacent to the house with the horse.
+
+Clue 9: Milk in house 3.
+
+Clue 4: Coffee in green. So green house's drink is coffee.
+
+Clue 5: Ukrainian drinks tea. So find where Ukrainian is, and their drink is tea.
+
+Clue 14: Japanese smokes Parliaments. So in the Japanese row, cigar is Parliaments.
+
+Clue 13: Lucky Strike smoker drinks orange juice. So wherever Lucky Strike is, that house's drink is orange juice.
+
+Clue 7: Old Gold smoker has snails as a pet.
+
+Clue 3: Spaniard owns the dog. So the Spanish nationality is in the house with the dog.
+
+Clue 11: Chesterfields next to fox. So the Chesterfield smoker's house is adjacent to the fox's house.
+
+Clue 12: Kools (yellow house) next to horse. So the horse must be in house adjacent to yellow. Since Kools are in yellow house (clue 8), which is color yellow. Let's see possible positions.
+
+Let's start building the table step by step.
+
+First, Nationality: House 1 is Norwegian. House 2's color is blue. So the colors for houses 1, 2, 3,4,5 are yellow, blue, ?, ?, ?. Wait, clue 8 says Kools are in yellow house. So color yellow must be in some house. Let's see. Since house 2 is blue, and Norwegian is in house 1, and Norwegian's house is next to blue (house 2), that's correct.
+
+Possible color arrangement. We have colors: red, green, ivory, yellow, blue. Blue is in house 2. So remaining colors for houses 1,3,4,5: red, green, ivory, yellow. But clue 8 says Kools are in yellow house. So the yellow house is somewhere, and that's where Kools are smoked.
+
+Let me try to place the colors considering clue 6 (ivory and green adjacent). Let's see. If ivory is in 4, then green is in 5. Alternatively, ivory in 3, green in 4. Let's check possibilities.
+
+But also, clue 2: Englishman in red. So red must be a color assigned to some house, and that house's nationality is English.
+
+Clue 4: Green house has coffee. Clue 9: Milk is in house 3.
+
+Let's consider the color positions. Let's try possible positions for ivory and green.
+
+Option 1: Ivory in 4, green in 5. Then house 5 is green, drinks coffee (clue 4). House 4 is ivory. Then other colors: house 1 could be yellow (since Kools are in yellow, and house 1 is Norwegian. Let's check if that works. If house 1 is yellow, then Kools are there (clue 8). Then clue 12 says Kools are next to horse. So horse would be in house 2. House 2 is blue, nationality? Not sure yet. Then, house 1: yellow, Kools, Norwegian. Then house 2: blue. House 3: needs to have milk (clue 9). House 5: green, coffee. House 4: ivory. That leaves red to be in house 3. Because the remaining colors are red. Wait, colors are red, green, ivory, yellow, blue. If house 1 is yellow, 2 is blue, 4 is ivory, 5 is green, then house 3 must be red. But clue 2 says Englishman is in red house. So house 3: red, English, and drink? Milk is in house 3, so drink is milk. But clue 2: Englishman in red house. So house 3: Nationality is English, color red, beverage milk. That works. Then let's check other clues.
+
+Clue 5: Ukrainian drinks tea. So we need to find where Ukrainian is. Nationalities left are Spanish, Ukrainian, Japanese. Since house 1 is Norwegian, house 3 is English, so houses 2,4,5: Spanish, Ukrainian, Japanese. Let's see. House 2: blue, nationality? Let's say maybe Ukrainian. Then drink would be tea (clue 5). So house 2: Ukrainian, tea. Then beverage for house 2 is tea. That fits clue 5.
+
+House 4: ivory, nationality could be Spanish (since clue 3 says Spaniard owns the dog). So if house 4 is Spanish, then pet is dog. House 5: Japanese (since clue 14 says Japanese smokes Parliaments). So house 5: Japanese, Parliaments.
+
+Now, let's check pets. House 3 (English) has which pet? The pets are dog, fox, zebra, horse, snails. House 4 (Spanish) has dog. House 2: if horse is in house 2 (since Kools in house 1, clue 12 says Kools next to horse), then house 2's pet is horse. Wait, house 2's pet would be horse. Then house 2: horse. Then house 1: Kools (yellow), Norwegian. Then clue 12 is satisfied (Kools next to horse). That works.
+
+Then house 3's pet? Let's see. The pets used so far: horse (2), dog (4). Remaining: fox, zebra, snails. House 3: English, red, milk. The pet could be... Let's see clue 7: Old Gold smoker has snails. So whoever has Old Gold cigars, their pet is snails. Let's see which cigars are left. Cigars: Old Gold, Chesterfields, Lucky Strike, Parliaments, Kools. House 1: Kools. House 5: Parliaments. So remaining cigars for 2,3,4: Old Gold, Chesterfields, Lucky Strike.
+
+Clue 13: Lucky Strike smoker drinks orange juice. So wherever Lucky Strike is, that house's drink is orange juice. House 3's drink is milk, so not there. House 4's drink? Let's see. House 1: Norwegian, drink? Not specified yet. House 2: tea. House 3: milk. House 4: ? House 5: coffee. The remaining drinks are water and orange juice. So house 1 and 4 need to have water and orange juice. Clue 13: Lucky Strike is in the house that drinks orange juice. So if house 4 has Lucky Strike, then drink would be orange juice. Then house 1 would have water. Let's try that. House 4: Lucky Strike, orange juice. Then house 1's drink is water.
+
+Then, house 4: Spanish (nationality), owns dog (clue 3), drink orange juice (from Lucky Strike clue 13). Wait, but clue 13 says Lucky Strike smoker drinks orange juice. So if house 4 smokes Lucky Strike, then drink is orange juice. That fits. Then house 4's cigar is Lucky Strike. Then remaining cigars for house 3: Old Gold or Chesterfields.
+
+Clue 7: Old Gold smoker has snails. So if house 3 smokes Old Gold, then pet is snails. Let's check. House 3's pet would be snails. Then remaining pets: fox and zebra. House 5's pet would be zebra? Let's see. House 5: Japanese, Parliaments, green, coffee. Pet could be zebra. Then house 1's pet would be fox. But wait, house 1 is Norwegian, pet fox. Then clue 11: Chesterfields next to fox. So Chesterfields smoker is next to fox (house 1). So Chesterfields would be in house 2. Let's check. House 2: cigar? If house 2 has Chesterfields, then that would be adjacent to house 1 (fox). Then house 2's cigar is Chesterfields. Then house 3's cigar would be Old Gold (since 4 is Lucky Strike, 5 is Parliaments, 1 is Kools, 2 is Chesterfields). So house 3: Old Gold, pet snails. That fits clue 7.
+
+Then pets:
+
+House 1: fox
+
+House 2: horse
+
+House 3: snails
+
+House 4: dog
+
+House 5: zebra
+
+Does that cover all? Yes: fox, horse, snails, dog, zebra.
+
+Now, let's check clue 11: Chesterfields (house 2) next to fox (house 1). Yes, adjacent. Good.
+
+Clue 12: Kools (house 1) next to horse (house 2). Correct.
+
+Clue 13: Lucky Strike (house 4) drinks orange juice. Correct.
+
+Clue 14: Japanese (house 5) smokes Parliaments. Correct.
+
+Clue 7: Old Gold (house 3) owns snails. Correct.
+
+Clue 3: Spaniard (house 4) owns dog. Correct.
+
+Clue 5: Ukrainian (house 2) drinks tea. Correct.
+
+Clue 4: Coffee in green house (house 5). Correct.
+
+Clue 2: Englishman in red (house 3). Correct.
+
+Clue 6: Green (5) is right of ivory (4). Yes.
+
+Clue 15: Norwegian (1) next to blue (2). Correct.
+
+All clues seem to fit. Let me double-check:
+
+Beverages: house1=water, 2=tea, 3=milk, 4=orange juice, 5=coffee. All unique.
+
+Cigars: 1=Kools, 2=Chesterfields, 3=Old Gold,4=Lucky,5=Parliaments. All unique.
+
+Colors: 1=yellow, 2=blue,3=red,4=ivory,5=green. Correct.
+
+Nationalities:1=Norwegian,2=Ukrainian,3=English,4=Spanish,5=Japanese. Correct.
+
+Pets:1=fox,2=horse,3=snails,4=dog,5=zebra. All there.
+
+Yes, this seems to satisfy all the clues.
+#############
+|        | 1       | 2        | 3      | 4       | 5       |
+| Color  | yellow  | blue     | red    | ivory   | green   |
+| Nationality | Norwegian | Ukrainian | English | Spanish | Japanese |
+| Pet    | fox     | horse    | snails | dog     | zebra   |
+| Beverage | water   | tea      | milk   | orange-juice | coffee  |
+| Cigar  | Kools   | Chesterfields | Old Gold | Lucky Strike | Parliaments |
+#############"

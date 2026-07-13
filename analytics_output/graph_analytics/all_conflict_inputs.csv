@@ -1,0 +1,219 @@
+index,P01_puzzle2_Einstein_modif,P03_puzzle2_Einstein_modif,P04_puzzle1_Zebra_modif,P05_puzzle3_Zebra_modif,P06_puzzle2_Einstein_modif,R1_Einstein_5_domain_modif,R1_Einstein_lexical_modif,R1_Einstein_orig_modif,R1_Zebra_lexical_modif,R1_Zebra_orig_modif
+(but palace can't be,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+(but wooden is column4),0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+(invalid),0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+(invalid).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+(which doesn't exist).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+6. Baccarat (2) has chinchilla (house1's pet is chinchilla). ❌,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Ah, here's a mistake. Earlier, we assigned house4's pet as chinchilla because of Baccarat smoker (clue6).",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Alternatively, maybe the mechanic is in column5.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Ambient must be column2 or4.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But clue 7 says the Yellow house smokes Dunhill.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+But clue2 says Spanish owns guinea-pig.,0.0,0.0,0.0,0.0,0.0,0.0,2.2222222222222223,0.0,0.0,0
+But column1's music is folk (clue9).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column1's music is folk (clue9). So that's a conflict.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column1's music is folk.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+But column1's music is folk. So that's impossible.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column1's music must be folk (clue9). Conflict. So invalid.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column2's birthday is july,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column2's birthday is july.,0.0,0.0,0.0,0.0,0.0,3.4090909090909087,0.0,0.0,0.0,0
+But column2's birthday is july. Conflict.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column2's birthday is july. Conflict. So again, contradiction.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column2's house is ranch-style. Conflict.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column2's job is motorbikemaster, so conflict",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column2's job is motorbikemaster.,0.0,0.0,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0
+But column2's job is motorbikemaster. Conflict.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+But column2's job is motorbikemaster. So no.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+"But column2's job is supposed to be motorbikemaster (clue12: ranch-style house is motorbikemaster, and column2's house is ranch-style). So conflict here: column2 can't be both bartender and motorbikemaster.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column2's job is taken.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+"But column2's job is taken. Hence, this suggests a problem.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column2's transport is motorbike (from clue14, adjacent to folk), so conflict. So invalid.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column2's transport is motorbike.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column3's house is gothic-revival (clue8).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column3's house is gothic-revival, which isn't wooden.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column4's music could be ambient or reggae.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column4's music must be reggae to have september birthday.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But column4's transport is subway.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But house 1 is Dutch,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house 2 already has Tea.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"But house 2 is Blue,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,23.076923076923077,0.0,0
+"But house 2's color is chestnut,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house 3 has Birds.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+But house 3 is Mirinda.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But house 3's beverage is Mirinda,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house1's cigar is Game (from clue7).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But house1's cigar is Game,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house1's cigar is Game.,0.0,0.0,0.0,0.0,0.0,0.0,3.3333333333333335,0.0,0.0,0
+But house1's cigar is Game. Contradiction.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house1's color can't be black,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house1's nationality is Dutch.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But house2 is chestnut, so no.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house2's beverage hasn't been assigned yet.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But house2's beverage is almond-milk (if Australian is there), so that's not possible.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But house2's cigar is Havana (clue13), so that's a conflict.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house2's pet is turtle,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house2's pet is turtle.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house2's pet is turtle. ❌,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But house3's beverage is Mirinda, which conflicts with clue5 (grey's beverage is 7up).",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house3's beverage is Mirinda.,0.0,0.0,0.0,0.0,0.0,0.0,3.3333333333333335,0.0,0.0,0
+But house3's nationality is yet to be determined.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house4's beverage is7up.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house4's cigar is Chaman.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house4's cigar is Game.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house5's beverage is hot-chocolate (as per this scenario).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house5's cigar is Game.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But house5's cigar is Havana (clue13: French smokes Havana).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But if position5's cigar is Fonseca (the only remaining), then their pet should be bird (clue6).",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But in logic puzzles like this, usually ""immediately to the left"" unless specified otherwise.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But maybe it's adjacent?,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But nationality is German.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But position 2's color is coral, so let's see.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position 2's color is coral.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position 3's beverage is lemonade.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But position1 is chestnut, position2 is coral.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position1's cigar is Havana,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position1's cigar is Havana (from earlier assumption).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position1's cigar is Havana.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position2 is coral.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position2's color is coral (from clue14).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position2's color is coral.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But position3's cigar=Havana, position5's=Tiparillo.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position3's pet is lizard.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.108108108108109,0
+"But position4's cigar=Havana (from color chestnut), which is impossible.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position4's color is supposed to be black.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position4's pet is goldfish (clue2).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position4's pet is mouse.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.405405405405405,0
+But position4's pet=mouse.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But position5's cigar is Havana.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But position5's nationality is Italian (clue2), whose pet is goldfish.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But the only places I have left for jobs are the 2nd and the 3rd house.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+But then nationality is German.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But this may not fit all clues.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"But wait, position3's cigar is Tiparillo (clue13).",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+But we placed Australian there with almond-milk,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+But we previously thought position5's pet is goldfish (Italian).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+Clue12 says Davidoff smoker drinks Fanta.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Clue12: Davidoff (house4) drinks7up, but should drink Fanta.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+Clue6: Baccarat (house3) has chinchilla (house1),0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+Clue6: Baccarat smoker owns chinchilla.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+Conflict with column1's music being folk. So impossible.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Conflict. So subway can't be in 3.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Conflict. So that's incorrect.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Even though there's a conflict in column2's music and job, according to the clues, this must be the solution.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Hence, our earlier assumption that house5 is Australian must be wrong.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"House5: nationality French, cigar Havana.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"However, the clue says ""on the left of"", which could mean directly adjacent or just somewhere to the left.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"However, we already assigned column2's birthday as july",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"No, house4's pet is chinchilla.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"No, houses 2 and5 are not adjacent. ❌",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"No, not the second one,",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"No, previous attempts show that subway in1 conflicts with column2's motorbike.)",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"No, should be chinchilla. ❌",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"No, that doesn't help for the onion, carrot, and zucchini,",0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"No, there is something! Not bad. So, then the assumption that is not right, I think, is the one that the person in the 4th house wants to go to Hamburg.",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"No, we don't have that",0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+No.,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"No. That was true for Indie and Techno. That's not for Onion, another.",0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"Not the 4th one, the 4th one already has rock.",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"Oh, wait, correct",0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+Okay. So my assumption of the engineer being in the gothic-revival house does not work.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+Or just somewhere to the left?,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+So Green is immediately to the left of White.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+So ambient must be elsewhere.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So column1 can't be train.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So grey can't be in house 3,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+So house 1 can't be grey.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+So house 4 can't smoke Blend if it's German.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+So house4 is wooden.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So house4's cigar can't be Davidoff.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+So librarian must be somewhere else.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So no. So position2's cigar can't be Baccarat.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position 1 can't be black.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position2's Pall-Mall is not adjacent to lizard.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position3 can't be black.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So subway can't be column1.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So subway can't be in column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So that can't be. So subway can't be column1.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So that's a conflict. Therefore, Davidoff can't be in house3.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+So this path is invalid.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Then house5's beverage is almond-milk,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Therefore, Spanish must be in another house.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Therefore, column1's house can't be palace.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Therefore, house 1 can't be grey",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Therefore, house2's beverage can't be Fanta (since Havana is their cigar, and Fanta is linked to Davidoff).",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Therefore, house3's cigar can't be Baccarat. Contradiction.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Therefore, librarian can't be in column2.",0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+"Therefore, perhaps the librarian is in column4 or 5, but adjacent to futuristic house.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Therefore, position1 can't drink iced-tea.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Therefore, this can't be.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+This means our earlier assignment of house4's cigar as Baccarat is invalid.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Thus, this approach is not working. Maybe the initial assignment of subway in column4 is wrong.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Unless the futuristic house is elsewhere.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Unless the futuristic house is not column1.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait no, clue5 says grey drinks7up.",0.0,0.0,0.0,0.0,0.0,0.0,2.2222222222222223,0.0,0.0,0
+"Wait, but ""left or right"" of chestnut.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, but color possibilities are orange, black, aquamarine, chestnut, coral.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Wait, but earlier we saw that leads to contradiction.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, but house3's beverage is Mirinda (clue8).",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, but maybe in some puzzles, ""on the left"" could mean adjacent.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, but this may not align with all clues.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, column1's adjacent is only column2.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait, column5's house is palace, so not futuristic",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait, earlier we thought column1's house can't be palace because music there is folk",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait, house 1 can't be black",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, house 2 is Blue,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"Wait, no, house 2's color is chestnut.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"Wait, no. Column2's job is motorbikemaster.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait, no. Wait column2: motorbike, column4: subway, column5: snowmobile.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait, the clue says ""on the left of"", which could mean any position to the left, not necessarily adjacent.",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+and position3's color is aquamarine.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+and there was already pink there.,33.33333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+because that house already,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+but 2 is chestnut.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but I already have hobbies.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+but I just placed the manager here because I placed Venice here.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"but according to clue15, librarian is adjacent to futuristic house.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but chestnut requires Havana (clue7).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+but clue15 says librarian is adjacent.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but column1 is supposed to be folk. So invalid.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but column1's music is folk (clue9). Conflict.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but column2's birthday is july (clue11).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but column2's birthday is july. Conflict.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+but column2's job is motorbikemaster.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but house 2 is Blue.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+but house 2 is chestnut,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but house 2 is chestnut.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but house1's cigar is Game.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but house2 is chestnut.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"but house2's beverage is almond-milk,",0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but house4's beverage is7up,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but house4's beverage is7up.,0.0,0.0,0.0,0.0,0.0,0.0,2.2222222222222223,0.0,0.0,0
+but house5's cigar is Havana.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but it can't be turquoise because it's Nigerian who likes the turquoise,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0
+but it can't go there,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+but position2's cigar is Pall-Mall.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.405405405405405,0
+but subway can't be in 5,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but subway must be left of snowmobile.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but that's impossible.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+but we assigned house4's pet as chinchilla.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but we just assigned house4's cigar as Chaman.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+but wooden is column4.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+clue2: reggae is september.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+conflicting with july from clue11.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+no we can't they can't drink Mirinda,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0
+"no, not number three,",0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+or house0 (invalid).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+same house.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+so Davidoff can't be there.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+so can't be Davidoff).,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+so can't be black,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+so only column2 is adjacent.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+so their beverage isn't Fanta.,0.0,0.0,0.0,0.0,0.0,0.0,1.1111111111111112,0.0,0.0,0
+"sorry, #2 Owns rats.",33.33333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+that would conflict (Milk vs Coffee).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"then they couldn't be on the left of the person who likes lavender,",33.33333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"wait, but that doesn't exclude where the wooden house goes.",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"wait, column5's transport is snowmobile.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"which is Blue,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+which requires house4 to be wooden.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+– but column1's music is folk. Conflict.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0

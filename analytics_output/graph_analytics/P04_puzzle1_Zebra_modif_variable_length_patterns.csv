@@ -1,0 +1,373 @@
+index,P04_puzzle1_Zebra_modif
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),14
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),14
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),11
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),10
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),10
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),10
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),10
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA),10
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),10
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),9
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),9
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),9
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),9
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),9
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),9
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),8
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),8
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),7
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),7
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),6
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),6
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),6
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),6
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),6
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),6
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),6
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),6
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),6
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),6
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),6
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),6
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),5
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),5
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),5
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA),5
+Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),5
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),5
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),5
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA),5
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),5
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),5
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),5
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),5
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),5
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),5
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),5
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Restated Rule (MA) -> Restated Rule (MA) -> Relation Deduction (RA),4
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),4
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),4
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),4
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),4
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),4
+Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),4
+Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),4
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),4
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),4
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),4
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),4
+Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),4
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),4
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),4
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),4
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),4
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),3
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),3
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),3
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),3
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),3
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),3
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),3
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),3
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),3
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),3
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),3
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),3
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),3
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),3
+Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),3
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),3
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),3
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),3
+Restated Hypothesis (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),3
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),3
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),3
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),3
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),3
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),3
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),3
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),3
+Restated Rule (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),3
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),3
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),3
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),3
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),3
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),3
+Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),3
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),3
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),3
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),3
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Relation Deduction (RA),2
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),2
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),2
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Relation Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),2
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),2
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),2
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),2
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),2
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),2
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),2
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),2
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),2
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),2
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),2
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA),2
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),2
+Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Rule (MA) -> Restated Rule (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),2
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),2
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),2
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),2
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),2
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Rule (MA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Rule (MA) -> Relation Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Deduction (MA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),1
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA),1
+Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA),1
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Hypothesis (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),1
+Restated Hypothesis (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Restated Hypothesis (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Hypothesis (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Hypothesis (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Contradiction (CA) -> Contradiction (CA) -> Preliminary Position Deduction (RA),1
+Contradiction (CA) -> Contradiction (CA) -> Contradiction (CA),1
+Contradiction (CA) -> Contradiction (CA) -> Contradiction (CA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),1
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA),1
+Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Relation Deduction (RA) -> Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Relation Deduction (RA),1
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Hypothesis (RA) -> Relation Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),1
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),1
+Restated Rule (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),1

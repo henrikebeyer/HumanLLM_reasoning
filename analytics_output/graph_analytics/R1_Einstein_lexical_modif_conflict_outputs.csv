@@ -1,0 +1,102 @@
+index,R1_Einstein_lexical_modif
+"Then aquamarine would be in house 2,",1.2048192771084338
+"then aquamarine must be in 2,",1.2048192771084338
+"So no. If house 1 is grey,",1.2048192771084338
+Then maybe house 3?,1.2048192771084338
+"Possible houses for 7up: 1,2,4,5.",1.2048192771084338
+"aquamarine in 2,3,4,5.",1.2048192771084338
+"Alternatively, maybe grey is in house 2.",1.2048192771084338
+"Next, house 3?",1.2048192771084338
+So house 1's color is either azure or black?,1.2048192771084338
+"so aquamarine could be in 2,",1.2048192771084338
+"So in this case, house 1 is grey,",1.2048192771084338
+"Therefore, house 1's color must be azure or black.",1.2048192771084338
+"so possible: Fanta, 7up, hot-chocolate.",1.2048192771084338
+"so Australian can't be there. So possible houses 1,2,4,5.",1.2048192771084338
+"If grey is in house 2,",1.2048192771084338
+"If grey in house3,",1.2048192771084338
+"Then remaining colors for houses1,3: black and azure.",1.2048192771084338
+which would be Japanese.,1.2048192771084338
+so turtle owner is in house2,1.2048192771084338
+but then their pet would be guinea-pig.,1.2048192771084338
+"House2: nationality could be Spanish,",1.2048192771084338
+then their beverage is almond-milk.,1.2048192771084338
+or 6,1.2048192771084338
+which would be house2.,1.2048192771084338
+or house6,1.2048192771084338
+"then their cigar is Havana (clue13),",1.2048192771084338
+"So if house2 or3 has Davidoff, their beverage is Fanta.",1.2048192771084338
+"Therefore, Davidoff must be in house3, and their beverage is Fanta.",2.4096385542168677
+"So Davidoff must be in house2,",1.2048192771084338
+their pet is guinea-pig.,1.2048192771084338
+then their cigar would be Davidoff.,1.2048192771084338
+"which by clue12, their cigar must be Davidoff.",1.2048192771084338
+"Therefore, house2 must have Fanta",1.2048192771084338
+"would require that Davidoff smoker is in house1,",1.2048192771084338
+"In this scenario:
+House1: Dutch, color azure, cigar Game (clue7), beverage ?
+House2: French, color chestnut, pet turtle, beverage ?
+House3: Japanese, color black, beverage Mirinda.
+House4: Spanish, color grey, beverage7up, pet guinea-pig.
+House5: Australian, color aquamarine, beverage almond-milk.",1.2048192771084338
+"(house5), and grey drinks almond-milk.",1.2048192771084338
+"Then, clue4 and5 are satisfied:",1.2048192771084338
+So house4's beverage must be7up.,1.2048192771084338
+So perhaps Australian is in house5.,1.2048192771084338
+Maybe we need to reconsider the placement of grey and aquamarine.,1.2048192771084338
+"So if house1's beverage is Fanta, their cigar is Davidoff.",1.2048192771084338
+and house2's beverage is Fanta,1.2048192771084338
+"House2: Spanish, chestnut, pet turtle, beverage ?",1.2048192771084338
+implying their cigar is Davidoff.,1.2048192771084338
+then their cigar would be Davidoff,1.2048192771084338
+then their beverage must be Fanta,2.4096385542168677
+"Wait, no, house4's pet is guinea-pig",1.2048192771084338
+their pet must be guinea-pig.,1.2048192771084338
+"Ah, here's a mistake. Earlier, we assigned house4's pet as chinchilla because of Baccarat smoker (clue6).",1.2048192771084338
+"Then house4's cigar is Davidoff,",1.2048192771084338
+"Therefore, house5 must be Baccarat smoker.",1.2048192771084338
+then cigar is Davidoff (clue12).,1.2048192771084338
+Davidoff smoker drinks Fanta.,1.2048192771084338
+beverage Fanta.,1.2048192771084338
+"But Davidoff smoker drinks Fanta (clue12),",1.2048192771084338
+house4's cigar: Davidoff?,1.2048192771084338
+Then house4's pet is chinchilla.,1.2048192771084338
+but their beverage is7up.,1.2048192771084338
+"Conflict. So house3's cigar must be Baccarat, pet chinchilla",1.2048192771084338
+"But Davidoff requires Fanta (clue12),",1.2048192771084338
+"Thus, house3's cigar must be Davidoff, beverage Fanta.",1.2048192771084338
+"If Australian is in house1,",1.2048192771084338
+"House5: nationality Australian, beverage almond-milk.",1.2048192771084338
+"Cigars left: Davidoff, Baccarat, Chaman, Havana.",2.4096385542168677
+cigar Davidoff (clue12).,1.2048192771084338
+So house4's cigar must be Chaman.,1.2048192771084338
+"then their cigar is Davidoff,",1.2048192771084338
+"House 1: Dutch, azure, ferret, hot-chocolate, Game
+House 2: Australian, chestnut, turtle, almond-milk, Chaman
+House 3: Japanese, black, lizard, Mirinda, Baccarat
+House 4: Spanish, grey, guinea-pig, 7up, Davidoff
+House 5: French, aquamarine, chinchilla, Fanta, Havana",2.4096385542168677
+House3 smokes Baccarat but owns lizard.,1.2048192771084338
+"House1: Dutch, grey, ferret, 7up, Chaman
+House2: chestnut, Spanish, guinea-pig, Fanta, Davidoff
+House3: black, Japanese, turtle, Mirinda, Baccarat
+House4: aquamarine, Australian, chinchilla, almond-milk, Game
+House5: azure, French, lizard, hot-chocolate, Havana",1.2048192771084338
+"House2: chestnut, Australian, turtle, almond-milk, ChamanHouse4: grey, Spanish, guinea-pig,7up, DavidoffHouse5: aquamarine, French, chinchilla, Fanta, HavanaHouse3: black, Japanese, lizard, Mirinda, BaccaratHouse1: Dutch, azure, ferret, hot-chocolate, Game",1.2048192771084338
+Clue13: French (house5) smokes Havana.,1.2048192771084338
+6. Baccarat smoker (house2) owns chinchilla.,1.2048192771084338
+"|        |    1    |    2    |    3    |    4    |    5    |
+| color  | azure   | chestnut| black   | grey    | aquamarine|
+| nationality | Dutch   | Australian| Japanese| Spanish | French |
+| pet  | chinchilla| turtle  | lizard  | guinea-pig| ferret |
+| beverage | Fanta   | almond-milk| Mirinda | 7up      | hot-chocolate|
+| cigar  | Game    | Baccarat | Havana  | Chaman  | Davidoff|",1.2048192771084338
+6. Baccarat (3) has chinchilla.,1.2048192771084338
+"House1: pet ?
+House2: pet ferret.
+Then:
+House1: grey, Dutch, beverage7up, cigar Chaman, pet chinchilla.
+House2: chestnut, Spanish, Fanta, Havana, pet ferret.",1.2048192771084338
+6. Baccarat (2) owns turtle.,1.2048192771084338
+11. Turtle (2) adjacent to Game (5).,1.2048192771084338
+10. Chaman (1) adjacent to ferret (1),1.2048192771084338

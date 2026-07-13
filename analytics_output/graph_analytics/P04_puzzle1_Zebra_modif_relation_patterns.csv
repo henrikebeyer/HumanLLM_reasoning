@@ -1,0 +1,31 @@
+index,P04_puzzle1_Zebra_modif
+Restated Rule -> Final Position Deduction,12
+Final Position Deduction -> Restated Deduction,18
+Restated Deduction -> Preliminary Position Deduction,20
+Restated Deduction -> Restated Deduction,18
+Relation Deduction -> Restated Rule,1
+Restated Rule -> Restated Deduction,2
+Restated Rule -> Preliminary Position Deduction,12
+Restated Rule -> Restated Rule,16
+Final Position Deduction -> Preliminary Position Deduction,5
+Preliminary Position Deduction -> Preliminary Position Deduction,3
+Preliminary Position Deduction -> Restated Deduction,3
+Preliminary Position Deduction -> Hypothesis,1
+Restated Deduction -> Relation Deduction,6
+Restated Deduction -> Final Position Deduction,15
+Restated Hypothesis -> Preliminary Position Deduction,2
+Restated Hypothesis -> Restated Rule,1
+Preliminary Position Deduction -> Final Position Deduction,7
+Restated Rule -> Relation Deduction,7
+Final Position Deduction -> Final Position Deduction,10
+Contradiction -> Contradiction,2
+Contradiction -> Preliminary Position Deduction,1
+Contradiction -> Final Position Deduction,1
+Relation Deduction -> Contradiction,1
+Relation Deduction -> Preliminary Position Deduction,3
+Restated Deduction -> Hypothesis,1
+Hypothesis -> Final Position Deduction,6
+Final Position Deduction -> Relation Deduction,1
+Preliminary Position Deduction -> Relation Deduction,1
+Relation Deduction -> Final Position Deduction,1
+Hypothesis -> Relation Deduction,1

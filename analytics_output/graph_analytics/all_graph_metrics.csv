@@ -1,0 +1,11 @@
+num_nodes,num_edges,num_weak_components,largest_component_size,largest_component_pct,longest_path_nodes,longest_path_edges,density,first_false_relation_depth,false_relation_proportion,ungrounded_relation_proportion,trace
+105,139,7,99,94.29,35,34,0.012729,1,0.038095,0.0,P01_puzzle2_Einstein_modif
+89,128,2,85,95.51,30,29,0.016343,1,0.022472,0.0,P03_puzzle2_Einstein_modif
+118,178,1,118,100.0,18,17,0.012893,,0.0,0.0,P04_puzzle1_Zebra_modif
+271,376,3,269,99.26,27,26,0.005139,4,0.221402,0.0,P05_puzzle3_Zebra_modif
+186,287,5,182,97.85,45,44,0.008341,,0.0,0.0,P06_puzzle2_Einstein_modif
+740,735,70,556,75.14,28,27,0.001344,1,0.116216,0.068919,R1_Einstein_5_domain_modif
+1180,1605,19,1152,97.63,161,160,0.001154,3,0.214407,0.002542,R1_Einstein_lexical_modif
+300,474,7,292,97.33,56,55,0.005284,0,0.043333,0.006667,R1_Einstein_orig_modif
+1012,1372,6,1005,99.31,136,135,0.001341,2,0.293478,0.014822,R1_Zebra_lexical_modif
+229,309,8,218,95.2,46,45,0.005918,4,0.004367,0.021834,R1_Zebra_orig_modif

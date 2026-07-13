@@ -1,0 +1,39 @@
+index,R1_Zebra_lexical_modif
+So color 2 is coral.,2.7027027027027026
+"If position 1 had black,",2.7027027027027026
+then the person in position 1 smokes Havana.,2.7027027027027026
+So cigar in position 1 is Havana.,2.7027027027027026
+So position 2's pet is mouse.,2.7027027027027026
+and then the mouse owner is adjacent,2.7027027027027026
+Let's suppose position 3's color is orange.,2.7027027027027026
+So position2's pet is mouse.,2.7027027027027026
+"Then:
+Position1: nationality=German, color=chestnut, cigar=Havana (clue7). Then, per clue11, adjacent (position2) has pet=mouse. So position2's pet is mouse.",2.7027027027027026
+"Then position2's attributes: nationality=Dutch, color=coral, beverage=cherry-juice, pet=mouse, cigar=?",2.7027027027027026
+but then their beverage would have to be iced-tea,2.7027027027027026
+then aquamarine must be in position1 or 2.,2.7027027027027026
+"then aquamarine must be in 1 or 2,",2.7027027027027026
+their pet is goldfish.,2.7027027027027026
+"But Malaysian's color is orange,",2.7027027027027026
+"If position1's beverage is iced-tea,",2.7027027027027026
+then they smoke Baccarat.,2.7027027027027026
+So position5's pet should be bird.,2.7027027027027026
+"If position5 is Italian, their pet must be goldfish (clue2).",2.7027027027027026
+then their cigar is Baccarat.,2.7027027027027026
+So position4's pet should be bird.,2.7027027027027026
+"so black can be in 2,3,4,5.",2.7027027027027026
+then their cigar would be Baccarat.,2.7027027027027026
+then pet=goldfish (clue2).,2.7027027027027026
+Then their pet would be bird.,2.7027027027027026
+"So Fonseca must be in position2,",2.7027027027027026
+then their pet=bird.,2.7027027027027026
+"Therefore, position3's cigar must be Pall-Mall,",2.7027027027027026
+So position4's pet must be lizard.,2.7027027027027026
+Let's say position5's pet=mouse.,2.7027027027027026
+Clue10: Pall-Mall smoker (position2) is adjacent to lizard owner (position1 or3).,2.7027027027027026
+So Pall-Mall smoker would be position3 or5.,2.7027027027027026
+"So position3: color=chestnut, cigar=Havana.",2.7027027027027026
+"But position3's cigar is Tiparillo (Mexican),",2.7027027027027026
+"Let's assign position4's color=chestnut,",2.7027027027027026
+their pet=goldfish.,2.7027027027027026
+their cigar=Tiparillo.,2.7027027027027026

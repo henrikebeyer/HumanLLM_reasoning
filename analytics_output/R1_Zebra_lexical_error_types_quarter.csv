@@ -1,0 +1,19 @@
+error_type,Q1,Q2,Q3,Q4
+clue misread,12,4,0,2
+error propagatio,0,1,0,0
+error propagation,2,67,74,71
+guessing,0,0,0,2
+hallucination,0,0,0,3
+incorrect memory of options,2,0,0,0
+invalid inference,0,1,2,2
+invalid option,1,0,0,0
+not a conflict,6,0,0,0
+redundant,0,1,0,0
+rephrasing error,0,0,1,0
+self-confusion.,0,0,1,0
+trivial,0,0,2,0
+ungrounded assumption,0,0,0,1
+ungrounded guessing,0,0,0,1
+wrong backtracing,0,2,0,0
+wrong backtracking,0,8,0,3
+wrong option,10,4,4,1

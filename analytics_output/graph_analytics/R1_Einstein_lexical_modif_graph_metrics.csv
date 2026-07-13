@@ -1,0 +1,2 @@
+num_nodes,num_edges,num_weak_components,largest_component_size,largest_component_pct,longest_path_nodes,longest_path_edges,density,first_false_relation_depth,false_relation_proportion,ungrounded_relation_proportion,trace
+1180,1605,19,1152,97.63,161,160,0.001154,3,0.214407,0.002542,R1_Einstein_lexical_modif

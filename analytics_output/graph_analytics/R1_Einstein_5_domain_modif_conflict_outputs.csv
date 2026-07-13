@@ -1,0 +1,108 @@
+index,R1_Einstein_5_domain_modif
+Then snowmobile would be column2.,2.272727272727273
+"Alternatively, palace could be column4 if subway is in 5,",1.1363636363636365
+Then snowmobile in 2.,1.1363636363636365
+So columns1 and3 and5:,1.1363636363636365
+"So columns 1,3,5 need to have the remaining: train, quad-bike, and another.",1.1363636363636365
+then music is trance.,1.1363636363636365
+"So if column1 is train,",1.1363636363636365
+"House: column1's house is one of the remaining: palace, futuristic, or wooden.",1.1363636363636365
+"Wait, house types are:
+1: palace or futuristic or wooden",1.1363636363636365
+then column1's music would have to be rock (clue3).,1.1363636363636365
+then job is bartender (clue13).,1.1363636363636365
+But then column2's birthday would be september (clue2).,1.1363636363636365
+"Earlier, I assumed that column1's transport is quad-bike. But maybe that's incorrect. Let's re-express the transports.",1.1363636363636365
+So july would be column2.,1.1363636363636365
+then column4's birthday is september.,1.1363636363636365
+then birthday is september.,1.1363636363636365
+"Then, column2's job is bartender (clue13: ambient is bartender).",1.1363636363636365
+"So column4 or 5 could be subway,",1.1363636363636365
+Then column1's house would be futuristic or wooden,1.1363636363636365
+so july is column2.,2.272727272727273
+"Therefore, librarian is in column2.",1.1363636363636365
+So librarian is in column2,1.1363636363636365
+so music is trance.,1.1363636363636365
+"If subway is column4,",1.1363636363636365
+"Then, column3's house is wooden (clue5).",1.1363636363636365
+"If subway is in column3,",1.1363636363636365
+Then snowmobile in3.,1.1363636363636365
+So subway in column2 would require column2's house to be wooden.,1.1363636363636365
+Another possibility: subway in column2.,1.1363636363636365
+"then music is trance,",1.1363636363636365
+So librarian is in column2 (adjacent to 1),1.1363636363636365
+"Therefore, librarian must be in column adjacent to futuristic (column1), which could be column2.",2.272727272727273
+Then column2's job is bartender (clue13).,1.1363636363636365
+"Alternatively, column2's music is reggae, birthday september.",1.1363636363636365
+"Alternatively, perhaps column1's house is palace.",1.1363636363636365
+"then column1's music should be rock,",1.1363636363636365
+"So column4's music is ambient, job bartender.",1.1363636363636365
+"Then, column2's music would be reggae (since genres left are ambient and reggae).",1.1363636363636365
+"But column2's birthday is july,",1.1363636363636365
+"So column4's music must be reggae, birthday september, and column2's music is ambient, job bartender.",1.1363636363636365
+then job bartender.,2.272727272727273
+So librarian is in column2 (adjacent to column1).,1.1363636363636365
+"Therefore, librarian must be in column0 or 2.",1.1363636363636365
+So librarian can't be adjacent to column1's futuristic house unless in column2.,1.1363636363636365
+"Let me try this approach:
+Houses:
+1: wooden (if subway is in1, but subway must be left of snowmobile.",1.1363636363636365
+Column2's music: reggae. Birthday: september.,1.1363636363636365
+"Perhaps the mistake is in assuming that the librarian is adjacent to column1's futuristic house,",1.1363636363636365
+then librarian must be in column2.,2.272727272727273
+"Therefore, perhaps the librarian is in column4 or 5, but adjacent to futuristic house.",1.1363636363636365
+"Therefore, librarian must be in column2.",1.1363636363636365
+"But column1's music would be trance,",1.1363636363636365
+so job bartender.,1.1363636363636365
+"Then column2's birthday is september,",1.1363636363636365
+then librarian is in column2.,1.1363636363636365
+So only column1 is futuristic.,1.1363636363636365
+"If subway is column1, snowmobile column2.",1.1363636363636365
+job bartender.,1.1363636363636365
+But then column2's birthday would be september (clue2),1.1363636363636365
+So librarian in column2.,1.1363636363636365
+"Then column1 is train, music trance",1.1363636363636365
+But then music in column1 would have to be rock.,1.1363636363636365
+"Alternative: column5's house is futuristic, and palace is column4.",1.1363636363636365
+"Maybe I need to consider that the librarian is in column3 or 5, adjacent to futuristic house.",1.1363636363636365
+"But column1 is futuristic,",1.1363636363636365
+"Houses:
+1: palace (rock music)
+2: ranch-style (motorbikemaster)
+3: gothic-revival
+4: wooden (subway)
+5: futuristic
+Transports:
+1: train (trance music)
+2: motorbike
+3: quad-bike (mechanic)
+4: subway
+5: snowmobile
+Music genres:
+1: rock (house palace)",1.1363636363636365
+"So column2's music is ambient, job bartender.",1.1363636363636365
+House: futuristic or palace,1.1363636363636365
+"Thus, librarian must be in column2,",2.272727272727273
+then music is rock.,1.1363636363636365
+so librarian in column2.,1.1363636363636365
+"This suggests that the only way this works is if librarian is not adjacent to column1's futuristic house,",1.1363636363636365
+"Houses:
+1: palace (music rock)",1.1363636363636365
+"(clue13, thus job bartender?",1.1363636363636365
+Music: ambient,1.1363636363636365
+Then job must be bartender (clue13).,1.1363636363636365
+then job is bartender.,1.1363636363636365
+"But then column2's birthday is september (clue2),",1.1363636363636365
+"Therefore, the correct solution must have:
+Column4's music is reggae (birthday september), job bartender is in column4 (ambient music in column2?",1.1363636363636365
+"job bartender,",1.1363636363636365
+"Hence, the only way is that column4's music is ambient, job bartender, and column2's music is reggae, birthday september.",1.1363636363636365
+"#############
+|        |    1    |    2    |    3    |    4    |    5    |
+| transport  | quad-bike | motorbike | train | subway | snowmobile |
+| music-genre | folk | ambient | trance | reggae | rock |
+| birthday  | february | july | may | september | june |
+| house | futuristic | ranch-style | gothic-revival | wooden | palace |
+| job  | mechanic | motorbikemaster | architect | bartender | librarian |
+#############",1.1363636363636365
+"But this would require column2's birthday to be september,",1.1363636363636365

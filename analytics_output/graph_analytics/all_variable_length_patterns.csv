@@ -1,0 +1,230 @@
+index,P01_puzzle2_Einstein_modif,P03_puzzle2_Einstein_modif,P04_puzzle1_Zebra_modif,P05_puzzle3_Zebra_modif,P06_puzzle2_Einstein_modif,R1_Einstein_5_domain_modif,R1_Einstein_lexical_modif,R1_Einstein_orig_modif,R1_Eintein_5_domain_modif,R1_Zebra_lexical_modif,R1_Zebra_orig_modif
+Contradiction (CA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,13.0,13.0,0.0,13.0,0.0,0.0
+Contradiction (CA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,0.0,0.0
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,24.0,0.0,0.0,0.0,0.0
+Contradiction (CA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,29.0,16.0,0.0,0.0,0.0
+Contradiction (CA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),27.0,12.0,0.0,43.0,0.0,27.0,12.0,0.0,30.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),28.0,0.0,0.0,26.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),26.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,29.0,0.0,25.0,30.0,0.0,34.0,20.0,11.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,11.0,15.0,0.0,0.0,0.0,11.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,17.0,12.0,14.0,23.0,0.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,21.0,21.0,11.0,23.0,11.0
+Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Contradiction (CA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,19.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,20.0,26.0,20.0,23.0,0.0,26.0,23.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,12.0,12.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),15.0,19.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,13.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,15.0,25.0,112.0,57.0,48.0,75.0,25.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,17.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,13.0,0.0,28.0,0.0,13.0,19.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,17.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,0.0,28.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,12.0,147.0,87.0,30.0,75.0,24.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,20.0,0.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,0.0,25.0,0.0,0.0,21.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,39.0,0.0,0.0,11.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0
+Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,165.0,76.0,0.0,65.0,15.0
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,23.0,0.0,0.0,23.0,0.0
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,19.0,0.0
+Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,26.0,14.0,0.0,15.0,0.0
+Hypothesis (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Hypothesis (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Hypothesis (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,0.0,14.0,0.0
+Hypothesis (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,0.0,14.0,0.0
+Hypothesis (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,22.0,14.0,0.0,13.0,0.0
+Hypothesis (RA) -> Restated Hypothesis (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,19.0,0.0
+Hypothesis (RA) -> Restated Hypothesis (MA) -> Restated Hypothesis (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,18.0,0.0,22.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,11.0,0.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,24.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,43.0,17.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,15.0,22.0,0.0,19.0,16.0,0.0
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),16.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,24.0,0.0,0.0,0.0
+Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,0.0
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0
+Relation Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Relation Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Contradiction (CA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,15.0,22.0,0.0,15.0,0.0,0.0
+Restated Deduction (MA) -> Contradiction (CA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,17.0,0.0,0.0,18.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,13.0,0.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),17.0,0.0,0.0,31.0,0.0,15.0,13.0,0.0,15.0,22.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),22.0,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),18.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,12.0,0.0,20.0,47.0,0.0,20.0,33.0,18.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,13.0,11.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,56.0,20.0,0.0,25.0,12.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,17.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,126.0,37.0,0.0,24.0,0.0
+Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,14.0,0.0
+Restated Deduction (MA) -> Hypothesis (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,0.0,47.0,0.0,0.0,17.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,34.0,0.0,0.0,14.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,16.0,0.0,0.0,17.0,0.0,13.0,0.0,0.0,16.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,23.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),15.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,24.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Relation Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0
+Restated Deduction (MA) -> Relation Deduction (RA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0
+Restated Deduction (MA) -> Relation Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0
+Restated Deduction (MA) -> Relation Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,29.0,50.0,0.0,29.0,48.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,11.0,28.0,0.0,11.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,0.0,32.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA) -> Relation Deduction (RA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,14.0,0.0,45.0,20.0,89.0,0.0,21.0,88.0,28.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,11.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,20.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,47.0,0.0,0.0,37.0,21.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,45.0,0.0,0.0,32.0,17.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,19.0,0.0,0.0,18.0,11.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,11.0,0.0,23.0,0.0,104.0,19.0,0.0,47.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,16.0,0.0,62.0,0.0,0.0,18.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,29.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0,12.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,34.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,22.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,13.0,0.0,14.0,0.0,0.0,19.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,27.0,26.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,16.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,26.0,13.0,0.0,56.0,12.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,24.0,37.0,460.0,244.0,37.0,375.0,74.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,21.0,59.0,0.0,21.0,51.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,36.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0,40.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,24.0,12.0,86.0,0.0,13.0,103.0,21.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,17.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,15.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,39.0,0.0,0.0,53.0,17.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,14.0,15.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,0.0,13.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,117.0,29.0,0.0,51.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,79.0,0.0,0.0,18.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,41.0,16.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0,0.0,20.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,19.0,31.0,0.0,12.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,34.0,0.0,0.0,62.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,15.0,22.0,564.0,271.0,22.0,352.0,60.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Contradiction (CA),0.0,0.0,0.0,0.0,0.0,14.0,75.0,0.0,14.0,47.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,16.0,0.0,114.0,0.0,0.0,95.0,17.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Hypothesis (RA),0.0,0.0,0.0,0.0,0.0,0.0,37.0,0.0,0.0,11.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,135.0,18.0,0.0,44.0,0.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,53.0,13.0,0.0,62.0,12.0
+Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,12.0,706.0,216.0,12.0,321.0,53.0
+Restated Deduction (MA) -> Restated Rule (MA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Restated Hypothesis (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,0.0,12.0
+Restated Hypothesis (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,18.0,0.0,15.0,0.0
+Restated Hypothesis (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,0.0
+Restated Hypothesis (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,24.0,0.0
+Restated Hypothesis (MA) -> Restated Hypothesis (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,12.0,0.0,14.0,0.0,0.0,12.0,0.0,15.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,16.0,11.0,18.0,44.0,11.0,17.0,41.0,12.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,42.0,23.0,0.0,42.0,18.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,47.0,29.0,0.0,44.0,16.0
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Relation Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,13.0
+Restated Rule (MA) -> Restated Deduction (MA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0
+Restated Rule (MA) -> Restated Deduction (MA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,15.0,18.0,36.0,55.0,0.0,38.0,70.0,21.0
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA),0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0,13.0
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Final Position Deduction (RA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,12.0,36.0,0.0,12.0,37.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,34.0,11.0,0.0,39.0,14.0
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,17.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,15.0,16.0,0.0,15.0,38.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,19.0,0.0,0.0,14.0,14.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,15.0,47.0,105.0,11.0,47.0,123.0,18.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,12.0,22.0,41.0,0.0,24.0,61.0,15.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,31.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,32.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,13.0,11.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,31.0,79.0,0.0,31.0,102.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Final Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,11.0,33.0,0.0,12.0,55.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Preliminary Position Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Relation Deduction (RA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Deduction (MA),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA) -> Restated Rule (MA),0.0,0.0,0.0,0.0,0.0,21.0,63.0,0.0,21.0,84.0,0.0

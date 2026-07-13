@@ -1,0 +1,281 @@
+index,P01_puzzle2_Einstein_modif,P03_puzzle2_Einstein_modif,P04_puzzle1_Zebra_modif,P05_puzzle3_Zebra_modif,P06_puzzle2_Einstein_modif,R1_Einstein_5_domain_modif,R1_Einstein_lexical_modif,R1_Einstein_orig_modif,R1_Zebra_lexical_modif,R1_Zebra_orig_modif
+"#############
+|        |    1    |    2    |    3    |    4    |    5    |
+| transport  | quad-bike | motorbike | train | subway | snowmobile |
+| music-genre | folk | ambient | trance | reggae | rock |
+| birthday  | february | july | may | september | june |
+| house | futuristic | ranch-style | gothic-revival | wooden | palace |
+| job  | mechanic | motorbikemaster | architect | bartender | librarian |
+#############",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"(clue13, thus job bartender?",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"(house5), and grey drinks almond-milk.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+10. Chaman (1) adjacent to ferret (1),0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+11. Turtle (2) adjacent to Game (5).,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+6. Baccarat (2) owns turtle.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+6. Baccarat (3) has chinchilla.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+6. Baccarat smoker (house2) owns chinchilla.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Ah, here's a mistake. Earlier, we assigned house4's pet as chinchilla because of Baccarat smoker (clue6).",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Alternative: column5's house is futuristic, and palace is column4.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Alternatively, column2's music is reggae, birthday september.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Alternatively, maybe grey is in house 2.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Alternatively, palace could be column4 if subway is in 5,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Alternatively, perhaps column1's house is palace.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"And it's also not house #4,",0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+Another possibility: subway in column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But Davidoff requires Fanta (clue12),",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"But Davidoff smoker drinks Fanta (clue12),",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"But Malaysian's color is orange,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But column1 is futuristic,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column1's music would be trance,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But column2's birthday is july,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But position3's cigar is Tiparillo (Mexican),",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"But then column2's birthday is september (clue2),",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But then column2's birthday would be september (clue2),0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But then column2's birthday would be september (clue2).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+But then music in column1 would have to be rock.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"But this would require column2's birthday to be september,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Cigars left: Davidoff, Baccarat, Chaman, Havana.",0.0,0.0,0.0,0.0,0.0,0.0,2.4096385542168677,0.0,0.0,0
+Clue10: Pall-Mall smoker (position2) is adjacent to lizard owner (position1 or3).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+Clue13: French (house5) smokes Havana.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+Column2's music: reggae. Birthday: september.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Conflict. So house3's cigar must be Baccarat, pet chinchilla",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+Davidoff smoker drinks Fanta.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Earlier, I assumed that column1's transport is quad-bike. But maybe that's incorrect. Let's re-express the transports.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Hamburg And rock.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"Hence, the only way is that column4's music is ambient, job bartender, and column2's music is reggae, birthday september.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"House 1: Dutch, azure, ferret, hot-chocolate, Game
+House 2: Australian, chestnut, turtle, almond-milk, Chaman
+House 3: Japanese, black, lizard, Mirinda, Baccarat
+House 4: Spanish, grey, guinea-pig, 7up, Davidoff
+House 5: French, aquamarine, chinchilla, Fanta, Havana",0.0,0.0,0.0,0.0,0.0,0.0,2.4096385542168677,0.0,0.0,0
+"House1: Dutch, grey, ferret, 7up, Chaman
+House2: chestnut, Spanish, guinea-pig, Fanta, Davidoff
+House3: black, Japanese, turtle, Mirinda, Baccarat
+House4: aquamarine, Australian, chinchilla, almond-milk, Game
+House5: azure, French, lizard, hot-chocolate, Havana",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"House1: pet ?
+House2: pet ferret.
+Then:
+House1: grey, Dutch, beverage7up, cigar Chaman, pet chinchilla.
+House2: chestnut, Spanish, Fanta, Havana, pet ferret.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"House2: Spanish, chestnut, pet turtle, beverage ?",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"House2: chestnut, Australian, turtle, almond-milk, ChamanHouse4: grey, Spanish, guinea-pig,7up, DavidoffHouse5: aquamarine, French, chinchilla, Fanta, HavanaHouse3: black, Japanese, lizard, Mirinda, BaccaratHouse1: Dutch, azure, ferret, hot-chocolate, Game",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"House2: nationality could be Spanish,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+House3 smokes Baccarat but owns lizard.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"House5: nationality Australian, beverage almond-milk.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"House: column1's house is one of the remaining: palace, futuristic, or wooden.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+House: futuristic or palace,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Houses:
+1: palace (music rock)",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Houses:
+1: palace (rock music)
+2: ranch-style (motorbikemaster)
+3: gothic-revival
+4: wooden (subway)
+5: futuristic
+Transports:
+1: train (trance music)
+2: motorbike
+3: quad-bike (mechanic)
+4: subway
+5: snowmobile
+Music genres:
+1: rock (house palace)",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"If Australian is in house1,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"If grey in house3,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"If grey is in house 2,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"If position 1 had black,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"If position1's beverage is iced-tea,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"If position5 is Italian, their pet must be goldfish (clue2).",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"If subway is column1, snowmobile column2.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"If subway is column4,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"If subway is in column3,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"If they are in #1,",33.33333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"If they were in place #1,",33.33333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"In this scenario:
+House1: Dutch, color azure, cigar Game (clue7), beverage ?
+House2: French, color chestnut, pet turtle, beverage ?
+House3: Japanese, color black, beverage Mirinda.
+House4: Spanish, color grey, beverage7up, pet guinea-pig.
+House5: Australian, color aquamarine, beverage almond-milk.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Let me try this approach:
+Houses:
+1: wooden (if subway is in1, but subway must be left of snowmobile.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Let's assign position4's color=chestnut,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+Let's say position5's pet=mouse.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+Let's suppose position 3's color is orange.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Maybe I need to consider that the librarian is in column3 or 5, adjacent to futuristic house.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Maybe we need to reconsider the placement of grey and aquamarine.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+Music: ambient,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Next, house 3?",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"No. That was true for Indie and Techno. That's not for Onion, another.",0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"Now, the remaining colors are Red, Yellow, and Blue.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"Okay, then, that means that the journalist can be in the fourth or the fifth house or the second one.",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+Or just somewhere to the left?,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"Perhaps the mistake is in assuming that the librarian is adjacent to column1's futuristic house,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Possible houses for 7up: 1,2,4,5.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"So Davidoff must be in house2,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"So Fonseca must be in position2,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"So Green must be in house 1,2,4.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+So I'll put the journalist in the 3rd house.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+So Pall-Mall smoker would be position3 or5.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So cigar in position 1 is Havana.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So color 2 is coral.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"So column2's music is ambient, job bartender.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So column4 or 5 could be subway,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So column4's music is ambient, job bartender.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So column4's music must be reggae, birthday september, and column2's music is ambient, job bartender.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So columns 1,3,5 need to have the remaining: train, quad-bike, and another.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So columns1 and3 and5:,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So house 1 or 3 has Cats.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+So house 1's color is either azure or black?,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+So house4's beverage must be7up.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+So house4's cigar must be Chaman.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"So if column1 is train,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So if house1's beverage is Fanta, their cigar is Davidoff.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"So if house2 or3 has Davidoff, their beverage is Fanta.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"So in this case, house 1 is grey,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+So july would be column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So librarian can't be adjacent to column1's futuristic house unless in column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So librarian in column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So librarian is in column2,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So librarian is in column2 (adjacent to 1),0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So librarian is in column2 (adjacent to column1).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So no. If house 1 is grey,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+So only column1 is futuristic.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+So perhaps Australian is in house5.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+So position 2's pet is mouse.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position2's pet is mouse.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"So position3: color=chestnut, cigar=Havana.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position4's pet must be lizard.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position4's pet should be bird.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+So position5's pet should be bird.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"So possible pairs: (1,2), (2,3), (3,4), (4,5).",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+So subway in column2 would require column2's house to be wooden.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"So the journalist would have to be here [house 3],",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"So we have again a concurrent around position number three, four and five.",0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+That also means that in house...,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+That gives us turquoise and... Emerald in one,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0
+That means that the modern house and collecting can be in the 3rd and 4th.,0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"The journalist would have to go either here or here [presumably 4 and 5],",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"Then aquamarine would be in house 2,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Then column1 is train, music trance",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Then column1's house would be futuristic or wooden,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Then column2's birthday is september,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Then column2's job is bartender (clue13).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Then house 1 and 2 would have to have Water.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"Then house4's cigar is Davidoff,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+Then house4's pet is chinchilla.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+Then job must be bartender (clue13).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Then maybe house 3?,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Then position2's attributes: nationality=Dutch, color=coral, beverage=cherry-juice, pet=mouse, cigar=?",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Then remaining colors for houses1,3: black and azure.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+Then snowmobile in 2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Then snowmobile in3.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+Then snowmobile would be column2.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+Then their pet would be bird.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Then, clue4 and5 are satisfied:",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Then, column2's job is bartender (clue13: ambient is bartender).",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Then, column2's music would be reggae (since genres left are ambient and reggae).",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Then, column3's house is wooden (clue5).",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Then:
+Position1: nationality=German, color=chestnut, cigar=Havana (clue7). Then, per clue11, adjacent (position2) has pet=mouse. So position2's pet is mouse.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Therefore, Davidoff must be in house3, and their beverage is Fanta.",0.0,0.0,0.0,0.0,0.0,0.0,2.4096385542168677,0.0,0.0,0
+"Therefore, house 1's color must be azure or black.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Therefore, house2 must have Fanta",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Therefore, house5 must be Baccarat smoker.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Therefore, librarian is in column2.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Therefore, librarian must be in column adjacent to futuristic (column1), which could be column2.",0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+"Therefore, librarian must be in column0 or 2.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Therefore, librarian must be in column2.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Therefore, perhaps the librarian is in column4 or 5, but adjacent to futuristic house.",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Therefore, position3's cigar must be Pall-Mall,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"Therefore, the correct solution must have:
+Column4's music is reggae (birthday september), job bartender is in column4 (ambient music in column2?",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"This suggests that the only way this works is if librarian is not adjacent to column1's futuristic house,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Thus, house3's cigar must be Davidoff, beverage Fanta.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Thus, librarian must be in column2,",0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+"Wait, clue 4 says Green is immediately to the left of White?",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"Wait, house types are:
+1: palace or futuristic or wooden",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"Wait, no, house4's pet is guinea-pig",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"Wait, so the analyst, he can go in the second one or the 4th one.",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+"White could be 2,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"White would have to be 2,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"Yeah, engineer in the second house is the first thing that I assume.",0.0,0.0,0.0,12.5,0.0,0.0,0.0,0.0,0.0,0
+and house2's beverage is Fanta,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+and that there's one drink.,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+and then the mouse owner is adjacent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+and they can drink Mirinda,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,0.0,0
+"aquamarine in 2,3,4,5.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+because that house already,0.0,0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+beverage Fanta.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+but their beverage is7up.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+but then their beverage would have to be iced-tea,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+but then their pet would be guinea-pig.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+cigar Davidoff (clue12).,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"hot chocolate would have to go into four,",0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"house 1 could be Green, Yellow, Red, or White.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+house4's cigar: Davidoff?,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"if Green were 3,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+implying their cigar is Davidoff.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"job bartender,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+job bartender.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+or 6,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+or house6,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"possible positions for Green could be 1,2,3,4 (with White being 2,3,4,5 respectively).",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+"so Australian can't be there. So possible houses 1,2,4,5.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"so aquamarine could be in 2,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"so black can be in 2,3,4,5.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+so job bartender.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+so july is column2.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+so librarian in column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+so music is trance.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"so one, two, three,",0.0,25.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"so possible: Fanta, 7up, hot-chocolate.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+so turtle owner is in house2,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+their cigar=Tiparillo.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+their pet is goldfish.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+their pet is guinea-pig.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+their pet must be guinea-pig.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+their pet=goldfish.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"then aquamarine must be in 1 or 2,",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"then aquamarine must be in 2,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+then aquamarine must be in position1 or 2.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+then birthday is september.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then cigar is Davidoff (clue12).,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"then column1's music should be rock,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then column1's music would have to be rock (clue3).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then column4's birthday is september.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"then house 4 (Green, Coffee) would need to smoke Blend.",0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.6923076923076925,0.0,0
+then job bartender.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+then job is bartender (clue13).,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then job is bartender.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then librarian is in column2.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then librarian must be in column2.,0.0,0.0,0.0,0.0,0.0,2.272727272727273,0.0,0.0,0.0,0
+then music is rock.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+"then music is trance,",0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then music is trance.,0.0,0.0,0.0,0.0,0.0,1.1363636363636365,0.0,0.0,0.0,0
+then pet=goldfish (clue2).,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+then the person in position 1 smokes Havana.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+then their beverage is almond-milk.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+then their beverage must be Fanta,0.0,0.0,0.0,0.0,0.0,0.0,2.4096385542168677,0.0,0.0,0
+then their cigar is Baccarat.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"then their cigar is Davidoff,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"then their cigar is Havana (clue13),",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+then their cigar would be Baccarat.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+then their cigar would be Davidoff,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+then their cigar would be Davidoff.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+then their pet=bird.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+then they smoke Baccarat.,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.7027027027027026,0
+"they have to be on the right, which means #3,",33.33333333333333,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0
+"which by clue12, their cigar must be Davidoff.",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+which would be Japanese.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+which would be house2.,0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"would require that Davidoff smoker is in house1,",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0
+"|        |    1    |    2    |    3    |    4    |    5    |
+| color  | azure   | chestnut| black   | grey    | aquamarine|
+| nationality | Dutch   | Australian| Japanese| Spanish | French |
+| pet  | chinchilla| turtle  | lizard  | guinea-pig| ferret |
+| beverage | Fanta   | almond-milk| Mirinda | 7up      | hot-chocolate|
+| cigar  | Game    | Baccarat | Havana  | Chaman  | Davidoff|",0.0,0.0,0.0,0.0,0.0,0.0,1.2048192771084338,0.0,0.0,0

@@ -1,0 +1,36 @@
+index,P01_puzzle2_Einstein_modif,P03_puzzle2_Einstein_modif,P04_puzzle1_Zebra_modif,P05_puzzle3_Zebra_modif,P06_puzzle2_Einstein_modif,R1_Einstein_5_domain_modif,R1_Einstein_lexical_modif,R1_Einstein_orig_modif,R1_Eintein_5_domain_modif,R1_Zebra_lexical_modif,R1_Zebra_orig_modif
+Contradiction -> Final Position Deduction,0.0,0.0,0.0,0.0,0.0,30.0,50.0,0.0,31.0,0.0,0.0
+Contradiction -> Preliminary Position Deduction,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Contradiction -> Relation Deduction,0.0,0.0,0.0,0.0,0.0,0.0,23.0,0.0,0.0,16.0,0.0
+Contradiction -> Restated Deduction,0.0,0.0,0.0,0.0,0.0,12.0,17.0,0.0,12.0,0.0,0.0
+Final Position Deduction -> Contradiction,0.0,0.0,0.0,0.0,0.0,19.0,15.0,0.0,20.0,0.0,0.0
+Final Position Deduction -> Final Position Deduction,26.0,17.0,0.0,59.0,0.0,67.0,51.0,0.0,82.0,35.0,19.0
+Final Position Deduction -> Preliminary Position Deduction,0.0,0.0,0.0,14.0,0.0,11.0,13.0,0.0,12.0,0.0,0.0
+Final Position Deduction -> Relation Deduction,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0
+Final Position Deduction -> Restated Deduction,20.0,0.0,18.0,39.0,24.0,65.0,117.0,33.0,103.0,79.0,23.0
+Final Position Deduction -> Restated Rule,0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0
+Hypothesis -> Final Position Deduction,0.0,0.0,0.0,13.0,0.0,26.0,43.0,11.0,29.0,39.0,0.0
+Hypothesis -> Restated Deduction,0.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,12.0,0.0
+Hypothesis -> Restated Hypothesis,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0
+Preliminary Position Deduction -> Final Position Deduction,0.0,12.0,0.0,17.0,0.0,12.0,38.0,0.0,15.0,14.0,0.0
+Preliminary Position Deduction -> Hypothesis,0.0,0.0,0.0,0.0,0.0,18.0,35.0,0.0,24.0,24.0,0.0
+Preliminary Position Deduction -> Preliminary Position Deduction,0.0,24.0,0.0,11.0,21.0,12.0,11.0,0.0,16.0,20.0,0.0
+Preliminary Position Deduction -> Restated Deduction,0.0,0.0,0.0,0.0,0.0,15.0,25.0,11.0,18.0,0.0,0.0
+Relation Deduction -> Final Position Deduction,0.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,28.0,0.0
+Relation Deduction -> Hypothesis,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0,0.0,0.0,0.0
+Relation Deduction -> Preliminary Position Deduction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,0.0
+Relation Deduction -> Relation Deduction,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,0.0
+Relation Deduction -> Restated Deduction,0.0,0.0,0.0,0.0,0.0,0.0,13.0,0.0,0.0,11.0,0.0
+Restated Deduction -> Contradiction,0.0,0.0,0.0,0.0,0.0,44.0,47.0,0.0,44.0,33.0,0.0
+Restated Deduction -> Final Position Deduction,18.0,0.0,15.0,40.0,48.0,57.0,91.0,15.0,58.0,94.0,27.0
+Restated Deduction -> Hypothesis,0.0,0.0,0.0,0.0,0.0,0.0,20.0,13.0,0.0,20.0,0.0
+Restated Deduction -> Preliminary Position Deduction,19.0,22.0,20.0,17.0,28.0,16.0,90.0,13.0,19.0,46.0,0.0
+Restated Deduction -> Relation Deduction,0.0,0.0,0.0,11.0,0.0,0.0,32.0,13.0,0.0,61.0,11.0
+Restated Deduction -> Restated Deduction,0.0,0.0,18.0,23.0,41.0,70.0,410.0,208.0,70.0,371.0,93.0
+Restated Deduction -> Restated Rule,0.0,0.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,0.0,0.0
+Restated Hypothesis -> Restated Hypothesis,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,0.0
+Restated Rule -> Final Position Deduction,11.0,0.0,12.0,24.0,24.0,51.0,69.0,22.0,53.0,81.0,25.0
+Restated Rule -> Preliminary Position Deduction,0.0,0.0,12.0,0.0,16.0,0.0,15.0,0.0,0.0,19.0,0.0
+Restated Rule -> Relation Deduction,0.0,0.0,0.0,0.0,0.0,26.0,24.0,0.0,25.0,48.0,17.0
+Restated Rule -> Restated Deduction,0.0,0.0,0.0,0.0,0.0,0.0,22.0,0.0,0.0,16.0,19.0
+Restated Rule -> Restated Rule,0.0,0.0,16.0,13.0,26.0,71.0,139.0,24.0,71.0,143.0,29.0

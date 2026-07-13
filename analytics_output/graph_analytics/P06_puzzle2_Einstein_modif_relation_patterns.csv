@@ -1,0 +1,25 @@
+index,P06_puzzle2_Einstein_modif
+Final Position Deduction -> Relation Deduction,12
+Final Position Deduction -> Restated Deduction,24
+Restated Deduction -> Preliminary Position Deduction,28
+Restated Deduction -> Restated Deduction,41
+Restated Deduction -> Relation Deduction,5
+Relation Deduction -> Relation Deduction,1
+Relation Deduction -> Final Position Deduction,6
+Restated Rule -> Preliminary Position Deduction,16
+Restated Rule -> Restated Rule,26
+Restated Rule -> Final Position Deduction,24
+Restated Deduction -> Final Position Deduction,48
+Preliminary Position Deduction -> Preliminary Position Deduction,21
+Preliminary Position Deduction -> Final Position Deduction,9
+Final Position Deduction -> Final Position Deduction,8
+Restated Rule -> Contradiction,1
+Contradiction -> Final Position Deduction,2
+Relation Deduction -> Contradiction,1
+Relation Deduction -> Restated Rule,1
+Preliminary Position Deduction -> Restated Deduction,4
+Restated Rule -> Restated Deduction,2
+Relation Deduction -> Restated Deduction,2
+Restated Deduction -> Restated Rule,1
+Final Position Deduction -> Preliminary Position Deduction,3
+Preliminary Position Deduction -> Contradiction,1

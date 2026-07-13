@@ -1,0 +1,19 @@
+error_type,count
+error propagation,214
+wrong option,19
+clue misread,18
+wrong backtracking,11
+not a conflict,6
+invalid inference,5
+hallucination,3
+trivial,2
+incorrect memory of options,2
+guessing,2
+wrong backtracing,2
+error propagatio,1
+redundant,1
+invalid option,1
+ungrounded assumption,1
+self-confusion.,1
+rephrasing error,1
+ungrounded guessing,1

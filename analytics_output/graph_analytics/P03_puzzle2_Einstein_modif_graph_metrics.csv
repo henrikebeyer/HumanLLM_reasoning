@@ -1,0 +1,2 @@
+num_nodes,num_edges,num_weak_components,largest_component_size,largest_component_pct,longest_path_nodes,longest_path_edges,density,first_false_relation_depth,false_relation_proportion,ungrounded_relation_proportion,trace
+89,128,2,85,95.51,30,29,0.016343,1,0.022472,0.0,P03_puzzle2_Einstein_modif

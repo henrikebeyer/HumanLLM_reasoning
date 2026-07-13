@@ -1,0 +1,6 @@
+"0","items_auto <- read_excel(""D:/OneDrive - University of Dundee/PhD/HumanLLM_reasoning/analytics_output/Automatic parsing.xlsx"", "
+"0","sheet = ""Items automatic"")"
+"0",""
+"0","items_auto_graph <- read_excel(""D:/OneDrive - University of Dundee/PhD/HumanLLM_reasoning/analytics_output/Automatic parsing.xlsx"",  "
+"0","sheet = ""Items graphs automatic"")"
+"0",""

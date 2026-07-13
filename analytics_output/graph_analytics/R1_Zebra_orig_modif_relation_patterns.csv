@@ -1,0 +1,27 @@
+index,R1_Zebra_orig_modif
+Relation Deduction -> Relation Deduction,2
+Restated Rule -> Final Position Deduction,25
+Restated Rule -> Restated Deduction,19
+Final Position Deduction -> Restated Deduction,23
+Restated Deduction -> Restated Deduction,93
+Restated Rule -> Restated Rule,29
+Restated Deduction -> Relation Deduction,11
+Restated Deduction -> Final Position Deduction,27
+Restated Rule -> Relation Deduction,17
+Restated Deduction -> Restated Rule,1
+Restated Deduction -> Hypothesis,7
+Relation Deduction -> Restated Deduction,2
+Hypothesis -> Restated Hypothesis,4
+Restated Hypothesis -> Final Position Deduction,6
+Final Position Deduction -> Hypothesis,1
+Restated Hypothesis -> Restated Deduction,2
+Final Position Deduction -> Final Position Deduction,19
+Hypothesis -> Final Position Deduction,6
+Relation Deduction -> Hypothesis,2
+Relation Deduction -> Preliminary Position Deduction,2
+Preliminary Position Deduction -> Hypothesis,2
+Restated Deduction -> Preliminary Position Deduction,3
+Preliminary Position Deduction -> Final Position Deduction,1
+Relation Deduction -> Final Position Deduction,3
+Hypothesis -> Restated Deduction,1
+Final Position Deduction -> Restated Hypothesis,1

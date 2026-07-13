@@ -1,0 +1,21 @@
+<?php
+    $OVA_DB_USER = '';
+    $OVA_DB_PASSWORD = '';
+    $OVA_DB_HOST = '';
+    $OVA_DB_NAME = '';
+
+    $DBurl = 'http://www.aifdb.org';
+    $SSurl = 'http://www.arg-tech.org/~john/schemesets/list';
+    $CPurl = 'http://corpora.aifdb.org';
+    $TXurl = 'http://www.arg-tech.org/TXTdb';
+    $OVAurl = 'http://ova.arg-tech.org/';
+
+    $dotPath = '';
+
+    $defaultSettings = array(
+        "timestamp" => array("addTimestamps" => false, "showTimestamps" => false, "startdatestmp" => date('Y/m/d')." 00:00:00 GMT+0000"), 
+        "schemeset"=> array("YA" => "", "RA" => "", "CA" => "", "TA" => "", "MA" => "", "PA" => ""), 
+        "analysis"=> array("rIAT" => true, "eAdd" => false, "cq" => false), 
+        "display"=> array("black_white" => false, "font_size" => "tm", "panBtns" => true, "inverse" => false, "snap" => false) //note: font_size should be set to "ts" for small, "tm" for medium or "tl" for large
+    );
+?>

@@ -1,0 +1,14 @@
+index,R1_Einstein_orig_modif
+"possible positions for Green could be 1,2,3,4 (with White being 2,3,4,5 respectively).",7.6923076923076925
+"house 1 could be Green, Yellow, Red, or White.",7.6923076923076925
+"So Green must be in house 1,2,4.",7.6923076923076925
+"White could be 2,",7.6923076923076925
+"Wait, clue 4 says Green is immediately to the left of White?",7.6923076923076925
+Or just somewhere to the left?,7.6923076923076925
+"So possible pairs: (1,2), (2,3), (3,4), (4,5).",7.6923076923076925
+"White would have to be 2,",7.6923076923076925
+"if Green were 3,",7.6923076923076925
+"Now, the remaining colors are Red, Yellow, and Blue.",7.6923076923076925
+"then house 4 (Green, Coffee) would need to smoke Blend.",7.6923076923076925
+Then house 1 and 2 would have to have Water.,7.6923076923076925
+So house 1 or 3 has Cats.,7.6923076923076925

@@ -1,0 +1,9 @@
+text,Q1,Q2,Q3,Q4
+Contradiction,3,1,0,0
+Final Position Deduction,3,3,6,9
+Hypothesis,0,0,2,0
+Preliminary Position Deduction,10,5,5,2
+Relation Deduction,1,5,2,2
+Restated Deduction,7,9,7,11
+Restated Hypothesis,1,0,0,0
+Restated Rule,7,6,8,6

@@ -1,0 +1,159 @@
+index,R1_Eintein_5_domain_modif
+RA -> RA -> RA,133
+MA -> MA -> MA,106
+MA -> MA -> RA,102
+RA -> RA -> RA -> RA,91
+MA -> MA -> MA -> MA,73
+MA -> RA -> RA,70
+MA -> MA -> MA -> RA,68
+RA -> RA -> RA -> RA -> RA,66
+RA -> RA -> MA,65
+RA -> MA -> RA,61
+RA -> MA -> MA,53
+MA -> RA -> RA -> RA,53
+MA -> RA -> MA,52
+MA -> MA -> MA -> MA -> MA,51
+MA -> MA -> MA -> MA -> RA,39
+MA -> MA -> CA,38
+RA -> RA -> RA -> MA,37
+MA -> RA -> RA -> RA -> RA,35
+RA -> RA -> MA -> RA,35
+MA -> MA -> RA -> RA,34
+RA -> MA -> MA -> MA,33
+MA -> MA -> MA -> CA,32
+RA -> MA -> RA -> RA,31
+RA -> RA -> RA -> RA -> MA,29
+MA -> MA -> RA -> RA -> RA,28
+RA -> MA -> RA -> MA,28
+RA -> MA -> CA,27
+MA -> MA -> MA -> MA -> CA,26
+MA -> RA -> MA -> RA,24
+RA -> RA -> MA -> RA -> RA,24
+RA -> RA -> RA -> MA -> RA,24
+RA -> MA -> MA -> RA,23
+MA -> MA -> RA -> MA,22
+RA -> MA -> RA -> RA -> RA,22
+MA -> MA -> MA -> RA -> RA,21
+RA -> MA -> MA -> MA -> CA,20
+RA -> MA -> MA -> CA,20
+RA -> RA -> MA -> MA,19
+MA -> CA -> RA,19
+RA -> MA -> CA -> RA,19
+MA -> RA -> RA -> MA,18
+CA -> RA -> RA,18
+MA -> RA -> MA -> MA,17
+RA -> RA -> MA -> RA -> MA,17
+RA -> MA -> MA -> CA -> RA,17
+MA -> RA -> CA,16
+MA -> RA -> RA -> RA -> MA,16
+MA -> MA -> MA -> RA -> MA,15
+RA -> MA -> RA -> MA -> RA,15
+MA -> MA -> CA -> RA,15
+MA -> MA -> RA -> CA,14
+MA -> CA -> RA -> RA,13
+RA -> MA -> MA -> MA -> MA,12
+RA -> RA -> MA -> MA -> MA,12
+MA -> MA -> CA -> RA -> RA,12
+RA -> MA -> MA -> RA -> RA,11
+MA -> MA -> MA -> RA -> CA,11
+MA -> MA -> MA -> CA -> RA,11
+RA -> RA -> RA -> MA -> MA,11
+MA -> MA -> RA -> RA -> MA,10
+MA -> RA -> MA -> MA -> RA,10
+MA -> RA -> MA -> RA -> MA,10
+MA -> RA -> MA -> RA -> RA,10
+RA -> MA -> RA -> MA -> MA,10
+RA -> RA -> MA -> CA,10
+RA -> RA -> MA -> MA -> RA,9
+RA -> CA -> RA,9
+RA -> MA -> MA -> MA -> RA,8
+RA -> MA -> MA -> RA -> MA,8
+MA -> MA -> RA -> MA -> MA,8
+CA -> MA -> RA,8
+CA -> RA -> MA,8
+CA -> RA -> RA -> MA,8
+MA -> MA -> RA -> MA -> RA,7
+MA -> RA -> RA -> MA -> RA,7
+RA -> RA -> MA -> CA -> RA,7
+RA -> MA -> RA -> RA -> MA,6
+MA -> RA -> MA -> MA -> MA,6
+MA -> RA -> MA -> CA,6
+MA -> CA -> RA -> RA -> MA,6
+RA -> RA -> MA -> MA -> CA,6
+MA -> CA -> MA,5
+CA -> RA -> MA -> RA,5
+CA -> RA -> RA -> RA,5
+MA -> RA -> RA -> MA -> MA,4
+RA -> MA -> MA -> RA -> CA,4
+MA -> RA -> CA -> RA,4
+MA -> CA -> RA -> RA -> RA,4
+CA -> RA -> MA -> MA,4
+CA -> RA -> MA -> MA -> MA,4
+CA -> MA -> MA,4
+RA -> RA -> RA -> CA -> RA,4
+CA -> RA -> MA -> CA,4
+CA -> RA -> MA -> CA -> RA,4
+MA -> RA -> MA -> MA -> CA,3
+MA -> MA -> RA -> CA -> RA,3
+RA -> RA -> CA,3
+MA -> CA -> MA -> RA,3
+CA -> RA -> MA -> RA -> MA,3
+CA -> RA -> MA -> RA -> RA,3
+RA -> MA -> RA -> MA -> CA,3
+RA -> RA -> RA -> MA -> CA,3
+RA -> MA -> CA -> RA -> MA,3
+CA -> RA -> RA -> RA -> MA,3
+CA -> RA -> RA -> MA -> CA,3
+MA -> CA -> RA -> MA,3
+MA -> CA -> RA -> MA -> MA,3
+MA -> MA -> MA -> CA -> MA,3
+RA -> RA -> RA -> CA,3
+CA -> RA -> RA -> RA -> RA,3
+MA -> MA -> CA -> MA,3
+CA -> RA -> RA -> MA -> MA,3
+CA -> RA -> MA -> MA -> CA,3
+MA -> MA -> RA -> MA -> CA,2
+MA -> RA -> RA -> MA -> CA,2
+CA -> MA -> RA -> MA,2
+CA -> MA -> RA -> MA -> RA,2
+RA -> RA -> RA -> RA -> CA,2
+RA -> RA -> CA -> RA,2
+RA -> RA -> CA -> RA -> MA,2
+CA -> RA -> RA -> CA -> RA,2
+RA -> CA -> RA -> MA,2
+CA -> RA -> CA,2
+MA -> CA -> RA -> MA -> CA,2
+MA -> RA -> MA -> CA -> MA,1
+RA -> MA -> CA -> MA,1
+RA -> MA -> CA -> MA -> RA,1
+MA -> CA -> MA -> RA -> MA,1
+MA -> CA -> RA -> RA -> CA,1
+CA -> RA -> MA -> MA -> RA,1
+MA -> RA -> RA -> RA -> CA,1
+CA -> RA -> RA -> CA,1
+RA -> CA -> RA -> MA -> CA,1
+MA -> MA -> CA -> RA -> CA,1
+MA -> CA -> RA -> CA,1
+MA -> CA -> RA -> CA -> RA,1
+MA -> MA -> CA -> MA -> MA,1
+MA -> CA -> MA -> MA,1
+RA -> RA -> MA -> CA -> CA,1
+CA -> RA -> RA -> MA -> RA,1
+CA -> RA -> CA -> RA,1
+RA -> MA -> CA -> RA -> RA,1
+RA -> MA -> CA -> CA,1
+RA -> MA -> CA -> CA -> MA,1
+MA -> CA -> CA,1
+MA -> CA -> CA -> MA,1
+MA -> CA -> CA -> MA -> RA,1
+MA -> MA -> CA -> MA -> RA,1
+CA -> CA -> MA,1
+CA -> CA -> MA -> RA,1
+MA -> RA -> MA -> CA -> RA,1
+MA -> RA -> MA -> RA -> CA,1
+RA -> MA -> RA -> CA,1
+RA -> MA -> RA -> CA -> RA,1
+MA -> RA -> CA -> RA -> RA,1
+RA -> CA -> RA -> RA,1
+RA -> CA -> RA -> RA -> MA,1
+MA -> MA -> CA -> RA -> MA,1
