@@ -9,4 +9,3 @@ This directory contains the data and experimental code associated with the paper
 - puzzle_items -- contains the items associated with each puzzle; these files are mostly relevant for the automatic annotation of puzzle-items in the graphs
 - Traces_for_automatic_parse -- contains the .txt files for all reasoning traces that were not used for the graph annotations
 - Annotation Guidelines_Human vs LLM reasoning -- contains the annotation guidelines with examples for the graph annotations done for the paper
-- 
