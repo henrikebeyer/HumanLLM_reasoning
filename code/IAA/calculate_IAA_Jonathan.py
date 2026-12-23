@@ -6,7 +6,7 @@ from sklearn.metrics import cohen_kappa_score, f1_score
 
 
 annotator_1_json = "D:\\OneDrive - University of Dundee\\PhD\\HumanLLM_reasoning\\OVA_output\\Human_modif\\P06_puzzle2_Einstein_modif.json"
-annotator_2_json = "D:\\OneDrive - University of Dundee\\PhD\\HumanLLM_reasoning\\OVA_output\\Human_modif\\Reasoning_annotation_IAA.json"
+annotator_2_json = "D:\\OneDrive - University of Dundee\\PhD\\HumanLLM_reasoning\\OVA_output\\Reasoning_annotation_IAA.json"
 
 
 # --- Data Input ---

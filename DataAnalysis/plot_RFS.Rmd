@@ -7,6 +7,7 @@ output: html_notebook
 library(ggplot2)
 library(dplyr)
 library(tidyr)
+library(readxl)
 ```
 
 
@@ -25,34 +26,38 @@ sheet = "Items combined")
 ```{r}
 dodge_width <- position_dodge(0.3)
 
-p_clues <- ggplot(clues, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
+pdf(file = "RFS_clue.pdf")
+
+# p_clues <- 
+ggplot(clues, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
   #geom_line(position = dodge_width, alpha = 0.4) +
-  geom_point(position = dodge_width, size = 3) +
+  geom_point(aes(shape = Model), position = dodge_width, size = 3) +
   geom_errorbar(aes(ymin = Mean - std, ymax = Mean + std), 
                 width = 0.2, position = dodge_width) +
-  labs(title = "Average distance from most mentioned clue (%)",
+  labs(title = "RFS clue",
        x = "Quarter",
-       y = "Average distance") +
+       y = "RFS") +
   theme_minimal() +
   theme(legend.position = "top")
-
-print(p_clues)
+dev.off()
+# print(p_clues)
 ```
 ```{r}
 dodge_width <- position_dodge(0.3)
-
-p_items <- ggplot(items, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
+pdf(file = "RFS_item.pdf")
+# p_items <- 
+ggplot(items, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
   #geom_line(position = dodge_width, alpha = 0.4) +
-  geom_point(position = dodge_width, size = 3) +
+  geom_point(aes(shape = Model), position = dodge_width, size = 3) +
   geom_errorbar(aes(ymin = Mean - std, ymax = Mean + std), 
                 width = 0.2, position = dodge_width) +
-  labs(title = "Average distance from most mentioned item (%)",
+  labs(title = "RFS item",
        x = "Quarter",
-       y = "Average distance") +
+       y = "RFS") +
   theme_minimal() +
   theme(legend.position = "top")
-
-print(p_items)
+dev.off()
+# print(p_items)
 ```
 # Combined analysis of clue and item frequencies in automatically parsed traces
 
@@ -68,34 +73,36 @@ sheet = "Items graphs automatic")
 
 ```{r}
 dodge_width <- position_dodge(0.3)
-
-p_i_auto <- ggplot(items_auto, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
+pdf(file = "RFS_item_auto.pdf")
+# p_i_auto <- 
+ggplot(items_auto, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
   #geom_line(position = dodge_width, alpha = 0.4) +
-  geom_point(position = dodge_width, size = 3) +
+  geom_point(aes(shape = Model),position = dodge_width, size = 3) +
   geom_errorbar(aes(ymin = Mean - std, ymax = Mean + std), 
                 width = 0.2, position = dodge_width) +
-  labs(title = "Average distance from most mentioned item (%) automatic analysis",
+  labs(title = "RFS item automatic analysis",
        x = "Quarter",
-       y = "Average distance") +
+       y = "RFS") +
   theme_minimal() +
   theme(legend.position = "top")
-
-print(p_i_auto)
+dev.off()
+# print(p_i_auto)
 ```
 
 ```{r}
 dodge_width <- position_dodge(0.3)
-
-p_i_auto_gr <- ggplot(items_auto_graph, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
+pdf(file="RFS_item_auto_graph.pdf")
+# p_i_auto_gr <- 
+ggplot(items_auto_graph, aes(x = Quarter, y = Mean, color = Model, group = Model)) +
   #geom_line(position = dodge_width, alpha = 0.4) +
-  geom_point(position = dodge_width, size = 3) +
+  geom_point(aes(shape = Model), position = dodge_width, size = 3) +
   geom_errorbar(aes(ymin = Mean - std, ymax = Mean + std), 
                 width = 0.2, position = dodge_width) +
-  labs(title = "Average distance from most mentioned item (%) automatic analysis (graph traces)",
+  labs(title = "RFS item automatic analysis (graph traces)",
        x = "Quarter",
-       y = "Average distance") +
+       y = "RFS") +
   theme_minimal() +
   theme(legend.position = "top")
-
-print(p_i_auto_gr)
+dev.off()
+#print(p_i_auto_gr)
 ```
